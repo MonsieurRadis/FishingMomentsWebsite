@@ -1,0 +1,214 @@
+# ============================================================================
+# FICHIER GÉNÉRÉ. Ne pas éditer à la main.
+# Source : ovh/redirections.tsv et ovh/generer-htaccess.mjs
+# Régénérer : node ovh/generer-htaccess.mjs   (contrôle : --verifier)
+# Serveur visé : Apache 2.4, hébergement web mutualisé OVH. Domaine : fishingmoments.eu
+# Un seul module de réécriture (mod_rewrite) : pas de mod_alias, donc pas de
+# conflit d'ordre entre Redirect et RewriteRule.
+# ============================================================================
+
+# --- Types de fichiers que certains Apache ne connaissent pas
+<IfModule mod_mime.c>
+  AddType font/woff2 .woff2
+  AddType image/webp .webp
+  AddType image/avif .avif
+</IfModule>
+
+# --- Compression des textes
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml application/xml application/rss+xml text/javascript application/javascript application/json image/svg+xml
+</IfModule>
+
+# --- Page « introuvable » de Hugo (anglais par défaut, français sous /fr/)
+ErrorDocument 404 /404.html
+<IfModule mod_version.c>
+  <IfVersion >= 2.4>
+    <If "%{REQUEST_URI} =~ m#^/fr(/|$)#">
+      ErrorDocument 404 /fr/404.html
+    </If>
+  </IfVersion>
+</IfModule>
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# --- 1. HTTPS et domaine nu, en un seul saut
+# OVH n'a pas de bouton « forcer HTTPS » pour un site sur mesure : la règle est ici.
+# %{HTTPS} vaut « on » sur le mutualisé ; %{ENV:HTTPS} couvre la variante Cloud Web.
+# Pas de redirection : en local (localhost, 127.0.0.1) et pour la validation Let's Encrypt.
+RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/
+RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1|\[::1\])(:[0-9]+)?$ [NC]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{ENV:HTTPS} !=on
+RewriteRule ^ https://fishingmoments.eu%{REQUEST_URI} [R=301,L]
+
+# --- 2. www vers le domaine nu (déjà en HTTPS à ce stade)
+RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/
+RewriteCond %{HTTP_HOST} ^www\.fishingmoments\.eu(:[0-9]+)?$ [NC]
+RewriteRule ^ https://fishingmoments.eu%{REQUEST_URI} [R=301,L]
+
+# --- 3. Anciennes adresses du blog : 135 redirections 301 exactes (avec ou sans « / » final)
+
+# type : article (101)
+RewriteRule ^blog/beginners-and-ethics/catch-and-release-best-practices/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/beginners-and-ethics/fishing-mistakes-beginners/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/beginners-and-ethics/freshwater-fishing-beginners-guide/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/fish-behavior-and-conditions/barometric-pressure-fishing/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/fish-behavior-and-conditions/best-time-of-day-to-fish/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/fish-behavior-and-conditions/how-weather-affects-carp-fishing/?$ https://fishingmoments.eu/species/carp/ [R=301,L]
+RewriteRule ^blog/fish-behavior-and-conditions/how-wind-affects-fishing/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/fish-behavior-and-conditions/moon-phases-and-fishing/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/fish-behavior-and-conditions/solunar-theory-fishing-explained/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/fishing-techniques/how-to-read-a-lake-fishing/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/fishing-techniques/night-fishing-tips-guide/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/fishing-techniques/river-fishing-best-spots/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/adjusting-gear-for-cold-water-vs-warm-water-precision-vs/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/adjusting-gear-for-high-pressure-fishing-conditions/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/aluminum-vs-graphite-reel-bodies-strength-weight-durability/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/best-leader-knots-explained-strength-profile-when-to-use/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/braid-to-fluorocarbon-when-and-why-you-should-use-a-leader/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/carbon-vs-fiberglass-rods-which-material-fits-your-fishing/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/casting-accuracy-gear-adjustments-that-improve-precision/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/choosing-the-right-rod-for-rivers-vs-lakes-vs-boat-fishing/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/fishing-line-explained-braid-vs-fluorocarbon-vs/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/gear-ratio-explained-speed-vs-torque-in-fishing-reels/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/hard-lures-vs-soft-plastics-how-to-choose-the-right-tool/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/how-line-diameter-affects-lure-depth-action-sensitivity/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/how-lure-shape-affects-swimming-action-wobble-roll-flash/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/how-rod-length-affects-casting-distance-control-hooksets/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/how-to-balance-rod-and-reel-properly-for-maximum-comfort/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/how-to-build-a-perfectly-balanced-setup-from-blank-to/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/how-to-build-balanced-rigs-matching-rod-line-weight-hook/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/how-to-build-technique-specific-setups-jig-crankbait/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/how-to-choose-lure-size-a-practical-system-that-works/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/how-to-choose-the-right-line-strength-lb-diameter-for-your/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/how-to-match-lure-action-to-rod-action-the-cleanest-way-to/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/how-to-read-fishing-rod-specifications-like-a-pro/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/how-to-reduce-fatigue-during-long-fishing-sessions/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/how-to-spool-a-reel-properly-and-avoid-line-twist/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/how-wind-affects-tackle-selection-weight-line-lure-control/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/jig-heads-explained-weight-shape-hook-positioning/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/lipless-vs-lipped-crankbaits-depth-control-vibration-when/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/one-piece-vs-two-piece-vs-travel-rods-what-you-really-gain/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/reel-bearings-explained-do-more-bearings-really-mean-better/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/sensitivity-in-fishing-gear-what-actually-improves-it-and/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/single-hooks-vs-treble-hooks-control-landing-ratio-fish/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/snaps-and-swivels-when-to-use-them-and-when-to-avoid-them/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/spinnerbaits-vs-chatterbaits-vibration-flash-when-each/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/spinning-vs-baitcasting-reels-which-one-should-you-choose/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/the-complete-guide-to-fishing-reels-size-gear-ratio-drag/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/the-complete-guide-to-fishing-rods-power-action/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/the-minimalist-setup-how-to-fish-efficiently-with-fewer/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/understanding-drag-systems-smoothness-power-fish-control/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/understanding-rod-action-fast-vs-moderate-vs-slow-explained/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/understanding-rod-power-ul-l-ml-m-mh-h-xh-in-depth/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/weights-sinkers-explained-types-shapes-when-to-use-each/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/what-lure-weight-ratings-really-mean-and-how-to-use-them/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/what-reel-size-numbers-10005000-really-mean-in-practice/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/seasonal-strategies/fall-fishing-best-season/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/seasonal-strategies/spring-fishing-guide/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/seasonal-strategies/summer-fishing-beat-the-heat/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/seasonal-strategies/winter-fishing-cold-water-strategies/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/species-guides/best-time-to-fish-for-pike/?$ https://fishingmoments.eu/species/pike/ [R=301,L]
+RewriteRule ^blog/species-guides/perch-fishing-seasonal-patterns/?$ https://fishingmoments.eu/species/perch/ [R=301,L]
+RewriteRule ^blog/species-guides/trout-water-temperature-guide/?$ https://fishingmoments.eu/species/brown-trout/ [R=301,L]
+RewriteRule ^blog/species-guides/zander-fishing-beginners-guide/?$ https://fishingmoments.eu/species/zander/ [R=301,L]
+RewriteRule ^fr/blog/beginners-and-ethics/catch-and-release-best-practices/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/beginners-and-ethics/fishing-mistakes-beginners/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/beginners-and-ethics/freshwater-fishing-beginners-guide/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/fish-behavior-and-conditions/barometric-pressure-fishing/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/fish-behavior-and-conditions/best-time-of-day-to-fish/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/fish-behavior-and-conditions/how-weather-affects-carp-fishing/?$ https://fishingmoments.eu/fr/especes/carpe/ [R=301,L]
+RewriteRule ^fr/blog/fish-behavior-and-conditions/how-wind-affects-fishing/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/fish-behavior-and-conditions/moon-phases-and-fishing/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/fish-behavior-and-conditions/solunar-theory-fishing-explained/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/fishing-techniques/how-to-read-a-lake-fishing/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/fishing-techniques/night-fishing-tips-guide/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/fishing-techniques/river-fishing-best-spots/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/gear-and-equipment/fishing-line-explained-braid-vs-fluorocarbon-vs/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/gear-and-equipment/gear-ratio-explained-speed-vs-torque-in-fishing-reels/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/gear-and-equipment/hard-lures-vs-soft-plastics-how-to-choose-the-right-tool/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/gear-and-equipment/how-line-diameter-affects-lure-depth-action-sensitivity/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/gear-and-equipment/how-lure-shape-affects-swimming-action-wobble-roll-flash/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/gear-and-equipment/how-rod-length-affects-casting-distance-control-hooksets/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/gear-and-equipment/how-to-balance-rod-and-reel-properly-for-maximum-comfort/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/gear-and-equipment/how-to-build-balanced-rigs-matching-rod-line-weight-hook/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/gear-and-equipment/how-to-choose-lure-size-a-practical-system-that-works/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/gear-and-equipment/how-to-choose-the-right-line-strength-lb-diameter-for-your/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/gear-and-equipment/jig-heads-explained-weight-shape-hook-positioning/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/gear-and-equipment/single-hooks-vs-treble-hooks-control-landing-ratio-fish/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/gear-and-equipment/the-complete-guide-to-fishing-reels-size-gear-ratio-drag/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/gear-and-equipment/the-complete-guide-to-fishing-rods-power-action/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/gear-and-equipment/understanding-rod-action-fast-vs-moderate-vs-slow-explained/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/gear-and-equipment/understanding-rod-power-ul-l-ml-m-mh-h-xh-in-depth/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/gear-and-equipment/weights-sinkers-explained-types-shapes-when-to-use-each/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/gear-and-equipment/what-reel-size-numbers-10005000-really-mean-in-practice/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/seasonal-strategies/fall-fishing-best-season/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/seasonal-strategies/spring-fishing-guide/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/seasonal-strategies/summer-fishing-beat-the-heat/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/seasonal-strategies/winter-fishing-cold-water-strategies/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/species-guides/best-time-to-fish-for-pike/?$ https://fishingmoments.eu/fr/especes/brochet/ [R=301,L]
+RewriteRule ^fr/blog/species-guides/perch-fishing-seasonal-patterns/?$ https://fishingmoments.eu/fr/especes/perche/ [R=301,L]
+RewriteRule ^fr/blog/species-guides/trout-water-temperature-guide/?$ https://fishingmoments.eu/fr/especes/truite-fario/ [R=301,L]
+RewriteRule ^fr/blog/species-guides/zander-fishing-beginners-guide/?$ https://fishingmoments.eu/fr/especes/sandre/ [R=301,L]
+
+# type : ancien alias (20)
+RewriteRule ^blog/catch-and-release-best-practices/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/fishing-mistakes-beginners/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/freshwater-fishing-beginners-guide/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/barometric-pressure-fishing/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/best-time-of-day-to-fish/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/how-weather-affects-carp-fishing/?$ https://fishingmoments.eu/species/carp/ [R=301,L]
+RewriteRule ^blog/how-wind-affects-fishing/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/moon-phases-and-fishing/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/solunar-theory-fishing-explained/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/how-to-read-a-lake-fishing/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/night-fishing-tips-guide/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/river-fishing-best-spots/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/fall-fishing-best-season/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/spring-fishing-guide/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/summer-fishing-beat-the-heat/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/winter-fishing-cold-water-strategies/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/best-time-to-fish-for-pike/?$ https://fishingmoments.eu/species/pike/ [R=301,L]
+RewriteRule ^blog/perch-fishing-seasonal-patterns/?$ https://fishingmoments.eu/species/perch/ [R=301,L]
+RewriteRule ^blog/trout-water-temperature-guide/?$ https://fishingmoments.eu/species/brown-trout/ [R=301,L]
+RewriteRule ^blog/zander-fishing-beginners-guide/?$ https://fishingmoments.eu/species/zander/ [R=301,L]
+
+# type : catégorie (12)
+RewriteRule ^blog/beginners-and-ethics/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/fish-behavior-and-conditions/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/fishing-techniques/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/gear-and-equipment/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/seasonal-strategies/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^blog/species-guides/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^fr/blog/beginners-and-ethics/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/fish-behavior-and-conditions/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/fishing-techniques/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/gear-and-equipment/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/seasonal-strategies/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^fr/blog/species-guides/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+
+# type : racine (2)
+RewriteRule ^blog/?$ https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^fr/blog/?$ https://fishingmoments.eu/fr/especes/ [R=301,L]
+
+# --- 4. Replis : tout le reste de l'ancien blog, des mots-clés et des catégories
+RewriteRule ^blog(/|$) https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^fr/blog(/|$) https://fishingmoments.eu/fr/especes/ [R=301,L]
+RewriteRule ^(tags|categories)(/|$) https://fishingmoments.eu/species/ [R=301,L]
+RewriteRule ^fr/(tags|categories)(/|$) https://fishingmoments.eu/fr/especes/ [R=301,L]
+
+# --- 5. Marqueurs de cache (lus plus bas par mod_headers ; « - » = pas de réécriture)
+RewriteRule ^images/ - [E=FM_CACHE_IMMUTABLE:1]
+RewriteRule ^(css|js)/.+\.[0-9a-f]{64}\.(css|js)$ - [E=FM_CACHE_IMMUTABLE:1]
+RewriteRule ^fonts/ - [E=FM_CACHE_FONT:1]
+</IfModule>
+
+# --- 6. En-têtes de cache
+# Images (/images/) et CSS/JS à empreinte : un an, immuable (une image remplacée doit changer de nom).
+# Polices : 30 jours. Tout le reste (HTML, XML) : jamais figé, revalidé à chaque visite.
+<IfModule mod_headers.c>
+  Header set Cache-Control "public, max-age=31536000, immutable" env=FM_CACHE_IMMUTABLE
+  Header set Cache-Control "public, max-age=2592000" env=FM_CACHE_FONT
+  Header setifempty Cache-Control "public, max-age=0, must-revalidate"
+</IfModule>

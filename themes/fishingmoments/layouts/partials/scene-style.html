@@ -1,0 +1,9 @@
+{{- /* Images et couleurs de la scène pour le milieu de la page, aux quatre moments. Le navigateur ne charge que le ciel
+       et l'eau du moment posé sur <html data-moment> (script de head.html). */ -}}
+{{- $mil := .milieu -}}
+{{- $d := index site.Data.scene.milieux $mil -}}
+<style>
+{{- range site.Data.scene.moments }}
+html[data-moment="{{ . }}"]{--sky:url(/images/scene/ciel-{{ $mil }}-{{ . }}.webp);--water:url(/images/scene/eau-{{ $d.filtre }}-{{ . }}.webp);--sky-top:{{ index $d.top . | safeCSS }};--plein:{{ index $d.plein . | safeCSS }};--accent:{{ index $d.accent . | safeCSS }}}
+{{- end }}
+</style>

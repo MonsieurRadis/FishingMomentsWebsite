@@ -1,0 +1,4297 @@
+{
+ "able-de-heckel": {
+  "slug": "sunbleak",
+  "latin": "Leucaspius delineatus",
+  "categorie": "whites",
+  "groupe": "whites",
+  "milieu": "etang",
+  "migration": false,
+  "image": {
+   "src": "/images/species/able-de-heckel-af15b364.webp",
+   "w": 547,
+   "h": 204
+  },
+  "sources": [
+   {
+    "titre": "Slunka obecná (Leucaspius delineatus) - Atlas ryb",
+    "editeur": "Chytej.cz",
+    "url": "https://www.chytej.cz/atlas_ryb/ryba/slunka_obecna/"
+   },
+   {
+    "titre": "Sunbleak or motherless minnow | Invasive and non-native fish",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/things-to-do/fishing/caring-for-our-fish/invasive-and-non-native-fish/sunbleak-or-motherless-minnow"
+   },
+   {
+    "titre": "Leucaspius delineatus, Belica : aquarium",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Leucaspius-delineatus.html"
+   },
+   {
+    "titre": "ravon.nl",
+    "editeur": "RAVON (Stichting Natuur Onderzoek Nederland)",
+    "url": "https://www.ravon.nl/vissen/vetje/"
+   },
+   {
+    "titre": "L'Able de Heckel (Leucaspius delineatus) | OPSN",
+    "editeur": "UFBSN (fédérations de pêche du bassin Seine-Normandie)",
+    "url": "https://www.observatoire-poissons-seine-normandie.fr/poissons/able-de-heckel/"
+   }
+  ]
+ },
+ "ablette": {
+  "slug": "bleak",
+  "latin": "Alburnus alburnus",
+  "categorie": "whites",
+  "groupe": "whites",
+  "milieu": "etang",
+  "migration": false,
+  "image": {
+   "src": "/images/species/ablette-c3ed91b6.webp",
+   "w": 599,
+   "h": 170
+  },
+  "sources": [
+   {
+    "titre": "apaqw.be",
+    "editeur": "APAQW",
+    "url": "https://apaqw.be/sites/default/files/uploads/Bibliotheque/Poissons%20eaux%20calmes.pdf"
+   },
+   {
+    "titre": "Bleak | Fish species",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/enjoy-the-waterways/fishing/fish-species/bleak"
+   },
+   {
+    "titre": "Bleak",
+    "editeur": "Farnham Angling Society",
+    "url": "https://www.farnhamanglingsociety.com/species/mini-species/bleak/"
+   },
+   {
+    "titre": "Alburnus alburnus, Bleak : fisheries, aquaculture, bait",
+    "editeur": "FishBase",
+    "url": "https://fishbase.se/summary/4730"
+   },
+   {
+    "titre": "fws.gov",
+    "editeur": "U.S. Fish and Wildlife Service",
+    "url": "https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Bleak.pdf"
+   },
+   {
+    "titre": "helcom.fi",
+    "editeur": "HELCOM",
+    "url": "https://helcom.fi/wp-content/uploads/2019/08/HELCOM-Red-List-Alburnus-alburnus.pdf"
+   },
+   {
+    "titre": "Pêche des ablettes par eaux froides, amorcer et pêcher finement",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/41834/amorce-ablettes-et-eaux-froides-un-cocktail-prometteur-pour-une-peche-fine-en-toute-facilite"
+   },
+   {
+    "titre": "L'ablette, un poisson blanc aussi actif en hiver à rechercher",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/39097/l-ablette-un-poisson-blanc-aussi-actif-en-hiver-pour-la-plus-grande-joie-des-pecheurs"
+   },
+   {
+    "titre": "Bien pêcher l'ablette : techniques et astuces pour ce petit poisson",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/48943/bien-pecher-l-ablette-techniques-et-astuces-pour-ce-petit-poisson"
+   }
+  ]
+ },
+ "amour-blanc": {
+  "slug": "grass-carp",
+  "latin": "Ctenopharyngodon idella",
+  "categorie": "whites",
+  "groupe": "whites",
+  "milieu": "etang",
+  "migration": false,
+  "image": {
+   "src": "/images/species/amour-blanc-906460b2.webp",
+   "w": 581,
+   "h": 210
+  },
+  "sources": [
+   {
+    "titre": "Amur bílý (Ctenopharyngodon idella) - Atlas ryb",
+    "editeur": "Chytej.cz",
+    "url": "http://www.chytej.cz/atlas_ryb/ryba/amur_bily/"
+   },
+   {
+    "titre": "Amuři",
+    "editeur": "Chytej.cz",
+    "url": "http://www.chytej.cz/clanky/562/amuri/"
+   },
+   {
+    "titre": "Grass carp | Invasive and non-native fish species",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/things-to-do/fishing/caring-for-our-fish/invasive-and-non-native-fish/grass-carp"
+   },
+   {
+    "titre": "Ctenopharyngodon idella, Grass carp : fisheries, aquaculture, gamefish",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Ctenopharyngodon-idella.html"
+   },
+   {
+    "titre": "Grass Carp",
+    "editeur": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/discover-nature/field-guide/grass-carp"
+   },
+   {
+    "titre": "Approche pour pêcher l'amour blanc, le pêcheur de carpes en terrain presque familier",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/39124/approche-pour-pecher-l-amour-blanc-le-pecheur-de-carpes-en-terrain-presque-familier"
+   },
+   {
+    "titre": "L'amour blanc, un exotisme à portée de cannes pour le pêcheur de carpes",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/39122/l-amour-blanc-un-exotisme-a-portee-de-cannes-pour-le-pecheur-de-carpes"
+   },
+   {
+    "titre": "L'amour blanc, un colosse « nuisible » d'eau douce dont il faut prendre le plus grand soin",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/39126/l-amour-blanc-un-colosse-nuisible-d-eau-douce-dont-il-faut-prendre-le-plus-grand-soin"
+   },
+   {
+    "titre": "La pêche des amours blancs au method-feeder",
+    "editeur": "Pêche et Poissons",
+    "url": "https://peche-poissons.com/carpe/carpe-la-peche-des-amours-blancs-au-method-feeder-959963-php/"
+   },
+   {
+    "titre": "Grass Carp (Ctenopharyngodon idella)",
+    "editeur": "Texas Parks and Wildlife Department",
+    "url": "https://tpwd.texas.gov/huntwild/wild/species/gcarp/"
+   },
+   {
+    "titre": "Grass Carp (Ctenopharyngodon idella) - Species Profile",
+    "editeur": "U.S. Geological Survey",
+    "url": "https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=514"
+   }
+  ]
+ },
+ "anguille": {
+  "slug": "eel",
+  "latin": "Anguilla anguilla",
+  "categorie": "others",
+  "groupe": "others",
+  "milieu": "grande-riviere",
+  "migration": true,
+  "image": {
+   "src": "/images/species/anguille-666bd6b8.webp",
+   "w": 612,
+   "h": 146
+  },
+  "sources": [
+   {
+    "titre": "Giant eel hooked within 30 seconds on float and pin",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/news/stories/giant-eel-hooked-within-30-seconds-on-float-and-pin"
+   },
+   {
+    "titre": "“Shortening my hair-rigs caught this awesome eel” – Bill Phillips",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/news/stories/shortening-my-hair-rigs-caught-this-awesome-eel-bill-phillips"
+   },
+   {
+    "titre": "Perfect time for a monster eel – Paul Scowen",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/news/stories/perfect-time-for-a-monster-eel-paul-scowen"
+   },
+   {
+    "titre": "Eels, glorious eel",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/things-to-do/fishing/the-fisheries-and-angling-team/eels-glorious-eel"
+   },
+   {
+    "titre": "Eel Facts | Rare & Protected Fish",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/enjoy-the-waterways/fishing/fish-species/rare-and-protected-fish/eel"
+   },
+   {
+    "titre": "FAO- Anguilla anguilla",
+    "editeur": "FAO",
+    "url": "https://www.fao.org/fi/static-media/FI/CDrom/aquaculture/I1129m/file/fr/fr_europeanee.htm"
+   },
+   {
+    "titre": "Catching, Handling and Processing Eels",
+    "editeur": "FAO",
+    "url": "http://www.fao.org/4/x5915e/x5915e01.htm"
+   },
+   {
+    "titre": "Anguilla anguilla, European eel : fisheries, aquaculture, gamefish",
+    "editeur": "FishBase",
+    "url": "https://fishbase.se/summary/35"
+   },
+   {
+    "titre": "archimer.ifremer.fr",
+    "editeur": "Ifremer",
+    "url": "https://archimer.ifremer.fr/doc/00000/6512/5712.pdf"
+   },
+   {
+    "titre": "Biologie - Biologie de l'anguille européenne",
+    "editeur": "Observatoire des poissons migrateurs de Bretagne",
+    "url": "https://observatoire-poissons-migrateurs-bretagne.fr/content_page/item/444-biologie-de-l-anguille-europeenne"
+   },
+   {
+    "titre": "L'anguille en bord de mer, un poisson combatif",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/37818/l-anguille-en-bord-de-mer"
+   },
+   {
+    "titre": "Le Marais poitevin, un lieu où l'anguille se pêche encore aux méthodes traditionnelles",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/39735/le-marais-poitevin-un-lieu-ou-l-anguille-se-peche-aux-methodes-traditionnelles"
+   }
+  ]
+ },
+ "aspe": {
+  "slug": "asp",
+  "latin": "Leuciscus aspius",
+  "categorie": "predators",
+  "groupe": "predators",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/aspe-aee1d7c3.webp",
+   "w": 594,
+   "h": 190
+  },
+  "sources": [
+   {
+    "titre": "Zielfisch Rapfen: Kaltwasser-Torpedos auch im Winter spritzig",
+    "editeur": "BLINKER",
+    "url": "https://www.blinker.de/angelmethoden/raubfischangeln/angeltipps/zielfisch-rapfen-kaltwasser-torpedos-auch-im-winter-spritzig/"
+   },
+   {
+    "titre": "Späte Rapfen",
+    "editeur": "BLINKER",
+    "url": "https://www.blinker.de/angelmethoden/raubfischangeln/angeltipps/spaete-rapfen/"
+   },
+   {
+    "titre": "Angeln auf Rapfen: Die besten Tipps und Tricks!",
+    "editeur": "BLINKER",
+    "url": "https://www.blinker.de/angelmethoden/raubfischangeln/angeltipps/rapfen-angeln-die-besten-tipps-und-tricks/"
+   },
+   {
+    "titre": "Rapfenangeln an Wehren: Tipps für Turbinen-Räuber",
+    "editeur": "BLINKER",
+    "url": "https://www.blinker.de/angelmethoden/raubfischangeln/angeltipps/rapfenangeln-an-wehren-tipps-fuer-turbinen-raeuber/"
+   },
+   {
+    "titre": "Leuciscus aspius, Asp : fisheries, aquaculture, gamefish",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Leuciscus-aspius.html"
+   },
+   {
+    "titre": "fws.gov",
+    "editeur": "U.S. Fish and Wildlife Service",
+    "url": "https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Asp.pdf"
+   },
+   {
+    "titre": "dspace.ut.ee",
+    "editeur": "Université de Tartu (thèse de E. Kärgenberg, 2020)",
+    "url": "https://dspace.ut.ee/bitstreams/45e1c213-c17c-4d54-9759-84681069d4da/download"
+   },
+   {
+    "titre": "sportvisunie.nl",
+    "editeur": "Sportvisunie (fédération néerlandaise de pêche)",
+    "url": "https://www.sportvisunie.nl/nl/nieuws-media/actualiteiten/vistip-pilkertjes-voor-roofblei"
+   },
+   {
+    "titre": "sportvisunie.nl",
+    "editeur": "Sportvisunie (fédération néerlandaise de pêche)",
+    "url": "https://www.sportvisunie.nl/nl/sportvissen-in-nederland/vissoorten/roofblei"
+   },
+   {
+    "titre": "sportvisunie.nl",
+    "editeur": "Sportvisunie (fédération néerlandaise de pêche)",
+    "url": "https://www.sportvisunie.nl/nl/nieuws-media/actualiteiten/8-tips-voor-roofblei-op-rivierplassen-in-september"
+   }
+  ]
+ },
+ "ayu": {
+  "slug": "ayu",
+  "latin": "Plecoglossus altivelis",
+  "categorie": "others",
+  "groupe": "ailleurs",
+  "milieu": "lac",
+  "migration": true,
+  "image": {
+   "src": "/images/species/ayu-067875a3.webp",
+   "w": 957,
+   "h": 280
+  },
+  "sources": [
+   {
+    "titre": "Plecoglossus altivelis, Ayu sweetfish : fisheries, aquaculture, gamefish",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Plecoglossus-altivelis.html"
+   },
+   {
+    "titre": "jstage.jst.go.jp",
+    "editeur": "Nippon Suisan Gakkaishi (J-STAGE)",
+    "url": "https://www.jstage.jst.go.jp/article/suisan/77/3/77_3_356/_pdf"
+   },
+   {
+    "titre": "Frontiers | Spatiotemporal Changes of the Environmental DNA Concentrations of Amphidromous Fish Plecoglossus altivelis altivelis in the Spawning Grounds in the Takatsu River, Western Japan",
+    "editeur": "Frontiers in Ecology and Evolution",
+    "url": "https://www.frontiersin.org/articles/10.3389/fevo.2021.622149/full"
+   },
+   {
+    "titre": "env.go.jp",
+    "editeur": "Ministère de l’Environnement du Japon",
+    "url": "https://www.env.go.jp/council/09water/y0910-10/ref01.pdf"
+   },
+   {
+    "titre": "jstage.jst.go.jp",
+    "editeur": "Nippon Suisan Gakkaishi (J-STAGE)",
+    "url": "https://www.jstage.jst.go.jp/article/suisan/76/3/76_3_419/_pdf"
+   },
+   {
+    "titre": "pref.tochigi.lg.jp",
+    "editeur": "Préfecture de Tochigi",
+    "url": "https://www.pref.tochigi.lg.jp/g65/documents/r6ayu20.pdf"
+   },
+   {
+    "titre": "大雨で川が増水するとアユはどうなってしまう？ 避難場所と産卵＆アユ釣りへの影響を解説",
+    "editeur": "TSURINEWS",
+    "url": "https://tsurinews.jp/413460/"
+   },
+   {
+    "titre": "2026盛夏のアユ友釣りを攻略しよう！【ポイント選び方・タックル・仕掛け・釣り方を解説】",
+    "editeur": "TSURINEWS",
+    "url": "https://tsurinews.jp/407139/"
+   },
+   {
+    "titre": "シーズン終盤の大アユを釣ろう！ 狙うポイント・タックル・仕掛け・取り込み方を徹底解説",
+    "editeur": "TSURINEWS",
+    "url": "https://tsurinews.jp/410442/"
+   },
+   {
+    "titre": "盛夏のアユ友釣り入門 【魅力・ポイント・オトリの泳がせ方を解説】",
+    "editeur": "TSURINEWS",
+    "url": "https://tsurinews.jp/408160/"
+   },
+   {
+    "titre": "pref.yamaguchi.lg.jp",
+    "editeur": "Préfecture de Yamaguchi",
+    "url": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/59679.pdf"
+   }
+  ]
+ },
+ "barbeau": {
+  "slug": "barbel",
+  "latin": "Barbus barbus",
+  "categorie": "whites",
+  "groupe": "whites",
+  "milieu": "etang",
+  "migration": false,
+  "image": {
+   "src": "/images/species/barbeau-ea6714bb.webp",
+   "w": 587,
+   "h": 188
+  },
+  "sources": [
+   {
+    "titre": "Expert Tips for Early Season River Fishing Success",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/early-season-river-fishing-tips"
+   },
+   {
+    "titre": "Catch barbel all winter with these expert tips",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/winter-barbel-fishing-tips"
+   },
+   {
+    "titre": "Best Features for Barbel Fishing: How to Locate Fish Effectively",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/how-to-locate-barbel-the-best-features-find-and-fish"
+   },
+   {
+    "titre": "The only barbel rigs you’ll ever need!",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/rigs/the-only-barbel-rigs-youll-ever-need"
+   },
+   {
+    "titre": "Handling Code – The Barbel Society",
+    "editeur": "Barbel Society",
+    "url": "https://thebarbelsociety.co.uk/handling-code/"
+   },
+   {
+    "titre": "Barbel Fishing – A Basic Guide – The Barbel Society",
+    "editeur": "Barbel Society",
+    "url": "https://thebarbelsociety.co.uk/barbel-fishing-a-basic-guide/"
+   },
+   {
+    "titre": "Extreme heat: Environment Agency calls on public to help protect fish - GOV.UK",
+    "editeur": "Environment Agency",
+    "url": "https://www.gov.uk/government/news/extreme-heat-environment-agency-calls-on-public-to-help-protect-fish"
+   },
+   {
+    "titre": "Barbus barbus, Barbel : fisheries, aquaculture, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://fishbase.se/summary/4472"
+   },
+   {
+    "titre": "Barbeau commun, une espèce à pêcher dans les rivières en Europe",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/38202/le-barbeau-commun-un-espece-de-barbeaux-que-l-on-peut-pecher-dans-les-rivieres-en-europe"
+   },
+   {
+    "titre": "Pêche du barbeau au feeder, déjouer la méfiance du poisson",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/49731/peche-du-barbeau-au-feeder-dejouer-la-mefiance-du-poisson"
+   },
+   {
+    "titre": "Pêche du barbeau au leurre, pêchez à vue pour plus de résultats",
+    "editeur": "peche.com",
+    "url": "https://peche.com/article/46676/le-barbeau-au-leurre"
+   },
+   {
+    "titre": "Le barbeau, roi des rivières, un poisson qui apprécie les courants",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/39226/le-barbeau-roi-des-rivieres"
+   }
+  ]
+ },
+ "barbeau-meridional": {
+  "slug": "southern-barbel",
+  "latin": "Barbus meridionalis",
+  "categorie": "whites",
+  "groupe": "whites",
+  "milieu": "etang",
+  "migration": false,
+  "image": {
+   "src": "/images/species/barbeau-meridional-5aa4e70e.webp",
+   "w": 607,
+   "h": 190
+  },
+  "sources": [
+   {
+    "titre": "dre.provence-alpes-cote-d-azur.developpement-durable.gouv.fr",
+    "editeur": "DREAL Provence-Alpes-Côte d’Azur",
+    "url": "https://www.dre.provence-alpes-cote-d-azur.developpement-durable.gouv.fr/IMG/pdf/3e_poisson_E1138_barbeauMeridio_cle65554d.pdf"
+   },
+   {
+    "titre": "Poissons - Fédération de Pêche de l'Ardèche (07)",
+    "editeur": "Fédération de l’Ardèche pour la pêche et la protection du milieu aquatique",
+    "url": "https://www.peche-ardeche.com/especes-poissons-ardeche.html"
+   },
+   {
+    "titre": "fedepeche26.com",
+    "editeur": "Fédération de la Drôme pour la pêche et la protection du milieu aquatique",
+    "url": "https://fedepeche26.com/_media/barbeau-meridional.pdf"
+   },
+   {
+    "titre": "Barbus meridionalis, Mediterranean barbel : fisheries, gamefish",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Barbus-meridionalis.html"
+   },
+   {
+    "titre": "<article-title>Water abstraction affects abundance, size-structure and growth of two threatened cyprinid fishes</article-title></title-group><contrib-group content-type=\"author\"><contrib><name name-style=\"western\"><surname>Merciai</surname><given-names initials=\"R\">Roberto</given-names></name><xref ref-type=\"aff\" rid=\"aff001\">1</xref></contrib><contrib><name name-style=\"western\"><surname>Molons-Sierra</surname><given-names initials=\"C\">Carlota</given-names></name><xref ref-type=\"aff\" rid=\"aff001\">1</xref></contrib><contrib><name name-style=\"western\"><surname>Sabater</surname><given-names initials=\"S\">Sergi</given-names></name><xref ref-type=\"aff\" rid=\"aff001\">1</xref><xref ref-type=\"aff\" rid=\"aff002\">2</xref></contrib><contrib><name name-style=\"western\"><surname>García-Berthou</surname><given-names initials=\"E\">Emili</given-names></name><xref ref-type=\"aff\" rid=\"aff001\">1</xref><xref rid=\"cor001\" ref-type=\"author-notes\">*</xref></contrib></contrib-group><contrib-group content-type=\"editor\"><contrib><name name-style=\"western\"><surname>Britton</surname><given-names initials=\"R\">Robert</given-names></name><role>Editor</role><xref ref-type=\"aff\" rid=\"edit1\">3</xref></contrib></contrib-group><aff id=\"aff001\"><label>1</label>GRECO, Institute of Aquatic Ecology, University of Girona, Girona, Catalonia, Spain</aff><aff id=\"aff002\"><label>2</label>Catalan Institute for Water Research (ICRA), Scientific and Technological Park of the University of Girona, Girona, Catalonia, Spain</aff><aff id=\"edit1\"><label>3</label>Bournemouth University, UNITED KINGDOM</aff><author-notes><fn id=\"coi001\"><p><bold>Competing Interests: </bold>The authors have declared that no competing interests exist.</p></fn><fn id=\"fn2\"><p><list list-type=\"simple\"><list-item><p><bold>Conceptualization:</bold> RM SS EG-B.</p></list-item><list-item><p><bold>Data curation:</bold> RM CM-S.</p></list-item><list-item><p><bold>Formal analysis:</bold> RM EG-B.</p></list-item><list-item><p><bold>Funding acquisition:</bold> SS EG-B.</p></list-item><list-item><p><bold>Investigation:</bold> RM CM-S SS EG-B.</p></list-item><list-item><p><bold>Methodology:</bold> RM EG-B.</p></list-item><list-item><p><bold>Project administration:</bold> SS EG-B.</p></list-item><list-item><p><bold>Resources:</bold> SS EG-B.</p></list-item><list-item><p><bold>Software:</bold> SS EG-B.</p></list-item><list-item><p><bold>Supervision:</bold> SS EG-B.</p></list-item><list-item><p><bold>Validation:</bold> RM CM-S SS EG-B.</p></list-item><list-item><p><bold>Visualization:</bold> RM CM-S SS EG-B.</p></list-item><list-item><p><bold>Writing – original draft:</bold> RM.</p></list-item><list-item><p><bold>Writing – review & editing:</bold> RM SS EG-B.</p></list-item></list> </p></fn><fn id=\"cor001\"><label>✉</label><p>* E-mail: <email>emili.garcia@udg.edu</email></p></fn></author-notes><pub-date><day>17</day><month>4</month><year>2017</year></pub-date><volume>12</volume><issue>4</issue><fpage>e0175932</fpage><page-range>e0175932</page-range><pub-history><event event-type=\"pmc-release\"><date><day>4</day><month>5</month><year>2017</year></date></event></pub-history><permissions><copyright-statement>© 2017 Merciai et al</copyright-statement><license><license-p>This is an open access article distributed under the terms of the <ext-link xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href=\"http://creativecommons.org/licenses/by/4.0/\" ext-link-type=\"uri\">Creative Commons Attribution License</ext-link>, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.</license-p></license></permissions><self-uri xmlns:xlink=\"http://www.w3.org/1999/xlink\" xlink:href=\"pone.0175932.pdf\" content-type=\"pmc-pdf\"><?cloudpmc-path bcac/5393870/18196b5fea8e/pone.0175932.pdf?><?cloudpmc-bucket app?><?size 3703387?></self-uri><abstract id=\"abstract1\"><title>Abstract",
+    "editeur": "PLOS ONE (Merciai et al. 2017)",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5393870/fullTextXML"
+   },
+   {
+    "titre": "miteco.gob.es",
+    "editeur": "Ministerio para la Transición Ecológica (Espagne)",
+    "url": "https://miteco.gob.es/es/biodiversidad/temas/inventarios-nacionales/barbus_meridionalis_risso_1827_tcm30-98805.pdf"
+   },
+   {
+    "titre": "Le barbeau méridional une espèce du sud de la France à protéger",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/38232/le-barbeau-meridional-une-espece-du-sud-de-la-france-a-decouvrir-et-a-proteger"
+   },
+   {
+    "titre": "Barbeau méridional | Portail des parcs nationaux de France",
+    "editeur": "Parcs nationaux de France",
+    "url": "https://www.parcsnationaux.fr/fr/des-connaissances/biodiversite/faune-emblematique/les-poissons/le-barbeau-meridional"
+   },
+   {
+    "titre": "Un petit cousin méconnu : le barbeau méridional",
+    "editeur": "Pêche et Poissons",
+    "url": "https://peche-poissons.com/truite/truite-biologie-environnement-un-petit-cousin-meconnu-le-barbeau-meridional-704782-php/"
+   },
+   {
+    "titre": "Barbeau méridional - Les poissons endémiques du bassin Adour-Garonne",
+    "editeur": "Union des fédérations de pêche du bassin Adour-Garonne (UFBAG)",
+    "url": "https://www.poissons-endemiques.ufbag.fr/especes/barbus_meridionalis/"
+   }
+  ]
+ },
+ "barramundi": {
+  "slug": "barramundi",
+  "latin": "Lates calcarifer",
+  "categorie": "predators",
+  "groupe": "ailleurs",
+  "milieu": "lac",
+  "migration": true,
+  "image": {
+   "src": "/images/species/barramundi-1a6f1e44.webp",
+   "w": 753,
+   "h": 280
+  },
+  "sources": [
+   {
+    "titre": "Barramundi, Lates calcarifer (Bloch, 1790) - The Australian Museum",
+    "editeur": "Australian Museum",
+    "url": "https://australian.museum/learn/animals/fishes/barramundi-lates-calcarifer-bloch-1790/"
+   },
+   {
+    "titre": "Lates calcarifer, Barramundi : fisheries, aquaculture, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Lates-calcarifer.html"
+   },
+   {
+    "titre": "Barra council at the watering hole",
+    "editeur": "Fishing Monthly",
+    "url": "https://fishingmonthly.com.au/barra-council-at-the-watering-hole/"
+   },
+   {
+    "titre": "Mundi Magnets – essential lures for barramundi",
+    "editeur": "Fishing Monthly",
+    "url": "https://fishingmonthly.com.au/mundi-magnets-essential-lures-for-barramundi/"
+   },
+   {
+    "titre": "Faust's feisty foe",
+    "editeur": "Fishing Monthly",
+    "url": "https://fishingmonthly.com.au/fausts-feisty-foe/"
+   },
+   {
+    "titre": "Catching barra in South East Queensland",
+    "editeur": "Fishing Monthly",
+    "url": "https://fishingmonthly.com.au/catching-barra-in-south-east-queensland/"
+   },
+   {
+    "titre": "The Great Barra Experiment - Fishing World Australia",
+    "editeur": "Fishing World",
+    "url": "https://fishingworld.com.au/how-to/the-great-barra-experiment/"
+   },
+   {
+    "titre": "Big Tide Barra - Fishing World Australia",
+    "editeur": "Fishing World",
+    "url": "https://fishingworld.com.au/how-to/big-tide-barra/"
+   },
+   {
+    "titre": "How to catch Lake Barra - Fishing World Australia",
+    "editeur": "Fishing World",
+    "url": "https://fishingworld.com.au/how-to/how-to-catch-lake-barra/"
+   },
+   {
+    "titre": "Help the Barra - Fishing World Australia",
+    "editeur": "Fishing World",
+    "url": "https://fishingworld.com.au/how-to/help-the-barra/"
+   },
+   {
+    "titre": "Barramundi | NT.GOV.AU",
+    "editeur": "Northern Territory Government",
+    "url": "https://nt.gov.au/marine/recreational-fishing/types-of-fish/fish-species/barramundi"
+   },
+   {
+    "titre": "Releasing your catch | NT.GOV.AU",
+    "editeur": "Northern Territory Government",
+    "url": "https://nt.gov.au/marine/recreational-fishing/possession-and-size-limits/rules-for-releasing-your-catch"
+   },
+   {
+    "titre": "Size and possession limits in fresh waters - qld.gov.au",
+    "editeur": "Queensland Government",
+    "url": "https://www.qld.gov.au/recreation/activities/boating-fishing/rec-fishing/rules/limits-fresh"
+   }
+  ]
+ },
+ "black-bass": {
+  "slug": "black-bass",
+  "latin": "Micropterus salmoides",
+  "categorie": "predators",
+  "groupe": "predators",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/black-bass-3d0ea8e9.webp",
+   "w": 517,
+   "h": 218
+  },
+  "sources": [
+   {
+    "titre": "The postspawn bluegill bite",
+    "editeur": "Bassmaster",
+    "url": "https://www.bassmaster.com/mike-iaconelli/postspawn-bluegill-bite"
+   },
+   {
+    "titre": "Catching bass in cold water",
+    "editeur": "Bassmaster",
+    "url": "https://www.bassmaster.com/blog/catching-bass-deep-cold-water"
+   },
+   {
+    "titre": "Master the Bass Spawn: Timings and Top Tips for Anglers",
+    "editeur": "Field & Stream",
+    "url": "https://www.fieldandstream.com/stories/fishing/freshwater-fishing/coast-to-coast-guide-to-where-when-and-how-to-catch-bass-during-the-spawn"
+   },
+   {
+    "titre": "How to Fish the Late Post-Spawn",
+    "editeur": "Field & Stream",
+    "url": "https://fieldandstream.com/stories/fishing/freshwater-fishing/bass-fishing/late-post-spawn"
+   },
+   {
+    "titre": "Micropterus salmoides, Largemouth black bass : fisheries, aquaculture, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://fishbase.se/summary/3385"
+   },
+   {
+    "titre": "Largemouth Bass – Discover Fishes",
+    "editeur": "Florida Museum",
+    "url": "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/largemouth-bass/"
+   },
+   {
+    "titre": "Bass Soft Plastics Before, During and After the Spawn",
+    "editeur": "Game & Fish",
+    "url": "https://www.gameandfishmag.com/editorial/bass-soft-plastics-before-during-and-after-the-spawn/189842"
+   },
+   {
+    "titre": "Think Hardheaded For Winter Bass Bounty",
+    "editeur": "In-Fisherman",
+    "url": "https://www.in-fisherman.com/editorial/think-hardheaded-for-winter-bass-bounty/488459"
+   },
+   {
+    "titre": "Largemouth Bass, Temperature, & Thermoclines",
+    "editeur": "In-Fisherman",
+    "url": "https://www.in-fisherman.com/editorial/largemouth-bass-temperature-thermoclines/494247"
+   },
+   {
+    "titre": "Pêche du black-bass en automne, les leurres et techniques à utiliser",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/44029/peche-du-black-bass-en-automne-les-leurres-et-techniques-a-utiliser"
+   },
+   {
+    "titre": "Pêche du black-bass en période estivale : conseils pour réussir",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/52352/peche-du-black-bass-en-periode-estivale-conseils-pour-reussir"
+   },
+   {
+    "titre": "Pêche du black-bass en saison hivernale, trouver les gros poissons",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/41423/la-peche-du-black-bass-en-saison-hivernale-trouver-les-gros-poissons"
+   },
+   {
+    "titre": "Pêche du black-bass au printemps, les bonnes zones et les bons leurres",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/45384/peche-du-black-bass-au-printemps-les-bonnes-zones-et-les-bons-leurres"
+   },
+   {
+    "titre": "Five Factors for Fantastic Fall Fishing",
+    "editeur": "Virginia DWR",
+    "url": "https://dwr.virginia.gov/blog/five-factors-for-fantastic-fall-fishing/"
+   },
+   {
+    "titre": "Catching Shallow Summer Bass",
+    "editeur": "Virginia DWR",
+    "url": "https://dwr.virginia.gov/blog/catching-shallow-summer-bass/"
+   }
+  ]
+ },
+ "bluegill": {
+  "slug": "bluegill",
+  "latin": "Lepomis macrochirus",
+  "categorie": "predators",
+  "groupe": "ailleurs",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/bluegill-64f4db17.webp",
+   "w": 459,
+   "h": 280
+  },
+  "sources": [
+   {
+    "titre": "Lepomis macrochirus, Bluegill : fisheries, aquaculture, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Lepomis-macrochirus.html"
+   },
+   {
+    "titre": "How to Catch Big Bluegills During the Spawn",
+    "editeur": "Game & Fish",
+    "url": "https://www.gameandfishmag.com/editorial/how-catch-bluegill-spawn/552041"
+   },
+   {
+    "titre": "Why Trophy Bluegills Love Small Spoons",
+    "editeur": "In-Fisherman",
+    "url": "https://www.in-fisherman.com/editorial/why-trophy-bluegills-love-small-spoons/555218"
+   },
+   {
+    "titre": "How the Sunfish Spawn Works—and Why It Leads to Easy Fishing",
+    "editeur": "In-Fisherman",
+    "url": "https://www.in-fisherman.com/editorial/sunfish-spawn-process/155605"
+   },
+   {
+    "titre": "River Backwaters Hold the Best Panfish Fishing You're Missin",
+    "editeur": "In-Fisherman",
+    "url": "https://www.in-fisherman.com/editorial/river-backwaters-hold-the-best-panfish-fishing/551210"
+   },
+   {
+    "titre": "Winter Ice Fishing Tips for Targeting Specific Species | IFW Blogs",
+    "editeur": "Maine Department of Inland Fisheries and Wildlife",
+    "url": "https://www.maine.gov/ifw/blogs/mdifw-blog/winter-ice-fishing-tips-targeting-specific-species"
+   },
+   {
+    "titre": "Bluegill",
+    "editeur": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/discover-nature/field-guide/bluegill"
+   },
+   {
+    "titre": "ブルーギル / 国立環境研究所 侵入生物DB",
+    "editeur": "国立環境研究所 (National Institute for Environmental Studies, Japon)",
+    "url": "https://www.nies.go.jp/biodiversity/invasive/DB/detail/50310.html"
+   },
+   {
+    "titre": "Fishing For Panfish - NYSDEC",
+    "editeur": "New York State Department of Environmental Conservation",
+    "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/learn-to-fish/tips-skills/panfish"
+   },
+   {
+    "titre": "Bluegill | ontario.ca",
+    "editeur": "Gouvernement de l’Ontario",
+    "url": "https://www.ontario.ca/page/bluegill"
+   },
+   {
+    "titre": "SCDNR - Fish - Species - Bluegill",
+    "editeur": "South Carolina Department of Natural Resources",
+    "url": "https://dnr.sc.gov/fish/species/bluegill.html"
+   },
+   {
+    "titre": "Bluegill | Virginia DWR",
+    "editeur": "Virginia Department of Wildlife Resources",
+    "url": "https://dwr.virginia.gov/wildlife/information/bluegill/"
+   },
+   {
+    "titre": "Bluegill | Fishes of Wisconsin | Wisconsin DNR",
+    "editeur": "Wisconsin Department of Natural Resources",
+    "url": "https://dnr.wisconsin.gov/topic/Fishing/species/bluegill.html"
+   }
+  ]
+ },
+ "bouviere": {
+  "slug": "bitterling",
+  "latin": "Rhodeus amarus",
+  "categorie": "whites",
+  "groupe": "whites",
+  "milieu": "etang",
+  "migration": false,
+  "image": {
+   "src": "/images/species/bouviere-4b362a2c.webp",
+   "w": 509,
+   "h": 226
+  },
+  "sources": [
+   {
+    "titre": "Bitterling | Invasive and non-native fish species",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/enjoy-the-waterways/fishing/fish-species/invasive-and-non-native-fish/bitterling"
+   },
+   {
+    "titre": "Fisch des Jahres 2008: Bitterling (Rhodeus amarus)",
+    "editeur": "Deutscher Angelfischerverband",
+    "url": "https://www.dafv.de/projekte/fisch-des-jahres/fisch-des-jahres-2008-bitterling-rhodeus-amarus"
+   },
+   {
+    "titre": "Rhodeus amarus, European bitterling : aquarium, bait",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Rhodeus-amarus.html"
+   },
+   {
+    "titre": "Bouvière",
+    "editeur": "Office français de la biodiversité",
+    "url": "https://ofb.gouv.fr/especes/bouviere-rhodeus-amarus"
+   },
+   {
+    "titre": "Bittervoorn",
+    "editeur": "RAVON",
+    "url": "https://www.ravon.nl/vissen/bittervoorn/"
+   },
+   {
+    "titre": "reichardlab.eu",
+    "editeur": "Journal of Fish Biology (Reichard lab)",
+    "url": "https://reichardlab.eu/pdf/MR40.pdf"
+   }
+  ]
+ },
+ "breme": {
+  "slug": "bream",
+  "latin": "Abramis brama",
+  "categorie": "whites",
+  "groupe": "whites",
+  "milieu": "etang",
+  "migration": false,
+  "image": {
+   "src": "/images/species/breme-af837051.webp",
+   "w": 519,
+   "h": 250
+  },
+  "sources": [
+   {
+    "titre": "Tips to catch bigger bream on the feeder",
+    "editeur": "Angling Times",
+    "url": "https://www.anglingtimes.co.uk/advice/tips/tips-to-catch-bigger-bream-on-the-feeder"
+   },
+   {
+    "titre": "Bream | Fish species",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/enjoy-the-waterways/fishing/fish-species/bream"
+   },
+   {
+    "titre": "federationpeche44.fr",
+    "editeur": "Fédération de pêche de Loire-Atlantique",
+    "url": "https://www.federationpeche44.fr/wp-content/uploads/2016/01/blancs-avec-moulinet-light.pdf"
+   },
+   {
+    "titre": "Abramis brama, Freshwater bream : fisheries, aquaculture, gamefish, bait",
+    "editeur": "FishBase",
+    "url": "https://fishbase.se/summary/268"
+   },
+   {
+    "titre": "Cold Water Skimmer Approach | Match Fishing",
+    "editeur": "Match Fishing Magazine",
+    "url": "https://matchfishingmagazine.com/node/601502"
+   },
+   {
+    "titre": "Comment pêcher les poissons blancs avec la technique du feeder ?",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/49783/comment-pecher-les-poissons-blancs-avec-la-technique-du-feeder"
+   },
+   {
+    "titre": "Pêche en eau douce en octobre : poissons et techniques",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/52577/peche-en-eau-douce-en-octobre-poissons-et-techniques"
+   }
+  ]
+ },
+ "breme-bordeliere": {
+  "slug": "silver-bream",
+  "latin": "Blicca bjoerkna",
+  "categorie": "whites",
+  "groupe": "whites",
+  "milieu": "etang",
+  "migration": false,
+  "image": {
+   "src": "/images/species/breme-bordeliere-a8ccbfb9.webp",
+   "w": 497,
+   "h": 246
+  },
+  "sources": [
+   {
+    "titre": "Assessment of the impact of seasonal patterns climatic conditions on spawning events of the white bream Blicca bjoerkna (Linnaeus, 1758) in astronomical and biological time – тема научной статьи по биологическим наукам читайте бесплатно текст научно-исследовательской работы в электронной библиотеке КиберЛенинка",
+    "editeur": "CyberLeninka (Bondarev et al. 2018)",
+    "url": "https://cyberleninka.ru/article/n/assessment-of-the-impact-of-seasonal-patterns-climatic-conditions-on-spawning-events-of-the-white-bream-blicca-bjoerkna-linnaeus-1758-in"
+   },
+   {
+    "titre": "Silver bream fish species guide",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/things-to-do/fishing/caring-for-our-fish/freshwater-fish-species/silver-bream"
+   },
+   {
+    "titre": "Blicca bjoerkna, White bream : fisheries, aquarium, bait",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Blicca-bjoerkna.html"
+   },
+   {
+    "titre": "so.ch",
+    "editeur": "Kanton Solothurn",
+    "url": "https://so.ch/fileadmin/internet/vwd/vwd-awjf-jagd/pdf/fischarten_erkennen__a4-format_.pdf"
+   }
+  ]
+ },
+ "brochet": {
+  "slug": "pike",
+  "latin": "Esox lucius",
+  "categorie": "predators",
+  "groupe": "predators",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/brochet-7ba0b62d.webp",
+   "w": 594,
+   "h": 174
+  },
+  "sources": [
+   {
+    "titre": "Esox lucius, Northern pike : fisheries, aquaculture, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Esox-lucius.html"
+   },
+   {
+    "titre": "Warm Water Piking (PAC16 WWP v1.0)",
+    "editeur": "Pike Anglers' Club of Great Britain",
+    "url": "https://pacgb.com/wpd/wp-content/uploads/2024/09/PAC16-WWP-v1.0.pdf"
+   }
+  ]
+ },
+ "carassin": {
+  "slug": "prussian-carp",
+  "latin": "Carassius gibelio",
+  "categorie": "whites",
+  "groupe": "whites",
+  "milieu": "etang",
+  "migration": false,
+  "image": {
+   "src": "/images/species/carassin-fc03aa97.webp",
+   "w": 475,
+   "h": 266
+  },
+  "sources": [
+   {
+    "titre": "Carassius gibelio, Prussian carp : fisheries",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Carassius-gibelio.html"
+   },
+   {
+    "titre": "fws.gov",
+    "editeur": "U.S. Fish and Wildlife Service",
+    "url": "https://www.fws.gov/sites/default/files/documents/2026-01/ecological-risk-screening-summary-prussian-carp-dec-2025.pdf"
+   },
+   {
+    "titre": "Carassin argenté | ontario.ca",
+    "editeur": "Gouvernement de l’Ontario",
+    "url": "https://www.ontario.ca/fr/page/carassin-argente"
+   },
+   {
+    "titre": "Pêche au coup à la grande canne : quels poissons cibler ?",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/53007/peche-au-coup-a-la-grande-canne-quels-poissons-cibler"
+   },
+   {
+    "titre": "Comment pêcher le carassin : astuces et conseils pour cibler ce poisson",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/51851/comment-pecher-le-carassin-astuces-et-conseils-pour-cibler-ce-poisson"
+   },
+   {
+    "titre": "Comment pêcher les poissons blancs avec la technique du feeder ?",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/49783/comment-pecher-les-poissons-blancs-avec-la-technique-du-feeder"
+   },
+   {
+    "titre": "Eaux fortes, vent, froid... en hiver, visez les bras morts au feeder",
+    "editeur": "Pêche et Poissons",
+    "url": "https://peche-poissons.com/coup-feeder/coup-feeder-techniques-feeder-eaux-fortes-vent-froid-en-hiver-visez-les-bras-morts-au-feeder-708165-php/"
+   },
+   {
+    "titre": "Des carassins de toutes les couleurs : le récit d'une belle partie de pêche au coup !",
+    "editeur": "Pêche et Poissons",
+    "url": "https://peche-poissons.com/coup-feeder/coup-feeder-techniques-coup-des-carassins-de-toutes-les-couleurs-le-recit-dune-belle-partie-de-peche-au-coup-951587-php/"
+   },
+   {
+    "titre": "Carassin à la Grande Canne : finesse et combativité - La Pêche et les Poissons",
+    "editeur": "Pêche et Poissons",
+    "url": "https://peche-poissons.com/coup-feeder/carassin-a-la-grande-canne-finesse-et-combativite/"
+   }
+  ]
+ },
+ "carpe": {
+  "slug": "carp",
+  "latin": "Cyprinus carpio",
+  "categorie": "whites",
+  "groupe": "whites",
+  "milieu": "etang",
+  "migration": false,
+  "image": {
+   "src": "/images/species/carpe-d3f6496d.webp",
+   "w": 593,
+   "h": 250
+  },
+  "sources": [
+   {
+    "titre": "6 autumnal carp fishing edges",
+    "editeur": "Angling Times",
+    "url": "https://www.anglingtimes.co.uk/advice/tips/6-autumn-carp-fishing-tips/"
+   },
+   {
+    "titre": "How to target carp in cooler temperatures | Steve Ringer",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/how-to-target-carp-in-cooler-temperatures-steve-ringer"
+   },
+   {
+    "titre": "Spring carp tactics | Adam Penning",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/spring-carp-tactics-adam-penning"
+   },
+   {
+    "titre": "How to approach spring carp fishing | avoid these mistakes",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/how-to-approach-spring-carp-fishing"
+   },
+   {
+    "titre": "5 awesome tips to catch summer carp",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/5-awesome-tips-to-catch-summer-carp"
+   },
+   {
+    "titre": "How to be different with your summer carp fishing – Adam Penning",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/how-to-be-different-with-your-summer-carp-fishing-adam-penning"
+   },
+   {
+    "titre": "Improve your surface fishing – Mark Pitchers",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/improve-your-surface-fishing-mark-pitchers"
+   },
+   {
+    "titre": "CARP FISHING TIPS | SURFACE FISHING TACTICS FOR CARP",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/carp-fishing-tips-or-surface-fishing-tactics-for-carp"
+   },
+   {
+    "titre": "Don't let winter stop you carp fishing",
+    "editeur": "Angling Times",
+    "url": "https://www.anglingtimes.co.uk/advice/tips/keep-catching-carp-in-winter/"
+   },
+   {
+    "titre": "The best winter carp fishing edges",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/the-best-winter-carp-fishing-edges"
+   },
+   {
+    "titre": "Winter Carp Fishing With Mark Holmes",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/mark-holmes-winter-carp-fishing-tips"
+   },
+   {
+    "titre": "Winter Carp Fishing: Tips for Your Best Season Ever",
+    "editeur": "Angling Times",
+    "url": "https://www.anglingtimes.co.uk/advice/tips/do-less-in-winter-catch-more-carp/"
+   },
+   {
+    "titre": "Karpfen - Bundesministerium für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft",
+    "editeur": "Ministère autrichien BMLUK",
+    "url": "https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/fisch/karpfen.html"
+   },
+   {
+    "titre": "What features and depths should you look for in autumn?",
+    "editeur": "Carpology Magazine",
+    "url": "https://carpology.net/article/what-features-and-depths-should-you-look-for-in-autumn-"
+   },
+   {
+    "titre": "How the weather affects carp in the autumn",
+    "editeur": "Carpology Magazine",
+    "url": "https://www.carpology.net/article/how-the-weather-affects-carp-in-the-autumn"
+   },
+   {
+    "titre": "How to keep catching",
+    "editeur": "Carpology Magazine",
+    "url": "https://www.carpology.net/article/how-to-keep-catching-"
+   },
+   {
+    "titre": "What happens when carp spawn?",
+    "editeur": "Carpology Magazine",
+    "url": "https://carpology.net/article/what-happens-when-carp-spawn"
+   },
+   {
+    "titre": "Carp love summer too!",
+    "editeur": "Carpology Magazine",
+    "url": "https://www.carpology.net/article/carp-love-summer-too"
+   },
+   {
+    "titre": "Preparing your fishery for the summer – Environment Agency: For homes and habitats.",
+    "editeur": "Environment Agency (blog officiel)",
+    "url": "https://environmentagency.blog.gov.uk/2022/07/08/preparing-your-fishery-for-the-summer"
+   },
+   {
+    "titre": "Respecting the coarse fish close season and why we enforce it – Environment Agency: For homes and habitats.",
+    "editeur": "Environment Agency (blog officiel)",
+    "url": "https://environmentagency.blog.gov.uk/2023/03/15/respecting-the-coarse-fish-close-season-and-why-we-enforce-it/"
+   },
+   {
+    "titre": "Cyprinus carpio, Common carp : fisheries, aquaculture, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://fishbase.se/summary/1450"
+   },
+   {
+    "titre": "Extreme heat: Environment Agency calls on public to help protect fish - GOV.UK",
+    "editeur": "Environment Agency (gov.uk)",
+    "url": "https://www.gov.uk/government/news/extreme-heat-environment-agency-calls-on-public-to-help-protect-fish"
+   },
+   {
+    "titre": "Anglers urged to take care when fishing during hot conditions - GOV.UK",
+    "editeur": "Environment Agency (gov.uk)",
+    "url": "https://www.gov.uk/government/news/anglers-urged-to-take-care-when-fishing-during-hot-conditions"
+   },
+   {
+    "titre": "landratsamt-roth.de",
+    "editeur": "Landratsamt Roth (Rothsee, Bayern)",
+    "url": "https://www.landratsamt-roth.de/uwao-api/web/files/bypath/Subportal - Rothsee/Tafel 7 Karpfen Schleie.pdf"
+   },
+   {
+    "titre": "Carp - Cyprinus carpio",
+    "editeur": "Murray-Darling Basin Authority",
+    "url": "https://www.mdb.fish/fish-fact-sheets/carp"
+   },
+   {
+    "titre": "nj.gov",
+    "editeur": "New Jersey Division of Fish and Wildlife",
+    "url": "https://www.nj.gov/dep/fgw/pdf/fishfact/carp.pdf"
+   },
+   {
+    "titre": "La carpe, un poisson allochtone recherché par de nombreux pêcheurs",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/39055/la-carpe-un-poisson-originaire-d-asie-centrale-recherche-par-de-nombreux-pecheurs"
+   },
+   {
+    "titre": "Pêche de la carpe en automne : techniques, appâts et conseils",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/52512/peche-de-la-carpe-en-automne-techniques-appats-et-conseils"
+   },
+   {
+    "titre": "La pêche de la carpe sous la canicule : des précautions à prendre",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/52149/la-peche-de-la-carpe-sous-la-canicule-des-precautions-a-prendre"
+   },
+   {
+    "titre": "Pêche de la carpe : les sessions rapides au coup du soir peuvent rapporter gros !",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/35926/carpe-les-peches-rapides-au-coup-du-soir-peuvent-rapporter-gros"
+   },
+   {
+    "titre": "Pêche à la carpe : désinfection du matériel, un geste essentiel",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/50685/desinfection-du-materiel-de-peche-a-la-carpe-un-geste-essentiel-pour-la-sante-des-poissons"
+   },
+   {
+    "titre": "Pêche de la carpe en été, alternance des postes, des types de pêche et des lieux",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/40872/la-peche-de-la-carpe-en-ete-alternez-pour-une-meilleure-optimisation"
+   },
+   {
+    "titre": "Pêche de la carpe en été, les approches incontournables pour réussir",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/40871/la-peche-de-la-carpe-en-ete-les-approches-incontournables"
+   },
+   {
+    "titre": "Pêche de la carpe en été, prendre en compte les conditions climatiques",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/40869/la-peche-de-la-carpe-en-ete-considerer-les-conditions-climatiques"
+   },
+   {
+    "titre": "Pêche de la carpe en hiver, les poissons sont toujours présents",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/38968/l-hiver-n-est-pas-l-ennemi-du-pecheur-de-carpes"
+   },
+   {
+    "titre": "Pêche de la carpe en hiver : les grandes règles à connaître pour réussir",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/38969/peche-de-la-carpe-en-hiver-les-grandes-regles"
+   },
+   {
+    "titre": "Pêche de la carpe en journée : double approche pour plus de touches",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/43278/peche-de-la-carpe-en-journee-double-approche-pour-plus-de-touches"
+   },
+   {
+    "titre": "Quels sont les bons gestes pour manipuler le poisson ?",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/31372/quelles-sont-les-bons-gestes-pour-manipuler-le-poisson"
+   },
+   {
+    "titre": "Starbaits Safety Sling, manipulations aisées des carpes dans l'eau",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/50245/le-starbaits-safety-sling-un-incontournable-des-manipulations-aisees-des-carpes-dans-l-eau"
+   },
+   {
+    "titre": "Tout savoir sur la pêche de la carpe au stick en hiver pour réussir",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/44606/tout-savoir-sur-la-peche-de-la-carpe-au-stick-en-hiver-pour-reussir"
+   },
+   {
+    "titre": "La virémie printanière de la carpe, une maladie à prendre au sérieux",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/40038/la-viremie-printaniere-de-la-carpe-une-maladie-a-prendre-au-serieux"
+   },
+   {
+    "titre": "10 conseils pour pêcher la carpe en eau froide, au coeur de l'hiver",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/35691/dix-conseils-pour-pecher-la-carpe-en-eau-froide-au-coeur-de-l-hiver"
+   },
+   {
+    "titre": "Overview of carp in Australia - PestSmart",
+    "editeur": "PestSmart (gouvernement australien)",
+    "url": "https://pestsmart.org.au/?p=10184"
+   },
+   {
+    "titre": "Carpe commune",
+    "editeur": "Gouvernement du Québec",
+    "url": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/faune/animaux-sauvages-quebec/fiches-especes-fauniques/carpe-commune"
+   },
+   {
+    "titre": "Leave Them Be! | Total Carp",
+    "editeur": "Total Carp Magazine",
+    "url": "https://www.totalcarpmagazine.com/node/584698"
+   }
+  ]
+ },
+ "chabot": {
+  "slug": "bullhead",
+  "latin": "Cottus gobio",
+  "categorie": "others",
+  "groupe": "others",
+  "milieu": "grande-riviere",
+  "migration": false,
+  "image": {
+   "src": "/images/species/chabot-13c21132.webp",
+   "w": 595,
+   "h": 208
+  },
+  "sources": [
+   {
+    "titre": "cantal.gouv.fr",
+    "editeur": "Muséum national d’Histoire naturelle, Cahiers d’habitats Natura 2000",
+    "url": "https://www.cantal.gouv.fr/contenu/telechargement/6577/72217/file/1163-fiche-Chabot_cle22727e.pdf"
+   },
+   {
+    "titre": "Cottus gobio, Bullhead : bait",
+    "editeur": "FishBase",
+    "url": "https://fishbase.se/summary/Cottus-gobio.html"
+   },
+   {
+    "titre": "wasserundboden.kea-bw.de",
+    "editeur": "KEA-BW (Land Baden-Württemberg)",
+    "url": "https://wasserundboden.kea-bw.de/sites/default/files/2021-10/Steckbrief-Groppe-final-ob.pdf"
+   },
+   {
+    "titre": "publications.naturalengland.org.uk",
+    "editeur": "Natural England (Tomlinson & Perrow 2003, Ecology of the Bullhead)",
+    "url": "https://publications.naturalengland.org.uk/file/111020"
+   },
+   {
+    "titre": "limnetica.net",
+    "editeur": "Limnetica (Asociación Ibérica de Limnología)",
+    "url": "https://www.limnetica.net/documentos/limnetica/limnetica-18-1-p-75.pdf"
+   },
+   {
+    "titre": "wildlifetrusts.org",
+    "editeur": "The Wildlife Trusts",
+    "url": "https://www.wildlifetrusts.org/wildlife-explorer/freshwater-fish/bullhead"
+   }
+  ]
+ },
+ "channel-catfish": {
+  "slug": "channel-catfish",
+  "latin": "Ictalurus punctatus",
+  "categorie": "predators",
+  "groupe": "predators",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/channel-catfish-7bef9696.webp",
+   "w": 875,
+   "h": 280
+  },
+  "sources": [
+   {
+    "titre": "Ictalurus punctatus, Channel catfish : fisheries, aquaculture, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Ictalurus-punctatus.html"
+   },
+   {
+    "titre": "Best Catfish Baits Today",
+    "editeur": "In-Fisherman",
+    "url": "https://www.in-fisherman.com/editorial/best-catfish-baits/153967"
+   },
+   {
+    "titre": "Spring Catfish Spawn Connection",
+    "editeur": "In-Fisherman",
+    "url": "https://www.in-fisherman.com/editorial/the-spring-catfish-spawn-connection/155780"
+   },
+   {
+    "titre": "Cold Water Channel Catfish",
+    "editeur": "In-Fisherman",
+    "url": "https://www.in-fisherman.com/editorial/cold-water-channel-catfish/155626"
+   },
+   {
+    "titre": "The Cold-Water Catfish Pattern You Need to Know",
+    "editeur": "In-Fisherman",
+    "url": "https://www.in-fisherman.com/editorial/coldwater-catfish-pattern-you-need-to-know/561730"
+   },
+   {
+    "titre": "Channel Catfish | Department of Natural Resources",
+    "editeur": "Iowa Department of Natural Resources",
+    "url": "https://www.iowadnr.gov/Fishing/Catfish-Fishing-Tips"
+   },
+   {
+    "titre": "Channel Catfish",
+    "editeur": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/discover-nature/field-guide/channel-catfish"
+   },
+   {
+    "titre": "Catfish: Tips For Fishing",
+    "editeur": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/fishing/species/catfish/catfish-tips-fishing"
+   },
+   {
+    "titre": "Big River Catfishing",
+    "editeur": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/fishing/species/catfish/big-river-catfishing"
+   },
+   {
+    "titre": "miteco.gob.es",
+    "editeur": "Ministerio para la Transición Ecológica (España)",
+    "url": "https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/conservacion-de-especies/ictalurus_puctatus_2013_tcm30-69918.pdf"
+   },
+   {
+    "titre": "Channel Catfish (Ictalurus punctatus)",
+    "editeur": "Texas Parks and Wildlife Department",
+    "url": "https://tpwd.texas.gov/huntwild/wild/species/ccf/"
+   }
+  ]
+ },
+ "chevesne": {
+  "slug": "chub",
+  "latin": "Squalius cephalus",
+  "categorie": "whites",
+  "groupe": "whites",
+  "milieu": "etang",
+  "migration": false,
+  "image": {
+   "src": "/images/species/chevesne-ff635b06.webp",
+   "w": 568,
+   "h": 216
+  },
+  "sources": [
+   {
+    "titre": "Expert Tips for Early Season River Fishing Success",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/early-season-river-fishing-tips"
+   },
+   {
+    "titre": "The two-cast rule for summer chub",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/the-two-cast-rule-for-summer-chub"
+   },
+   {
+    "titre": "Chub Fishing: A Comprehensive Guide to Catching in Winter",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/how-to-catch-chub-in-winter"
+   },
+   {
+    "titre": "Chub | Fish species",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/enjoy-the-waterways/fishing/fish-species/chub"
+   },
+   {
+    "titre": "Squalius cephalus, Chub : fisheries, gamefish",
+    "editeur": "FishBase",
+    "url": "https://fishbase.se/summary/4482"
+   },
+   {
+    "titre": "Le chevesne, un poisson à pêcher toute l'année de différentes manières",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/49867/le-chevesne-un-poisson-a-pecher-toute-l-annee-de-differentes-manieres"
+   },
+   {
+    "titre": "Pêche du chevesne, aborder la saison de l'automne de la bonne façon",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/49935/peche-du-chevesne-aborder-la-saison-de-l-automne-de-la-bonne-facon"
+   },
+   {
+    "titre": "Le chevesne en été : pêchez-le à vue aux imitations d'insectes !",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/34395/le-chevesne-en-ete-pechez-le-a-vue-aux-imitations-d-insectes"
+   },
+   {
+    "titre": "Pêche du chevesne en hiver, un poisson qui n'a pas peur du froid",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/41850/chevesne-d-hiver-un-combattant-qui-n-a-pas-peur-du-froid"
+   },
+   {
+    "titre": "Techniques de pêche responsables",
+    "editeur": "Gouvernement du Québec",
+    "url": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/bonnes-pratiques-activites-responsables-nature/peche-responsable/techniques-peche-responsable"
+   }
+  ]
+ },
+ "coregone": {
+  "slug": "whitefish-group",
+  "latin": "Coregonus spp.",
+  "categorie": "salmonids",
+  "groupe": "salmonids",
+  "milieu": "petite-riviere",
+  "migration": false,
+  "image": {
+   "src": "/images/species/coregone-98f565ac.webp",
+   "w": 557,
+   "h": 180
+  },
+  "sources": [
+   {
+    "titre": "Lake Whitefish (Coregonus clupeaformis)",
+    "editeur": "Pêches et Océans Canada",
+    "url": "https://www.dfo-mpo.gc.ca/species-especes/profiles-profils/lake-whitefish-grand-coregone-eng.html"
+   },
+   {
+    "titre": "Coregonus clupeaformis, Lake whitefish : fisheries, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Coregonus-clupeaformis.html"
+   },
+   {
+    "titre": "Coregonus lavaretus, European whitefish : fisheries, aquaculture, gamefish",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Coregonus-lavaretus.html"
+   },
+   {
+    "titre": "Ice Fishing Giant Whitefish",
+    "editeur": "In-Fisherman",
+    "url": "https://www.in-fisherman.com/editorial/ice-fishing-giant-whitefish/156871"
+   },
+   {
+    "titre": "Whitefish: Catch More This Ice Fishing Season - In-Fisherman",
+    "editeur": "In-Fisherman",
+    "url": "https://www.in-fisherman.com/editorial/ice-fishing-for-whitefish/153697"
+   },
+   {
+    "titre": "Spot the Difference: Lake Whitefish and Tulibee Identificati",
+    "editeur": "In-Fisherman",
+    "url": "https://www.in-fisherman.com/editorial/spot-the-difference-lake-whitefish-and-tulibee-identification-guide/547110"
+   },
+   {
+    "titre": "michigan.gov",
+    "editeur": "Michigan Department of Natural Resources",
+    "url": "https://www.michigan.gov/dnr/education/michigan-species/fish-species/lake-whitefish"
+   },
+   {
+    "titre": "Découvrir la pêche du corégone, une pêche passionnante et atypique",
+    "editeur": "Pêche.com",
+    "url": "https://www.peche.com/article/49631/decouvrir-la-peche-du-coregone-une-peche-passionnante-et-atypique"
+   },
+   {
+    "titre": "petri-heil.ch",
+    "editeur": "Petri-Heil (magazine suisse de pêche)",
+    "url": "https://www.petri-heil.ch/fr/coregone--le-poissonpain-suisse--933"
+   },
+   {
+    "titre": "Grand corégone",
+    "editeur": "Gouvernement du Québec",
+    "url": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/faune/animaux-sauvages-quebec/fiches-especes-fauniques/grand-coregone"
+   }
+  ]
+ },
+ "crappie": {
+  "slug": "black-crappie",
+  "latin": "Pomoxis nigromaculatus",
+  "categorie": "predators",
+  "groupe": "ailleurs",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/crappie-1f87ed6c.webp",
+   "w": 555,
+   "h": 280
+  },
+  "sources": [
+   {
+    "titre": "Pomoxis nigromaculatus, Black crappie : fisheries, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Pomoxis-nigromaculatus.html"
+   },
+   {
+    "titre": "How to Catch Fall Crappie: Where Fish Go and How to Find The",
+    "editeur": "Game & Fish",
+    "url": "https://www.gameandfishmag.com/editorial/how-to-catch-fall-crappie/561234"
+   },
+   {
+    "titre": "Late-Summer Crappie Fishing: Where to Find Fish, Best Baits",
+    "editeur": "Game & Fish",
+    "url": "https://www.gameandfishmag.com/editorial/Late-Summer-Crappie-Fishing-Where-to-Find-Fish-Best-Baits-and-Hot-Weather-Tactics/559790"
+   },
+   {
+    "titre": "Spring Crappie Fishing in the South: Edge Tactics That Work",
+    "editeur": "Game & Fish",
+    "url": "https://www.gameandfishmag.com/editorial/crappie-fishing-edges-during-spawn/548891"
+   },
+   {
+    "titre": "Crappie: Ultimate Guide to Cash in on the Spring Action",
+    "editeur": "Game & Fish",
+    "url": "https://www.gameandfishmag.com/editorial/ultimate-guide-to-spring-crappie/547813"
+   },
+   {
+    "titre": "Crappie | Department of Natural Resources",
+    "editeur": "Iowa Department of Natural Resources",
+    "url": "https://www.iowadnr.gov/things-do/fishing/iowa-fish-species/crappie"
+   },
+   {
+    "titre": "Black Crappie",
+    "editeur": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/discover-nature/field-guide/black-crappie"
+   },
+   {
+    "titre": "Fishing For Panfish - NYSDEC",
+    "editeur": "New York State Department of Environmental Conservation",
+    "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/learn-to-fish/tips-skills/panfish"
+   },
+   {
+    "titre": "Expert Tips for Catching Fall Crappies — The Hottest Bite That You've Been Missing Out On",
+    "editeur": "Outdoor Life",
+    "url": "https://www.outdoorlife.com/fishing/fall-crappie-fishing-expert-tips/"
+   },
+   {
+    "titre": "How to Catch Crappie",
+    "editeur": "Outdoor Life",
+    "url": "https://www.outdoorlife.com/fishing/how-to-catch-crappie/"
+   },
+   {
+    "titre": "Black Crappie | ontario.ca",
+    "editeur": "Gouvernement de l’Ontario",
+    "url": "https://www.ontario.ca/page/black-crappie"
+   },
+   {
+    "titre": "SCDNR - Fish - Species - Black crappie",
+    "editeur": "South Carolina Department of Natural Resources",
+    "url": "https://dnr.sc.gov/fish/species/blackcrappie.html"
+   },
+   {
+    "titre": "Black Crappie",
+    "editeur": "Virginia DWR",
+    "url": "https://dwr.virginia.gov/wildlife/information/black-crappie/"
+   }
+  ]
+ },
+ "cristivomer": {
+  "slug": "lake-trout",
+  "latin": "Salvelinus namaycush",
+  "categorie": "salmonids",
+  "groupe": "salmonids",
+  "milieu": "petite-riviere",
+  "migration": false,
+  "image": {
+   "src": "/images/species/cristivomer-5181d853.webp",
+   "w": 584,
+   "h": 200
+  },
+  "sources": [
+   {
+    "titre": "Lake Trout Species Profile, Alaska Department of Fish and Game",
+    "editeur": "Alaska Department of Fish and Game",
+    "url": "https://www.adfg.alaska.gov/index.cfm?adfg=laketrout.printerfriendly"
+   },
+   {
+    "titre": "Salvelinus namaycush, Lake trout : fisheries, aquaculture, gamefish",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Salvelinus-namaycush.html"
+   },
+   {
+    "titre": "Bilan des introductions de salmonidés dans les lacs et ruisseaux d'altitude des Hautes-Pyrénées",
+    "editeur": "Bulletin Français de la Pêche et de la Pisciculture (EDP Sciences)",
+    "url": "https://www.kmae-journal.org/articles/kmae/abs/1997/01/kmae199734434518/kmae199734434518.html"
+   },
+   {
+    "titre": "Lake trout, Michigan DNR",
+    "editeur": "Michigan Department of Natural Resources",
+    "url": "https://www.michigan.gov/dnr/education/michigan-species/fish-species/lake-trout"
+   },
+   {
+    "titre": "Lake Trout | State of New Hampshire Fish and Game",
+    "editeur": "New Hampshire Fish and Game Department",
+    "url": "https://www.wildlife.nh.gov/fishing-new-hampshire/fish-species-nh/lake-trout"
+   },
+   {
+    "titre": "Lake Trout | ontario.ca",
+    "editeur": "Government of Ontario",
+    "url": "https://www.ontario.ca/page/lake-trout"
+   },
+   {
+    "titre": "Fishing limits, size restrictions and catch and release | ontario.ca",
+    "editeur": "Government of Ontario",
+    "url": "https://www.ontario.ca/page/fishing-limits-size-restrictions-and-catch-and-release"
+   },
+   {
+    "titre": "Plan de gestion du touladi",
+    "editeur": "Gouvernement du Québec",
+    "url": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/faune/gestion-faune-habitats-fauniques/gestion-especes-fauniques/plans-gestion/touladi"
+   },
+   {
+    "titre": "Touladi",
+    "editeur": "Gouvernement du Québec",
+    "url": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/faune/animaux-sauvages-quebec/fiches-especes-fauniques/touladi"
+   },
+   {
+    "titre": "Lake Trout (Salvelinus namaycush)",
+    "editeur": "U.S. Fish & Wildlife Service",
+    "url": "https://www.fws.gov/species/lake-trout-salvelinus-namaycush"
+   }
+  ]
+ },
+ "dorado": {
+  "slug": "dorado",
+  "latin": "Salminus brasiliensis",
+  "categorie": "predators",
+  "groupe": "ailleurs",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/dorado-da4a3793.webp",
+   "w": 849,
+   "h": 280
+  },
+  "sources": [
+   {
+    "titre": "web.archive.org",
+    "editeur": "Acta Scientiarum. Biological Sciences (UEM)",
+    "url": "http://web.archive.org/web/20171204084033id_/http://periodicos.uem.br:80/ojs/index.php/ActaSciBiolSci/article/download/2698/2016"
+   },
+   {
+    "titre": "Brasil - Feeding pattern of Salminus maxillosus (Pisces, Characidae) at Cachoeira das Emas, Mogi-Guaçu River (São Paulo State, Southeast Brazil) Feeding pattern of Salminus maxillosus (Pisces, Characidae) at Cachoeira das Emas, Mogi-Guaçu River (São Paulo State, Southeast Brazil)",
+    "editeur": "Revista Brasileira de Biologia (SciELO)",
+    "url": "http://www.scielo.br/scielo.php?script=sci_arttext&pid=S0034-71082001000200009"
+   },
+   {
+    "titre": "Salminus brasiliensis, Dorado : fisheries, aquaculture, gamefish",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Salminus-brasiliensis.html"
+   },
+   {
+    "titre": "Chasing Gold",
+    "editeur": "Global FlyFisher",
+    "url": "https://globalflyfisher.com/fish-better-global/chasing-gold"
+   },
+   {
+    "titre": "Dorado",
+    "editeur": "Global FlyFisher",
+    "url": "https://globalflyfisher.com/fish-better-global/dorado"
+   },
+   {
+    "titre": "Game Fish Database",
+    "editeur": "International Game Fish Association",
+    "url": "https://igfa.org/game-fish-database?search_type=SpeciesID&search_term_1=126"
+   },
+   {
+    "titre": "scielo.br",
+    "editeur": "Neotropical Ichthyology (SciELO)",
+    "url": "https://www.scielo.br/j/ni/a/kM9q6vs5P5ZrTDS3XF79d6s/?lang=en&format=pdf"
+   },
+   {
+    "titre": "Dorados invernales con mosca en San Fernando | Weekend",
+    "editeur": "Weekend (Editorial Perfil)",
+    "url": "https://weekend.perfil.com/noticias/pesca/dorados-invernales-con-mosca-en-san-fernando.phtml"
+   },
+   {
+    "titre": "Junio terminó con dorados a pocos kilómetros de Capital Federal | Weekend",
+    "editeur": "Weekend (Editorial Perfil)",
+    "url": "https://weekend.perfil.com/noticias/pesca/junio-termino-con-dorados-a-pocos-kilometros-de-capital-federal.phtml"
+   },
+   {
+    "titre": "Puerto Piracuá, un rincón del Paraná para dar con dorados y surubíes | Weekend",
+    "editeur": "Weekend (Editorial Perfil)",
+    "url": "https://weekend.perfil.com/noticias/pesca/puerto-piracua-un-rincon-del-parana-para-dar-con-dorados-y-surubies.phtml"
+   },
+   {
+    "titre": "Mensaje firme contra la depredación: el dorado no se toca en los ríos santiagueños | Weekend",
+    "editeur": "Weekend (Editorial Perfil)",
+    "url": "https://weekend.perfil.com/noticias/pesca/mensaje-firme-contra-la-depredacion-el-dorado-no-se-toca-en-los-rios-santiaguenos.phtml"
+   }
+  ]
+ },
+ "epinoche": {
+  "slug": "three-spined-stickleback",
+  "latin": "Gasterosteus aculeatus",
+  "categorie": "others",
+  "groupe": "others",
+  "milieu": "grande-riviere",
+  "migration": false,
+  "image": {
+   "src": "/images/species/epinoche-02476004.webp",
+   "w": 554,
+   "h": 174
+  },
+  "sources": [
+   {
+    "titre": "Three-spined stickleback | Types of fish",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/enjoy-the-waterways/fishing/fish-species/three-spined-stickleback"
+   },
+   {
+    "titre": "dafv.de",
+    "editeur": "Deutscher Angelfischerverband (DAFV)",
+    "url": "https://www.dafv.de/images/dafv/fisch_des_jahres/fdj_2018_-_borschuere_-_stichling-lq.pdf"
+   },
+   {
+    "titre": "Fisch des Jahres 2018: Dreistachliger Stichling (Gasterosteus aculeatus)",
+    "editeur": "Deutscher Angelfischerverband (DAFV)",
+    "url": "https://www.dafv.de/projekte/fisch-des-jahres/fisch-des-jahres-2018-der-dreistachlige-stichling"
+   },
+   {
+    "titre": "Gasterosteus aculeatus, Three-spined stickleback : fisheries, aquarium",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Gasterosteus-aculeatus.html"
+   },
+   {
+    "titre": "Three-spined stickleback (Gasterosteus aculeatus)",
+    "editeur": "Inland Fisheries Ireland",
+    "url": "https://www.fisheriesireland.ie/species/three-spined-stickleback-gasterosteus-aculeatus"
+   }
+  ]
+ },
+ "gardon": {
+  "slug": "roach",
+  "latin": "Rutilus rutilus",
+  "categorie": "whites",
+  "groupe": "whites",
+  "milieu": "etang",
+  "migration": false,
+  "image": {
+   "src": "/images/species/gardon-f387f6ae.webp",
+   "w": 538,
+   "h": 228
+  },
+  "sources": [
+   {
+    "titre": "Discover expert tips for catching a net full of roach on the canal this autumn. Learn about the best fishing spots, effective baits, and essential techniques to maximise your catch.",
+    "editeur": "Angling Times",
+    "url": "https://www.anglingtimes.co.uk/advice/tips/catch-a-net-full-of-roach-on-the-canal-autumn-tips"
+   },
+   {
+    "titre": "Expert Tips for Early Season River Fishing Success",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/early-season-river-fishing-tips"
+   },
+   {
+    "titre": "Catch more roach on the pole",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/catch-more-roach-on-the-pole"
+   },
+   {
+    "titre": "20 of the best summer fishing tips",
+    "editeur": "Angling Times",
+    "url": "https://www.anglingtimes.co.uk/advice/tips/20-of-the-best-summer-fishing-tips/"
+   },
+   {
+    "titre": "Hemp and tares fishing bait guide",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/things-to-do/fishing/learn-to-fish/fishing-baits/hemp-and-tares"
+   },
+   {
+    "titre": "Roach freshwater fish species",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/things-to-do/fishing/caring-for-our-fish/freshwater-fish-species/roach"
+   },
+   {
+    "titre": "Rutilus rutilus, Roach : fisheries, aquaculture, gamefish",
+    "editeur": "FishBase",
+    "url": "https://fishbase.se/summary/272"
+   },
+   {
+    "titre": "Freshwater rod fishing rules: Overview - GOV.UK",
+    "editeur": "GOV.UK (Environment Agency)",
+    "url": "https://www.gov.uk/freshwater-rod-fishing-rules/fishing-close-seasons"
+   },
+   {
+    "titre": "Roach (Rutilus rutilus)",
+    "editeur": "Inland Fisheries Ireland",
+    "url": "https://fisheriesireland.ie/species/roach-rutilus-rutilus"
+   },
+   {
+    "titre": "Les différents appâts pour pêcher les poissons blancs : les bases",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/52081/les-differents-appats-pour-pecher-les-poissons-blancs-les-bases"
+   },
+   {
+    "titre": "Pêcher pendant les fortes chaleurs et en période de canicule",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/51966/pecher-pendant-les-fortes-chaleurs-et-en-periode-de-canicule"
+   },
+   {
+    "titre": "Pêche au coup du gardon en hiver, comment réussir ses sorties ?",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/39143/la-peche-au-coup-du-gardon-en-hiver-comment-reussir-ses-sorties"
+   },
+   {
+    "titre": "Pêche du gardon au coup en hiver, présenter l'esche au ras du fond",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/41835/peche-au-coup-du-gardon-a-l-olivette-mieux-que-la-plombee-cendree-quand-les-temperatures-descendent"
+   }
+  ]
+ },
+ "golden-perch": {
+  "slug": "golden-perch",
+  "latin": "Macquaria ambigua",
+  "categorie": "predators",
+  "groupe": "ailleurs",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/golden-perch-808eb163.webp",
+   "w": 623,
+   "h": 280
+  },
+  "sources": [
+   {
+    "titre": "dpird.nsw.gov.au",
+    "editeur": "NSW Department of Primary Industries",
+    "url": "https://www.dpird.nsw.gov.au/dpi/fishing/recreational-fishing/responsible-fishing/catch-and-release"
+   },
+   {
+    "titre": "Macquaria ambigua, Golden perch : fisheries, aquaculture, gamefish",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Macquaria-ambigua.html"
+   },
+   {
+    "titre": "Summertime golden tactics",
+    "editeur": "Fishing Monthly",
+    "url": "https://fishingmonthly.com.au/summertime-golden-tactics/"
+   },
+   {
+    "titre": "Spring time yellowbelly",
+    "editeur": "Fishing Monthly",
+    "url": "https://fishingmonthly.com.au/spring-time-yellowbelly/"
+   },
+   {
+    "titre": "Bottom bouncing for yellowbelly",
+    "editeur": "Fishing Monthly",
+    "url": "https://fishingmonthly.com.au/bottom-bouncing-for-yellowbelly/"
+   },
+   {
+    "titre": "Chasing winter natives - Fishing World Australia",
+    "editeur": "Fishing World",
+    "url": "https://fishingworld.com.au/how-to/chasing-winter-natives/"
+   },
+   {
+    "titre": "Fishing the Riverina region - Fishing World Australia",
+    "editeur": "Fishing World",
+    "url": "https://fishingworld.com.au/how-to/fishing-the-riverina-region/"
+   },
+   {
+    "titre": "Golden perch - Macquaria ambigua ambigua",
+    "editeur": "Murray–Darling Basin Authority",
+    "url": "https://mdb.fish/fish-fact-sheets/golden-perch"
+   },
+   {
+    "titre": "Golden Perch, Macquaria ambigua (Richardson, 1845) - The Australian Museum",
+    "editeur": "Australian Museum",
+    "url": "https://australian.museum/learn/animals/fishes/golden-perch-macquaria-ambigua/"
+   },
+   {
+    "titre": "Native Fish Australia",
+    "editeur": "Native Fish Australia",
+    "url": "https://www.nativefish.asn.au/home/page/Golden-Perch"
+   },
+   {
+    "titre": "vfa.vic.gov.au",
+    "editeur": "Victorian Fisheries Authority",
+    "url": "https://vfa.vic.gov.au/education/fishing-info-for-kids/lets-go-fishing-card-golden-perch"
+   },
+   {
+    "titre": "vfa.vic.gov.au",
+    "editeur": "Victorian Fisheries Authority",
+    "url": "https://vfa.vic.gov.au/education/fish-species/golden-perch"
+   }
+  ]
+ },
+ "goujon": {
+  "slug": "gudgeon",
+  "latin": "Gobio gobio",
+  "categorie": "whites",
+  "groupe": "whites",
+  "milieu": "etang",
+  "migration": false,
+  "image": {
+   "src": "/images/species/goujon-9f9b3be7.webp",
+   "w": 536,
+   "h": 176
+  },
+  "sources": [
+   {
+    "titre": "Canal Fishing Bait Plan: How to Catch More and Bigger Fish",
+    "editeur": "Angling Times",
+    "url": "https://www.anglingtimes.co.uk/advice/tips/canal-fishing-bait-plan-bigger-catches/"
+   },
+   {
+    "titre": "Gudgeon freshwater fish species",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/things-to-do/fishing/caring-for-our-fish/freshwater-fish-species/gudgeon"
+   },
+   {
+    "titre": "In praise of the gudgeon (part 2)",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/things-to-do/fishing/the-fisheries-and-angling-team/in-praise-of-the-gudgeon-part-2"
+   },
+   {
+    "titre": "federationpeche44.fr",
+    "editeur": "Fédération de pêche de Loire-Atlantique",
+    "url": "https://www.federationpeche44.fr/wp-content/uploads/2016/01/blancs-avec-moulinet-light.pdf"
+   },
+   {
+    "titre": "Gobio gobio, Gudgeon : fisheries, aquarium, bait",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Gobio-gobio.html"
+   },
+   {
+    "titre": "Gudgeon (Gobio gobio)",
+    "editeur": "Inland Fisheries Ireland",
+    "url": "https://www.fisheriesireland.ie/species/gudgeon-gobio-gobio"
+   },
+   {
+    "titre": "Le Goujon (Gobio gobio) | OPSN",
+    "editeur": "UFBSN (fédérations de pêche du bassin Seine-Normandie)",
+    "url": "https://www.observatoire-poissons-seine-normandie.fr/poissons/goujon/"
+   },
+   {
+    "titre": "Gobio gobio",
+    "editeur": "STOREFISH (base de traits de reproduction)",
+    "url": "https://www.storefish.org/species/gobio-gobio"
+   }
+  ]
+ },
+ "gremille": {
+  "slug": "ruffe",
+  "latin": "Gymnocephalus cernua",
+  "categorie": "others",
+  "groupe": "others",
+  "milieu": "grande-riviere",
+  "migration": false,
+  "image": {
+   "src": "/images/species/gremille-fcbf4d61.webp",
+   "w": 526,
+   "h": 232
+  },
+  "sources": [
+   {
+    "titre": "Ruffe | Fish species",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/things-to-do/fishing/caring-for-our-fish/freshwater-fish-species/ruffe"
+   },
+   {
+    "titre": "Gymnocephalus cernua, Ruffe : fisheries, gamefish, bait",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Gymnocephalus-cernua.html"
+   },
+   {
+    "titre": "Hölker & Thiel 1998, Biology of Ruffe: a review of selected aspects from European literature",
+    "editeur": "Journal of Great Lakes Research",
+    "url": "https://www.reabic.net/publ/Holker_Thiel_1998.pdf"
+   },
+   {
+    "titre": "Ogle 1998, A synopsis of the biology and life history of ruffe",
+    "editeur": "Journal of Great Lakes Research",
+    "url": "https://www.reabic.net/publ/Ogle_1998.pdf"
+   },
+   {
+    "titre": "La Grémille (Gymnocephalus cernua) | OPSN",
+    "editeur": "Observatoire des poissons du bassin Seine-Normandie",
+    "url": "https://www.observatoire-poissons-seine-normandie.fr/poissons/gremille/"
+   }
+  ]
+ },
+ "hotu": {
+  "slug": "nase",
+  "latin": "Chondrostoma nasus",
+  "categorie": "whites",
+  "groupe": "whites",
+  "milieu": "etang",
+  "migration": false,
+  "image": {
+   "src": "/images/species/hotu-942d71d6.webp",
+   "w": 561,
+   "h": 216
+  },
+  "sources": [
+   {
+    "titre": "Neujahrs-Nase",
+    "editeur": "Blinker",
+    "url": "https://www.blinker.de/angelmethoden/friedfischangeln/news/neujahrs-nase/"
+   },
+   {
+    "titre": "Pracht-Nase: Ein Zentimeter zum Rekord",
+    "editeur": "Blinker",
+    "url": "https://www.blinker.de/angelmethoden/friedfischangeln/news/pracht-nase-ein-zentimeter-zum-rekord/"
+   },
+   {
+    "titre": "Steckbrief Nase: Wissenswertes über diesen Fisch",
+    "editeur": "Blinker",
+    "url": "https://www.blinker.de/angelmethoden/friedfischangeln/angeltipps/steckbrief-nase/"
+   },
+   {
+    "titre": "Die Nasen kehren zu ihren Laichplätzen zurück",
+    "editeur": "Kanton Basel-Stadt",
+    "url": "https://www.bs.ch/medienmitteilungen/wsu/2015-die-nasen-kehren-zu-ihren-laichplaetzen-zurueck"
+   },
+   {
+    "titre": "Fisch des Jahres 2020: Die Nase (Chondrostoma nasus)",
+    "editeur": "Deutscher Angelfischerverband (DAFV)",
+    "url": "https://www.dafv.de/projekte/fisch-des-jahres/die-nase-ist-der-fisch-des-jahres-2020"
+   },
+   {
+    "titre": "dafv.de",
+    "editeur": "Deutscher Angelfischerverband (DAFV)",
+    "url": "https://www.dafv.de/images/dafv/fisch_des_jahres/fdj_2020_-_broschuere_-_Nase-lq.pdf"
+   },
+   {
+    "titre": "Chondrostoma nasus, Common nase : fisheries, aquarium",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Chondrostoma-nasus.html"
+   },
+   {
+    "titre": "Le Hotu (Chondrostoma nasus) | OPSN",
+    "editeur": "Observatoire des poissons du bassin Seine-Normandie",
+    "url": "https://www.observatoire-poissons-seine-normandie.fr/poissons/hotu/"
+   },
+   {
+    "titre": "orbi.uliege.be",
+    "editeur": "Université de Liège (ORBi)",
+    "url": "https://orbi.uliege.be/bitstream/2268/5857/1/JAI-Nase-2008.pdf"
+   }
+  ]
+ },
+ "huchen": {
+  "slug": "huchen",
+  "latin": "Hucho hucho",
+  "categorie": "predators",
+  "groupe": "predators",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/huchen-fec41d0b.webp",
+   "w": 569,
+   "h": 190
+  },
+  "sources": [
+   {
+    "titre": "Hucho hucho | BFN",
+    "editeur": "Bundesamt für Naturschutz",
+    "url": "https://www.bfn.de/artenportraits/hucho-hucho"
+   },
+   {
+    "titre": "Abenteuer Huchenangeln: Was beim Donaulachs wichtig ist",
+    "editeur": "Blinker",
+    "url": "https://www.blinker.de/angelmethoden/raubfischangeln/angeltipps/abenteuer-huchenangeln-was-beim-donaulachs-wichtig-ist/"
+   },
+   {
+    "titre": "Steckbrief Huchen: Das ist der König der Flüsse",
+    "editeur": "Blinker",
+    "url": "https://www.blinker.de/angelmethoden/raubfischangeln/angelsport/steckbrief-huchen/"
+   },
+   {
+    "titre": "Mythos Huchen - im Winter auf den König der Flüsse",
+    "editeur": "Blinker",
+    "url": "https://www.blinker.de/angelmethoden/angeln-allgemein/angeltipps/mythos-huchen-im-winter-auf-den-koenig-der-fluesse/"
+   },
+   {
+    "titre": "Fisch des Jahres 2015: Huchen (Hucho hucho)",
+    "editeur": "Deutscher Angelfischerverband",
+    "url": "https://www.dafv.de/projekte/fisch-des-jahres/fisch-des-jahres-2015-huchen-hucho-hucho"
+   },
+   {
+    "titre": "fao.org",
+    "editeur": "FAO",
+    "url": "https://www.fao.org/4/05335e/05335e.pdf"
+   },
+   {
+    "titre": "Hucho hucho, Huchen : fisheries, aquaculture, gamefish",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Hucho-hucho.html"
+   },
+   {
+    "titre": "Hucho Hucho: So Nice You Say It Twice - Flylords Mag",
+    "editeur": "Flylords",
+    "url": "https://flylordsmag.com/hucho-hucho-europes-taimen/"
+   },
+   {
+    "titre": "balkanrivers.net",
+    "editeur": "EuroNatur et RiverWatch",
+    "url": "https://balkanrivers.net/sites/default/files/Huchen_Study_2015.pdf"
+   }
+  ]
+ },
+ "ide": {
+  "slug": "ide",
+  "latin": "Leuciscus idus",
+  "categorie": "whites",
+  "groupe": "whites",
+  "milieu": "etang",
+  "migration": false,
+  "image": {
+   "src": "/images/species/ide-7b0f3869.webp",
+   "w": 528,
+   "h": 210
+  },
+  "sources": [
+   {
+    "titre": "Catching Ide On Commercials | Tips and Tricks",
+    "editeur": "Angling Times",
+    "url": "https://www.anglingtimes.co.uk/advice/tips/catching-ide-on-commercials/"
+   },
+   {
+    "titre": "Aland gezielt feedern – kraftvolle Fische an der Feederrute",
+    "editeur": "BLINKER",
+    "url": "https://www.blinker.de/angelmethoden/friedfischangeln/angeltipps/aland-gezielt-feedern-kraftvolle-fische-an-der-feederrute/"
+   },
+   {
+    "titre": "Steckbrief Aland - Lerne den Aland kennen und beangel ihn gezielt!",
+    "editeur": "BLINKER",
+    "url": "https://www.blinker.de/angelmethoden/friedfischangeln/angelsport/steckbrief-aland/"
+   },
+   {
+    "titre": "Leuciscus idus, Ide : fisheries, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Leuciscus-idus.html"
+   },
+   {
+    "titre": "Vistip: op winde met de drijvende broodkorst | Sportvisunie",
+    "editeur": "Sportvisunie (Sportvisserij Nederland)",
+    "url": "https://www.sportvisunie.nl/nl/nieuws-media/actualiteiten/vistip-op-winde-met-de-drijvende-broodkorst-video"
+   },
+   {
+    "titre": "Winde uit het Valleikanaal in aflevering één seizoen 2024 | Sportvisunie",
+    "editeur": "Sportvisunie (Sportvisserij Nederland)",
+    "url": "https://www.sportvisunie.nl/nl/nieuws-media/actualiteiten/winde-uit-het-valleikanaal-in-aflevering-een-seizoen-2024-video"
+   },
+   {
+    "titre": "Aflevering 5 VIS TV: Waalse megawindes | Sportvisunie",
+    "editeur": "Sportvisunie (Sportvisserij Nederland)",
+    "url": "https://www.sportvisunie.nl/nl/nieuws-media/actualiteiten/aflevering-5-vis-tv-waalse-megawindes-video"
+   },
+   {
+    "titre": "Winde | Sportvisunie",
+    "editeur": "Sportvisunie (Sportvisserij Nederland)",
+    "url": "https://www.sportvisunie.nl/nl/sportvissen-in-nederland/vissoorten/winde"
+   }
+  ]
+ },
+ "iwana": {
+  "slug": "iwana",
+  "latin": "Salvelinus leucomaenis",
+  "categorie": "salmonids",
+  "groupe": "ailleurs",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/iwana-419e5699.webp",
+   "w": 882,
+   "h": 280
+  },
+  "sources": [
+   {
+    "titre": "sites.warnercnr.colostate.edu",
+    "editeur": "Colorado State University (Fausch et al. 2024, revue scientifique)",
+    "url": "https://sites.warnercnr.colostate.edu/kanno/wp-content/uploads/sites/112/2024/11/Fausch-et-al-2024-Japanese-native-charr-review.pdf"
+   },
+   {
+    "titre": "Salvelinus leucomaenis, Whitespotted char : fisheries, aquaculture, gamefish",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Salvelinus-leucomaenis.html"
+   },
+   {
+    "titre": "ifarc.metro.tokyo.lg.jp",
+    "editeur": "Centre de recherche sur les pêches de Tokyo (Takase 2023)",
+    "url": "https://www.ifarc.metro.tokyo.lg.jp/survey/uploads/f873d574a1ec5a7fc9cb7bfb9b49a436.pdf"
+   },
+   {
+    "titre": "イワナ狙いの渓流ルアー釣り【シーズンごとの釣り方】 早春から秋までの攻略法を完全網羅 | TSURINEWS",
+    "editeur": "TSURINEWS (rédaction de presse halieutique)",
+    "url": "https://tsurinews.jp/340739/"
+   },
+   {
+    "titre": "イワナ狙いの渓流ルアー釣り【シーズンごとの釣り方】 早春から秋までの攻略法を完全網羅 | TSURINEWS - Part 2",
+    "editeur": "TSURINEWS (rédaction de presse halieutique)",
+    "url": "https://tsurinews.jp/340739/2/"
+   },
+   {
+    "titre": "季節別の渓流テンカラ釣り完全ガイド シーズンごとの魚の行動と毛鉤の選び方を大公開 | TSURINEWS",
+    "editeur": "TSURINEWS (rédaction de presse halieutique)",
+    "url": "https://tsurinews.jp/341985/"
+   },
+   {
+    "titre": "季節別の渓流テンカラ釣り完全ガイド シーズンごとの魚の行動と毛鉤の選び方を大公開 | TSURINEWS - Part 2",
+    "editeur": "TSURINEWS (rédaction de presse halieutique)",
+    "url": "https://tsurinews.jp/341985/2/"
+   },
+   {
+    "titre": "渓流釣りの仕掛けと釣り方。エサでヤマメ・アマゴ・イワナを釣るための基礎",
+    "editeur": "つり人社 (rédaction de Gekkan Tsuribito)",
+    "url": "https://web.tsuribito.co.jp/beginner/mountain-stream-bait-fishing-howto"
+   },
+   {
+    "titre": "日本のイワナ全6亜種。専門家が解説する種類と特異な生態",
+    "editeur": "つり人社 (rédaction de Gekkan Tsuribito)",
+    "url": "https://web.tsuribito.co.jp/beginner/iwana-trout-species-ecology"
+   },
+   {
+    "titre": "名手が教える渓流ルアー釣り。ミノーの連続トゥイッチから覚えよう",
+    "editeur": "つり人社 (rédaction de Gekkan Tsuribito)",
+    "url": "https://web.tsuribito.co.jp/beginner/trout-lure-guide"
+   },
+   {
+    "titre": "【テンカラ釣り入門】毛バリは3秒流せばOK！最初の1匹を釣るための、名手の仕掛けと釣り方",
+    "editeur": "つり人社 (rédaction de Gekkan Tsuribito)",
+    "url": "https://web.tsuribito.co.jp/beginner/tenkara-howto"
+   },
+   {
+    "titre": "全国渓流釣り解禁速報",
+    "editeur": "Fédération nationale des coopératives de pêche en eau douce du Japon (全内漁連)",
+    "url": "https://www.naisuimen.or.jp/fising/keiryu.html"
+   }
+  ]
+ },
+ "lamproie-riviere": {
+  "slug": "river-lamprey",
+  "latin": "Lampetra fluviatilis",
+  "categorie": "others",
+  "groupe": "others",
+  "milieu": "grande-riviere",
+  "migration": true,
+  "image": {
+   "src": "/images/species/lamproie-riviere-a809b7ea.webp",
+   "w": 616,
+   "h": 84
+  },
+  "sources": [
+   {
+    "titre": "borenv.net",
+    "editeur": "Boreal Environment Research",
+    "url": "https://www.borenv.net/BER/archive/pdfs/ber20/ber20-120.pdf"
+   },
+   {
+    "titre": "Lampetra fluviatilis, River lamprey : fisheries, bait",
+    "editeur": "FishBase",
+    "url": "https://fishbase.se/summary/Lampetra-fluviatilis.html"
+   },
+   {
+    "titre": "River lamprey (Lampetra fluviatilis) - Special Areas of Conservation",
+    "editeur": "Joint Nature Conservation Committee",
+    "url": "https://sac.jncc.gov.uk/species/S1099/"
+   },
+   {
+    "titre": "publications.naturalengland.org.uk",
+    "editeur": "Natural England (Maitland 2003, Conserving Natura 2000 Rivers)",
+    "url": "https://publications.naturalengland.org.uk/file/118013"
+   },
+   {
+    "titre": "professionnels.ofb.fr",
+    "editeur": "Office français de la biodiversité (Onema)",
+    "url": "https://professionnels.ofb.fr/sites/default/files/pdf-especes/Lamproie_riviere-L.fluviatilis_2015.pdf"
+   },
+   {
+    "titre": "Lamproie fluviatile (Lampetra fluviatilis)",
+    "editeur": "Office français de la biodiversité",
+    "url": "https://ofb.gouv.fr/especes/lamproie-fluviatile-lampetra-fluviatilis"
+   }
+  ]
+ },
+ "lavaret": {
+  "slug": "lavaret",
+  "latin": "Coregonus lavaretus",
+  "categorie": "salmonids",
+  "groupe": "salmonids",
+  "milieu": "petite-riviere",
+  "migration": false,
+  "image": {
+   "src": "/images/species/lavaret-33a76f94.webp",
+   "w": 596,
+   "h": 212
+  },
+  "sources": [
+   {
+    "titre": "Les poissons du lac : lavaret, perche, brochet, omble chevalier, truite,",
+    "editeur": "AAPPMA d’Aix-les-Bains",
+    "url": "https://aappma-aix-les-bains.fr/les-poissons/les-poissons-du-lac-du-bourget-savoie/"
+   },
+   {
+    "titre": "AAPPMA : La réglementation de la pêche à Aix les Bains en Savoie",
+    "editeur": "AAPPMA d’Aix-les-Bains",
+    "url": "https://aappma-aix-les-bains.fr/cartes-de-peche/reglementation-peche-bourget-aix-les-bains/"
+   },
+   {
+    "titre": "Pêche en eau douce - Le lac du Bourget, royaume des pêcheurs en Savoie - ActuNautique.com",
+    "editeur": "ActuNautique",
+    "url": "https://www.actunautique.com/2025/08/peche-en-eau-douce-le-lac-du-bourget-royaume-des-pecheurs-en-savoie.html"
+   },
+   {
+    "titre": "kops.uni-konstanz.de",
+    "editeur": "Université de Constance (KOPS), Eckmann 2002",
+    "url": "https://kops.uni-konstanz.de/bitstreams/49a20de0-a2be-4843-8476-6b3ba363cc13/download"
+   },
+   {
+    "titre": "Coregonus lavaretus, European whitefish : fisheries, aquaculture, gamefish",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Coregonus-lavaretus.html"
+   },
+   {
+    "titre": "api.crossref.org",
+    "editeur": "Journal of Fish Biology (Crossref), Mookerji 1998",
+    "url": "https://api.crossref.org/works/10.1111/j.1095-8649.1998.tb02009.x"
+   },
+   {
+    "titre": "Découvrir la pêche du corégone, une pêche passionnante et atypique",
+    "editeur": "Pêche.com",
+    "url": "https://www.peche.com/article/49631/decouvrir-la-peche-du-coregone-une-peche-passionnante-et-atypique"
+   },
+   {
+    "titre": "Corégone – Le poisson-pain suisse | Home",
+    "editeur": "Petri-Heil (magazine suisse de pêche)",
+    "url": "https://www.petri-heil.ch/fr/coregone--le-poissonpain-suisse--933"
+   },
+   {
+    "titre": "sfv-fsp.ch",
+    "editeur": "Schweizerischer Fischerei-Verband",
+    "url": "https://sfv-fsp.ch/fileadmin/02_Projekte/Fisch_des_Jahres/2022_Felche/2022_Fisch_des_Jahres_De.pdf"
+   }
+  ]
+ },
+ "lotte": {
+  "slug": "burbot",
+  "latin": "Lota lota",
+  "categorie": "predators",
+  "groupe": "predators",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/lotte-9eff2b30.webp",
+   "w": 618,
+   "h": 160
+  },
+  "sources": [
+   {
+    "titre": "Burbot Species Profile, Alaska Department of Fish and Game",
+    "editeur": "Alaska Department of Fish and Game",
+    "url": "https://www.adfg.alaska.gov/index.cfm?adfg=burbot.printerfriendly"
+   },
+   {
+    "titre": "How to Set Line for Burbot, Alaska Department of Fish and Game",
+    "editeur": "Alaska Department of Fish and Game",
+    "url": "https://www.adfg.alaska.gov/index.cfm?adfg=anglereducation.burbot"
+   },
+   {
+    "titre": "Burbot | Alberta.ca",
+    "editeur": "Government of Alberta",
+    "url": "https://www.alberta.ca/burbot"
+   },
+   {
+    "titre": "Fisch des Jahres 2002: Quappe (Lota lota)",
+    "editeur": "Deutscher Angelfischerverband",
+    "url": "https://www.dafv.de/projekte/fisch-des-jahres/fisch-des-jahres-2002-quappe-lota-lota"
+   },
+   {
+    "titre": "Lota lota, Burbot : fisheries, aquaculture, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Lota-lota.html"
+   },
+   {
+    "titre": "Fountain A.M. 2025. Movement activity of burbot (Mizay; Lota lota) in a spring-fed Minnesota lake. Master's thesis",
+    "editeur": "Bemidji State University",
+    "url": "https://faculty.bemidjistate.edu/ahafs/wp-content/uploads/sites/2/2025/02/Thesis.-2025.-Fountain-A.M.pdf"
+   },
+   {
+    "titre": "Probst W.N. 2008. Doctoral thesis, University of Konstanz (Lake Constance perch and burbot)",
+    "editeur": "Universität Konstanz",
+    "url": "https://kops.uni-konstanz.de/server/api/core/bitstreams/b0235e8f-def5-4702-a3b7-656026f6bcad/content"
+   },
+   {
+    "titre": "Lake - Sportfiskarna",
+    "editeur": "Sportfiskarna (Sveriges Sportfiske- och Fiskevårdsförbund)",
+    "url": "https://www.sportfiskarna.se/fiske/fakta-fisketips/fiskarter/lake/"
+   }
+  ]
+ },
+ "murray-cod": {
+  "slug": "murray-cod",
+  "latin": "Maccullochella peelii",
+  "categorie": "predators",
+  "groupe": "ailleurs",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/murray-cod-f093676e.webp",
+   "w": 741,
+   "h": 280
+  },
+  "sources": [
+   {
+    "titre": "Murray Cod, Maccullochella peelii (Mitchell, 1838) - The Australian Museum",
+    "editeur": "Australian Museum",
+    "url": "https://australian.museum/learn/animals/fishes/murray-cod-maccullochella-peelii/"
+   },
+   {
+    "titre": "Maccullochella peelii, Murray cod : fisheries, aquaculture, gamefish",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Maccullochella-peelii.html"
+   },
+   {
+    "titre": "For the love of land-based cod",
+    "editeur": "Fishing Monthly",
+    "url": "https://fishingmonthly.com.au/for-the-love-of-land-based-cod/"
+   },
+   {
+    "titre": "The Murray cod learning curve",
+    "editeur": "Fishing Monthly",
+    "url": "https://fishingmonthly.com.au/the-murray-cod-learning-curve/"
+   },
+   {
+    "titre": "Goodoo gobbles – the essential cod lures",
+    "editeur": "Fishing Monthly",
+    "url": "https://fishingmonthly.com.au/goodoo-gobbles-the-essential-cod-lures/"
+   },
+   {
+    "titre": "Getting into the winter cod game",
+    "editeur": "Fishing Monthly",
+    "url": "https://fishingmonthly.com.au/getting-into-the-winter-cod-game/"
+   },
+   {
+    "titre": "The mighty Murray cod - Fishing World Australia",
+    "editeur": "Fishing World",
+    "url": "https://fishingworld.com.au/outdoors/the-mighty-murray-cod/"
+   },
+   {
+    "titre": "Murray cod - Maccullochella peelii",
+    "editeur": "Murray–Darling Basin Authority",
+    "url": "https://mdb.fish/fish-fact-sheets/murray-cod"
+   },
+   {
+    "titre": "Native Fish Australia",
+    "editeur": "Native Fish Australia",
+    "url": "https://www.nativefish.asn.au/home/page/murray-cod"
+   },
+   {
+    "titre": "dpird.nsw.gov.au",
+    "editeur": "NSW Department of Primary Industries and Regional Development",
+    "url": "https://www.dpird.nsw.gov.au/fishing/fish-species/species-list/murray-cod"
+   },
+   {
+    "titre": "Murray River cod (Maccullochella peelii peelii) (Department of the Environment, Tourism, Science and Innovation)",
+    "editeur": "Queensland Government, WetlandInfo",
+    "url": "https://wetlandinfo.detsi.qld.gov.au/wetlands/ecology/components/biota/fauna/fauna-taxon/fish/murray-cod.html"
+   },
+   {
+    "titre": "vfa.vic.gov.au",
+    "editeur": "Victorian Fisheries Authority",
+    "url": "https://vfa.vic.gov.au/education/fishing-info-for-kids/lets-go-fishing-card-murray-cod"
+   },
+   {
+    "titre": "vfa.vic.gov.au",
+    "editeur": "Victorian Fisheries Authority",
+    "url": "https://vfa.vic.gov.au/education/codhandling"
+   },
+   {
+    "titre": "vfa.vic.gov.au",
+    "editeur": "Victorian Fisheries Authority",
+    "url": "https://vfa.vic.gov.au/education/fish-species/murray-cod"
+   }
+  ]
+ },
+ "muskellunge": {
+  "slug": "muskellunge",
+  "latin": "Esox masquinongy",
+  "categorie": "predators",
+  "groupe": "ailleurs",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/muskellunge-815b421a.webp",
+   "w": 1161,
+   "h": 280
+  },
+  "sources": [
+   {
+    "titre": "Esox masquinongy, Muskellunge : fisheries, aquaculture, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Esox-masquinongy.html"
+   },
+   {
+    "titre": "Homing In On Muskie Behavior",
+    "editeur": "In-Fisherman",
+    "url": "https://www.in-fisherman.com/editorial/homing-in-on-muskie-behavior/153668"
+   },
+   {
+    "titre": "Want More Muskies? Watch the Weather Now",
+    "editeur": "In-Fisherman",
+    "url": "https://www.in-fisherman.com/editorial/want-more-muskies-watch-the-weather-now/557358"
+   },
+   {
+    "titre": "Muskellunge",
+    "editeur": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/discover-nature/field-guide/muskellunge"
+   },
+   {
+    "titre": "Muskellunge | NC Wildlife",
+    "editeur": "North Carolina Wildlife Resources Commission",
+    "url": "https://www.ncwildlife.gov/species/muskellunge"
+   },
+   {
+    "titre": "6 pro strategies to hook up with late-fall walleye, bass, crappies, pike & muskies • Page 3 of 3 • Outdoor Canada",
+    "editeur": "Outdoor Canada",
+    "url": "https://www.outdoorcanada.ca/fallfrenzy/3/"
+   },
+   {
+    "titre": "The 3 essential baits every muskie angler needs—and how to fish ’em • Page 5 of 5 • Outdoor Canada",
+    "editeur": "Outdoor Canada",
+    "url": "https://www.outdoorcanada.ca/muskieslayers/5/"
+   },
+   {
+    "titre": "Muskellunge | ontario.ca",
+    "editeur": "Ministère des Richesses naturelles de l’Ontario",
+    "url": "https://www.ontario.ca/page/muskellunge"
+   },
+   {
+    "titre": "Muskellunge | Virginia DWR",
+    "editeur": "Virginia Department of Wildlife Resources",
+    "url": "https://dwr.virginia.gov/wildlife/fish/muskellunge/"
+   },
+   {
+    "titre": "dnr.wisconsin.gov",
+    "editeur": "Wisconsin Department of Natural Resources",
+    "url": "https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/Musky_MuskellungeFactSheet2012.pdf"
+   },
+   {
+    "titre": "Wisconsin's state fish: the muskellunge | Fishing Wisconsin | Wisconsin DNR",
+    "editeur": "Wisconsin Department of Natural Resources",
+    "url": "https://dnr.wisconsin.gov/topic/Fishing/musky"
+   },
+   {
+    "titre": "Fishing for Musky | Fishing Wisconsin | Wisconsin DNR",
+    "editeur": "Wisconsin Department of Natural Resources",
+    "url": "https://dnr.wisconsin.gov/topic/fishing/musky/muskywaters_fishing.html"
+   },
+   {
+    "titre": "Responsible catch and release | Fishing Wisconsin | Wisconsin DNR",
+    "editeur": "Wisconsin Department of Natural Resources",
+    "url": "https://dnr.wisconsin.gov/topic/fishing/outreach/responsiblerelease.html"
+   }
+  ]
+ },
+ "omble-chevalier": {
+  "slug": "arctic-char",
+  "latin": "Salvelinus alpinus",
+  "categorie": "salmonids",
+  "groupe": "salmonids",
+  "milieu": "petite-riviere",
+  "migration": false,
+  "image": {
+   "src": "/images/species/omble-chevalier-ecbadfa1.webp",
+   "w": 604,
+   "h": 204
+  },
+  "sources": [
+   {
+    "titre": "Arctic Char Species Profile, Alaska Department of Fish and Game",
+    "editeur": "Alaska Department of Fish and Game",
+    "url": "https://www.adfg.alaska.gov/index.cfm?adfg=arcticchar.main"
+   },
+   {
+    "titre": "Arctic Char (Salvelinus alpinus)",
+    "editeur": "Pêches et Océans Canada",
+    "url": "https://www.dfo-mpo.gc.ca/species-especes/profiles-profils/arctic-char-omble-chevalier-eng.html"
+   },
+   {
+    "titre": "Salvelinus alpinus, Arctic char : fisheries, aquaculture, gamefish",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Salvelinus-alpinus.html"
+   },
+   {
+    "titre": "Stangfiske etter røye: Triks for å fange røye",
+    "editeur": "Villmarksliv (Klikk.no)",
+    "url": "https://www.klikk.no/friluftsliv/fiske/stangfiske-etter-roye-triks-for-a-fange-roye-1/7048650"
+   },
+   {
+    "titre": "Ta røya før jul",
+    "editeur": "Vi Menn (Klikk.no)",
+    "url": "https://www.klikk.no/produkthjemmesider/vimenn/reportasje/ta-roya-for-jul-3018049"
+   },
+   {
+    "titre": "Bli en røyefisker!",
+    "editeur": "Villmarksliv (Klikk.no)",
+    "url": "https://www.klikk.no/produkthjemmesider/villmarksliv/bli-en-royefisker-3136434"
+   },
+   {
+    "titre": "Winter Ice Fishing Tips for Targeting Specific Species | IFW Blogs",
+    "editeur": "Maine Department of Inland Fisheries and Wildlife",
+    "url": "https://www.maine.gov/ifw/blogs/mdifw-blog/winter-ice-fishing-tips-targeting-specific-species"
+   },
+   {
+    "titre": "Dreaming of a trip to Canada’s remote northern waters? Here’s a primer on the Far North’s iconic fish • Page 3 of 6 • Outdoor Canada",
+    "editeur": "Outdoor Canada",
+    "url": "https://www.outdoorcanada.ca/northernfishing/3/"
+   },
+   {
+    "titre": "La pêche typique de l'omble chevalier au leurre en lac de montagne",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/40990/la-peche-de-l-omble-chevalier-au-leurre"
+   },
+   {
+    "titre": "L'omble chevalier, moeurs et alimentation d'un salmonidé méconnu",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/40989/omble-chevalier-moeurs-et-alimentation-d-un-salmonides-meconnu"
+   },
+   {
+    "titre": "Omble chevalier",
+    "editeur": "Gouvernement du Québec",
+    "url": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/faune/animaux-sauvages-quebec/fiches-especes-fauniques/omble-chevalier"
+   },
+   {
+    "titre": "Techniques de pêche responsables",
+    "editeur": "Gouvernement du Québec",
+    "url": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/bonnes-pratiques-activites-responsables-nature/peche-responsable/techniques-peche-responsable"
+   },
+   {
+    "titre": "vattern.org",
+    "editeur": "Vätternvårdsförbundet",
+    "url": "https://vattern.org/wp-content/uploads/SPORTFISKA-RATT-PA-VATTERN.pdf"
+   },
+   {
+    "titre": "The Fishing Museum Online - Char on Windermere",
+    "editeur": "Waterlog Magazine (repris par The Fishing Museum Online, Medlar Press)",
+    "url": "https://fishingmuseum.org.uk.medlarpress.com/char_windermere.html"
+   }
+  ]
+ },
+ "ombre-commun": {
+  "slug": "grayling",
+  "latin": "Thymallus thymallus",
+  "categorie": "salmonids",
+  "groupe": "salmonids",
+  "milieu": "petite-riviere",
+  "migration": false,
+  "image": {
+   "src": "/images/species/ombre-commun-a1e9cdde.webp",
+   "w": 570,
+   "h": 236
+  },
+  "sources": [
+   {
+    "titre": "Die Äsche",
+    "editeur": "Kanton Aargau",
+    "url": "https://www.ag.ch/de/themen/landwirtschaft-tiere/wild-wassertiere/wassertiere-lebensraeume/portraits-ausgewaehlter-tierarten/aesche"
+   },
+   {
+    "titre": "ag.ch",
+    "editeur": "Kanton Aargau",
+    "url": "https://www.ag.ch/media/kanton-aargau/bvu/umwelt-natur/fischerei/informationen-fuer-fischer/trockenheitsmerkblatt-web.pdf"
+   },
+   {
+    "titre": "The best baits to catch grayling",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/bait/the-best-baits-for-grayling"
+   },
+   {
+    "titre": "Float fishing for grayling | Dan Bouskila",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/how-to-catch-grayling-on-the-float"
+   },
+   {
+    "titre": "Fishing tips: how to catch a grayling",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/best-fishing-tips-to-catch-a-grayling"
+   },
+   {
+    "titre": "assets.publishing.service.gov.uk",
+    "editeur": "Environment Agency (UK)",
+    "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/770798/Appendix_3d_Review_of_available_literature_-_grayling.pdf"
+   },
+   {
+    "titre": "Go, Get A Grayling This Winter",
+    "editeur": "Fish & Fly",
+    "url": "https://www.fishandfly.com/go-get-a-grayling-this-winter/"
+   },
+   {
+    "titre": "Thymallus thymallus, Grayling : fisheries, aquaculture, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Thymallus-thymallus.html"
+   },
+   {
+    "titre": "irp.cdn-website.com",
+    "editeur": "Grayling Research Trust",
+    "url": "https://irp.cdn-website.com/9fd660e5/files/uploaded/grayling-conservation-guide2018.pdf"
+   },
+   {
+    "titre": "Angling for grayling",
+    "editeur": "The Grayling Society",
+    "url": "https://www.graylingsociety.net/grayling-angling-code"
+   },
+   {
+    "titre": "wasserundboden.kea-bw.de",
+    "editeur": "KEA-BW (Land Baden-Württemberg)",
+    "url": "https://wasserundboden.kea-bw.de/sites/default/files/2021-10/Steckbrief-%C3%84sche-final-ob.pdf"
+   },
+   {
+    "titre": "Pêche de l'ombre commun au leurre, les conseils pour réussir",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/41182/ombre-commun-au-leurre-c-est-possible"
+   },
+   {
+    "titre": "La pêche de l'ombre commun à la mouche en fin d'été et à l'automne",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/33575/pecher-l-ombre-commun-en-france-a-la-mouche-en-seche-en-nymphes-en-noyees"
+   }
+  ]
+ },
+ "pacu-tambaqui": {
+  "slug": "tambaqui",
+  "latin": "Colossoma macropomum",
+  "categorie": "whites",
+  "groupe": "ailleurs",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/pacu-tambaqui-9d96b76f.webp",
+   "w": 528,
+   "h": 280
+  },
+  "sources": [
+   {
+    "titre": "A friagem e o cultivo do tambaqui",
+    "editeur": "Embrapa",
+    "url": "https://www.infoteca.cnptia.embrapa.br/infoteca/bitstream/doc/1015813/1/Afriagemeotambaqui.pdf"
+   },
+   {
+    "titre": "Protocolo experimental de estresse ao frio em Colossoma macropomum como base para um programa de melhoramento genético",
+    "editeur": "Embrapa",
+    "url": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1187827/1/Livro-v1-MODALIDADE-POSTER-247-248.pdf"
+   },
+   {
+    "titre": "Colossoma macropomum, Cachama : fisheries, aquaculture, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Colossoma-macropomum.html"
+   },
+   {
+    "titre": "Life history and management of the tambaqui (Colossoma macropomum, Characidae): an important Amazonian food fish",
+    "editeur": "Revista Brasileira de Zoologia (SciELO)",
+    "url": "https://www.scielo.br/scielo.php?script=sci_arttext&pid=S0101-81751982000200001"
+   },
+   {
+    "titre": "Como pescar tambaqui com isca artificial? - Revista Pesca & Companhia",
+    "editeur": "Pesca & Companhia",
+    "url": "https://pescaecia.com.br/pescar-tambaqui-isca-artificial/"
+   },
+   {
+    "titre": "Pescaria de tambaquis no pesqueiro - Revista Pesca & Companhia",
+    "editeur": "Pesca & Companhia",
+    "url": "https://pescaecia.com.br/pescaria-de-tambaquis-no-pesqueiro/"
+   },
+   {
+    "titre": "Tralha para pescar tambaqui no pesqueiro - Revista Pesca & Companhia",
+    "editeur": "Pesca & Companhia",
+    "url": "https://pescaecia.com.br/tralha-para-pescar-tambaqui-no-pesqueiro/"
+   },
+   {
+    "titre": "New insights into tambaqui (Colossoma macropomum) feeding behavior and digestive physiology by the self-feeding approach",
+    "editeur": "Aquaculture (Elsevier), résumé par Semantic Scholar",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.aquaculture.2018.08.054?fields=abstract"
+   },
+   {
+    "titre": "Tambaqui (Colossoma macropomum) - Species Profile",
+    "editeur": "U.S. Geological Survey",
+    "url": "https://nas.er.usgs.gov/queries/factsheet.aspx?speciesid=418"
+   }
+  ]
+ },
+ "peacock-bass": {
+  "slug": "butterfly-peacock-bass",
+  "latin": "Cichla ocellaris",
+  "categorie": "predators",
+  "groupe": "ailleurs",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/peacock-bass-a8dc3c9d.webp",
+   "w": 663,
+   "h": 280
+  },
+  "sources": [
+   {
+    "titre": "Cichla ocellaris, Peacock cichlid : fisheries, aquaculture, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Cichla-ocellaris.html"
+   },
+   {
+    "titre": "Butterfly Peacock | FWC",
+    "editeur": "Florida Fish and Wildlife Conservation Commission",
+    "url": "http://web.archive.org/web/20260606224358id_/https://myfwc.com/wildlifehabitats/profiles/freshwater/butterfly-peacock/"
+   },
+   {
+    "titre": "Brasil - Reproduction of species of the genus Cichla in a reservoir in Southeastern Brazil Reproduction of species of the genus Cichla in a reservoir in Southeastern Brazil",
+    "editeur": "Brazilian Journal of Biology (SciELO)",
+    "url": "https://www.scielo.br/scielo.php?script=sci_arttext&pid=S1519-69842004000400008"
+   },
+   {
+    "titre": "Introduced Sport Fishes – Division of Aquatic Resources",
+    "editeur": "Hawaii Department of Land and Natural Resources, Division of Aquatic Resources",
+    "url": "https://dlnr.hawaii.gov/dar/fishing/freshwater-fishing/introduced-sport-fishes/"
+   },
+   {
+    "titre": "Butterfly Peacock Bass (Cichla ocellaris) - Species Profile",
+    "editeur": "U.S. Geological Survey",
+    "url": "https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=437"
+   },
+   {
+    "titre": "seafwa.org",
+    "editeur": "Southeastern Association of Fish and Wildlife Agencies",
+    "url": "https://seafwa.org/sites/default/files/journal-articles/LILYESTROM-192-200.pdf"
+   },
+   {
+    "titre": "aquaticecology.tamu.edu",
+    "editeur": "Texas A&M University",
+    "url": "https://aquaticecology.tamu.edu/wp-content/uploads/sites/3/2012/07/Ecology-peacockJAAS-01.pdf"
+   }
+  ]
+ },
+ "perche": {
+  "slug": "perch",
+  "latin": "Perca fluviatilis",
+  "categorie": "predators",
+  "groupe": "predators",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/perche-f9cf037a.webp",
+   "w": 530,
+   "h": 240
+  },
+  "sources": [
+   {
+    "titre": "Six brilliant tips for catching big perch",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/six-brilliant-tips-for-fishing-for-big-perch"
+   },
+   {
+    "titre": "How to catch a big perch from your local canal on the pole",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/how-to-catch-a-monster-canal-perch"
+   },
+   {
+    "titre": "How to fish creature bait lures for big perch",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/creature-bait-rig-for-perch-fishing"
+   },
+   {
+    "titre": "How to catch perch on lures after dark",
+    "editeur": "Angling Times",
+    "url": "https://www.anglingtimes.co.uk/advice/tips/how-to-catch-on-lures-after-dark"
+   },
+   {
+    "titre": "How to drop shot on clear canals",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/how-to-drop-shot-on-clear-canals"
+   },
+   {
+    "titre": "Tips to catch your biggest-ever river perch",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/tips-to-catch-your-biggest-river-perch"
+   },
+   {
+    "titre": "dafv.de",
+    "editeur": "Deutscher Angelfischerverband (DAFV)",
+    "url": "https://www.DAFV.de/images/dafv/fisch_des_jahres/broschuere_-_flussbarsch_-_fisch_des_jahres_2023.pdf"
+   },
+   {
+    "titre": "dafv.de",
+    "editeur": "Deutscher Angelfischerverband (DAFV)",
+    "url": "https://www.dafv.de/images/dafv/fisch_des_jahres/fdj_2023_-_folder_-_flussbarsch.pdf"
+   },
+   {
+    "titre": "fao.org",
+    "editeur": "FAO",
+    "url": "https://www.fao.org/4/ap921e/ap921e.pdf"
+   },
+   {
+    "titre": "Perca fluviatilis, European perch : fisheries, aquaculture, gamefish",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/SpeciesSummary.php?id=358"
+   },
+   {
+    "titre": "fisheriesireland.ie",
+    "editeur": "Inland Fisheries Ireland",
+    "url": "https://www.fisheriesireland.ie/sites/default/files/migrated/docman/Eng%20Lure%20Angling%20Web.pdf"
+   },
+   {
+    "titre": "Perch (Perca fluviatilis)",
+    "editeur": "Inland Fisheries Ireland",
+    "url": "https://www.fisheriesireland.ie/species/perch-perca-fluviatilis"
+   },
+   {
+    "titre": "Pêche de la perche en automne : techniques, leurres et conseils",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/52604/peche-de-la-perche-en-automne-techniques-leurres-et-conseils"
+   },
+   {
+    "titre": "Pêcher pendant les fortes chaleurs et en période de canicule",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/51966/pecher-pendant-les-fortes-chaleurs-et-en-periode-de-canicule"
+   },
+   {
+    "titre": "La perche, un poisson doté d'une grande capacité d'adaptation",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/31057/tout-savoir-sur-la-perche"
+   },
+   {
+    "titre": "3 techniques et types de leurre pour pêcher la perche en hiver du bord",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/44567/3-techniques-et-types-de-leurre-pour-pecher-la-perche-en-hiver-du-bord"
+   },
+   {
+    "titre": "Pêcher des perches en hiver, les techniques les plus efficaces",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/41744/les-techniques-les-plus-efficaces-pour-pecher-des-perches-en-hiver"
+   },
+   {
+    "titre": "La pêche de la perche aux leurres, deux techniques très efficaces à découvrir",
+    "editeur": "Peche.com",
+    "url": "https://peche.com/article/39938/la-peche-de-la-perche-aux-leurres-deux-techniques-tres-efficaces-a-decouvrir"
+   },
+   {
+    "titre": "Comment pêcher ses premières perches : astuces et conseils pour réussir",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/51886/comment-pecher-ses-premieres-perches-astuces-et-conseils-pour-reussir"
+   },
+   {
+    "titre": "Pêche de la perche au printemps : conseils et astuces pour réussir",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/51834/peche-de-la-perche-au-printemps-conseils-et-astuces-pour-reussir"
+   },
+   {
+    "titre": "Perche en petite rivière, les animations pour les pêches hivernales",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/35719/perche-en-petite-riviere-quelle-animation-pour-les-peches-hivernales"
+   },
+   {
+    "titre": "Pêche en eau douce en septembre : poissons, techniques et conseils",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/52493/peche-en-eau-douce-en-septembre-poissons-techniques-et-conseils"
+   },
+   {
+    "titre": "Quelles techniques de pêche employer pour pêcher la perche ?",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/49962/quelles-techniques-de-peche-employer-pour-pecher-la-perche"
+   },
+   {
+    "titre": "Pêcher les perches en hiver au ver de terre avec un flotteur",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/38933/les-perches-en-hiver-au-ver-de-terre-au-flotteur-une-technique-tres-efficace-souvent-delaissee"
+   },
+   {
+    "titre": "so.ch",
+    "editeur": "Kanton Solothurn",
+    "url": "https://so.ch/fileadmin/internet/vwd/vwd-awjf-jagd/pdf/fischarten_erkennen__a4-format_.pdf"
+   }
+  ]
+ },
+ "perche-soleil": {
+  "slug": "pumpkinseed",
+  "latin": "Lepomis gibbosus",
+  "categorie": "predators",
+  "groupe": "predators",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/perche-soleil-4ee0d955.webp",
+   "w": 487,
+   "h": 276
+  },
+  "sources": [
+   {
+    "titre": "Les poissons du lac : lavaret, perche, brochet, omble chevalier, truite,",
+    "editeur": "AAPPMA d’Aix-les-Bains",
+    "url": "https://aappma-aix-les-bains.fr/les-poissons/les-poissons-du-lac-du-bourget-savoie/"
+   },
+   {
+    "titre": "Lepomis gibbosus (Pond perch) | INFORMATION | Animal Diversity Web",
+    "editeur": "Animal Diversity Web (University of Michigan)",
+    "url": "https://animaldiversity.org/accounts/Lepomis_gibbosus/"
+   },
+   {
+    "titre": "waves-vagues.dfo-mpo.gc.ca",
+    "editeur": "Pêches et Océans Canada",
+    "url": "https://waves-vagues.dfo-mpo.gc.ca/Library/337845.pdf"
+   },
+   {
+    "titre": "Lepomis gibbosus, Pumpkinseed : fisheries, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Lepomis-gibbosus.html"
+   },
+   {
+    "titre": "Winter Ice Fishing Tips for Targeting Specific Species | IFW Blogs",
+    "editeur": "Maine Department of Inland Fisheries and Wildlife",
+    "url": "https://www.maine.gov/ifw/blogs/mdifw-blog/winter-ice-fishing-tips-targeting-specific-species"
+   },
+   {
+    "titre": "Fishing For Panfish - NYSDEC",
+    "editeur": "New York State Department of Environmental Conservation",
+    "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/learn-to-fish/tips-skills/panfish"
+   },
+   {
+    "titre": "Pumpkinseed | ontario.ca",
+    "editeur": "Gouvernement de l’Ontario",
+    "url": "https://www.ontario.ca/page/pumpkinseed"
+   },
+   {
+    "titre": "La Perche soleil (Lepomis gibbosus) | OPSN",
+    "editeur": "Observatoire des poissons du bassin Seine-Normandie",
+    "url": "https://www.observatoire-poissons-seine-normandie.fr/poissons/perche-soleil/"
+   },
+   {
+    "titre": "Crapet-soleil",
+    "editeur": "Gouvernement du Québec",
+    "url": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/faune/animaux-sauvages-quebec/fiches-especes-fauniques/crapet-soleil"
+   },
+   {
+    "titre": "SCDNR - Fish - Species - Pumpkinseed",
+    "editeur": "South Carolina Department of Natural Resources",
+    "url": "https://dnr.sc.gov/fish/species/pumpkinseed.html"
+   }
+  ]
+ },
+ "rotengle": {
+  "slug": "rudd",
+  "latin": "Scardinius erythrophthalmus",
+  "categorie": "whites",
+  "groupe": "whites",
+  "milieu": "etang",
+  "migration": false,
+  "image": {
+   "src": "/images/species/rotengle-8cb2d852.webp",
+   "w": 540,
+   "h": 242
+  },
+  "sources": [
+   {
+    "titre": "10 Expert Tips for Catching Big Stillwater Rudd",
+    "editeur": "Angling Times",
+    "url": "https://www.anglingtimes.co.uk/advice/tips/10-tips-to-catch-big-stillwater-rudd/"
+   },
+   {
+    "titre": "Fly fishing gives me a serious edge for catching big rudd! – Dom Garnett",
+    "editeur": "Angling Times",
+    "url": "https://www.anglingtimes.co.uk/news/stories/fly-fishing-gives-me-a-serious-edge-for-catching-big-rudd-dom-garnett/"
+   },
+   {
+    "titre": "Trio of huge rudd caught from high river",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/news/stories/trio-of-huge-rudd-caught-from-high-river"
+   },
+   {
+    "titre": "Rudd | Fish species",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/enjoy-the-waterways/fishing/fish-species/rudd"
+   },
+   {
+    "titre": "federationpeche44.fr",
+    "editeur": "Fédération de pêche de Loire-Atlantique",
+    "url": "https://www.federationpeche44.fr/wp-content/uploads/2016/01/blancs-avec-moulinet-light.pdf"
+   },
+   {
+    "titre": "Scardinius erythrophthalmus, Rudd : fisheries, aquaculture, gamefish, aquarium, bait",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/2951"
+   },
+   {
+    "titre": "Freshwater rod fishing rules: Overview - GOV.UK",
+    "editeur": "GOV.UK (Environment Agency)",
+    "url": "https://www.gov.uk/freshwater-rod-fishing-rules/fishing-close-seasons"
+   },
+   {
+    "titre": "Anglers urged to take care when fishing during hot conditions - GOV.UK",
+    "editeur": "GOV.UK (Environment Agency)",
+    "url": "https://www.gov.uk/government/news/anglers-urged-to-take-care-when-fishing-during-hot-conditions"
+   },
+   {
+    "titre": "Rudd (Scardinius erythrophthalmus)",
+    "editeur": "Inland Fisheries Ireland",
+    "url": "https://www.fisheriesireland.ie/species/rudd-scardinius-erythrophthalmus"
+   },
+   {
+    "titre": "Rotengle | ontario.ca",
+    "editeur": "Gouvernement de l'Ontario",
+    "url": "https://www.ontario.ca/fr/page/rotengle"
+   },
+   {
+    "titre": "Pêcher pendant les fortes chaleurs et en période de canicule",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/51966/pecher-pendant-les-fortes-chaleurs-et-en-periode-de-canicule"
+   },
+   {
+    "titre": "Montage universel au petit flotteur, un basique pour une pêche sur tous les plans d'eau",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/38112/montage-universel-au-petit-flotteur-un-basique-pour-une-peche-sur-tous-les-plans-d-eau"
+   },
+   {
+    "titre": "Cet été, pêchez avec des leurres flottants imitations d'insectes !",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/46466/leurres-flottants-imitation-d-insecte-une-technique-de-peche-d-ete"
+   },
+   {
+    "titre": "Gardon rouge",
+    "editeur": "Gouvernement du Québec",
+    "url": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/faune/animaux-sauvages-quebec/fiches-especes-fauniques/gardon-rouge"
+   }
+  ]
+ },
+ "sandre": {
+  "slug": "zander",
+  "latin": "Sander lucioperca",
+  "categorie": "predators",
+  "groupe": "predators",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/sandre-fc013120.webp",
+   "w": 577,
+   "h": 226
+  },
+  "sources": [
+   {
+    "titre": "Catch zander with these bait and lure tips",
+    "editeur": "Angling Times",
+    "url": "https://www.anglingtimes.co.uk/advice/tips/bait-tips-for-catching-zander/"
+   },
+   {
+    "titre": "Angler beats floods to land massive Trent zander",
+    "editeur": "Angling Times",
+    "url": "https://www.anglingtimes.co.uk/news/stories/anglers-land-huge-trent-zander/"
+   },
+   {
+    "titre": "How to catch zander: tips and tackle",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/five-tips-to-catch-your-first-zander"
+   },
+   {
+    "titre": "Zander | Invasive and non-native fish",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/things-to-do/fishing/caring-for-our-fish/invasive-and-non-native-fish/zander"
+   },
+   {
+    "titre": "Sander lucioperca, Pike-perch : fisheries, aquaculture, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Sander-lucioperca.html"
+   },
+   {
+    "titre": "provincedeliege.be",
+    "editeur": "Province de Liège",
+    "url": "https://www.provincedeliege.be/sites/default/files/media/10917/Sandre%20dor%C3%A9%20europ%C3%A9en.pdf"
+   },
+   {
+    "titre": "Pêche du sandre en automne : conseils, techniques et astuces",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/52511/peche-du-sandre-en-automne-conseils-techniques-et-astuces"
+   },
+   {
+    "titre": "Pêche du sandre du bord en hiver, choisir le matériel et s'adapter",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/50911/sandre-du-bord-en-periode-hivernale-avoir-le-bon-materiel"
+   },
+   {
+    "titre": "Où localiser les sandres en fonction de la saison et des conditions météorologiques",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/33974/ou-localiser-les-sandres-en-fonction-de-la-saison-et-des-conditions-meteorologiques"
+   },
+   {
+    "titre": "Les techniques de pêche aux leurres souples pour rechercher le sandre",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/33975/les-techniques-de-peche-aux-leurres-souples-pour-le-sandre"
+   }
+  ]
+ },
+ "saumon-atlantique": {
+  "slug": "atlantic-salmon",
+  "latin": "Salmo salar",
+  "categorie": "salmonids",
+  "groupe": "salmonids",
+  "milieu": "petite-riviere",
+  "migration": true,
+  "image": {
+   "src": "/images/species/saumon-atlantique-28196e1a.webp",
+   "w": 574,
+   "h": 186
+  },
+  "sources": [
+   {
+    "titre": "Salmo salar, Atlantic salmon : fisheries, aquaculture, gamefish",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Salmo-salar.html"
+   },
+   {
+    "titre": "Catch and Release",
+    "editeur": "Fisheries Management Scotland",
+    "url": "https://fms.scot/catch-and-release/"
+   },
+   {
+    "titre": "saumonquebec.com",
+    "editeur": "Fédération québécoise pour le saumon atlantique",
+    "url": "https://www.saumonquebec.com/media/3277/guidedepe-che-fr_update_final_web.pdf"
+   },
+   {
+    "titre": "Deep and slow | Global FlyFisher",
+    "editeur": "The Global FlyFisher",
+    "url": "https://globalflyfisher.com/node/52054"
+   },
+   {
+    "titre": "images.ireland.com",
+    "editeur": "Tourism Ireland",
+    "url": "https://images.ireland.com/media/Images/features/france/Peche/e113d014d2e14fe9872972a6e52b0633.pdf"
+   },
+   {
+    "titre": "fisheries.noaa.gov",
+    "editeur": "NOAA Fisheries",
+    "url": "https://www.fisheries.noaa.gov/s3//2023-10/catch-release-brochure.pdf"
+   },
+   {
+    "titre": "Biologie - Biologie du saumon atlantique",
+    "editeur": "Observatoire des poissons migrateurs en Bretagne",
+    "url": "https://observatoire-poissons-migrateurs-bretagne.fr/content_page/item/596-biologie-du-saumon-atlantique"
+   },
+   {
+    "titre": "Comment et avec quel matériel pêcher le saumon à la mouche en Bretagne cet été ?",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/40918/comment-pecher-le-saumon-a-la-mouche-en-bretagne-cet-ete"
+   },
+   {
+    "titre": "Où pêcher le saumon à la mouche en Bretagne durant la saison estivale ?",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/40909/ou-pecher-le-saumon-a-la-mouche-en-bretagne-cet-ete"
+   },
+   {
+    "titre": "Bien aborder sa première saison de pêche au saumon à la mouche",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/42638/bien-aborder-sa-premiere-saison-de-peche-au-saumon-a-la-mouche"
+   },
+   {
+    "titre": "River Tweed Water Temperatures Angler Advice River Tweed Commission",
+    "editeur": "River Tweed Commission",
+    "url": "https://rivertweed.org.uk/news/advice-angling-in-warm-temperatures-river-tweed-commission/"
+   },
+   {
+    "titre": "Laksefiske med mark",
+    "editeur": "Villmarksliv",
+    "url": "https://www.klikk.no/produkthjemmesider/villmarksliv/viltogvariert/laksefiske-med-mark-3076437"
+   }
+  ]
+ },
+ "saumon-fontaine": {
+  "slug": "brook-trout",
+  "latin": "Salvelinus fontinalis",
+  "categorie": "salmonids",
+  "groupe": "salmonids",
+  "milieu": "petite-riviere",
+  "migration": false,
+  "image": {
+   "src": "/images/species/saumon-fontaine-2aee9855.webp",
+   "w": 585,
+   "h": 202
+  },
+  "sources": [
+   {
+    "titre": "Brook Trout: Complete Guide to America's Native Char",
+    "editeur": "Field & Stream",
+    "url": "https://www.fieldandstream.com/stories/fishing/freshwater-fishing/brook-trout-fishing-guide"
+   },
+   {
+    "titre": "Salvelinus fontinalis, Brook trout : fisheries, aquaculture, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Salvelinus-fontinalis.html"
+   },
+   {
+    "titre": "Brook Trout: Species Information: Fisheries: Fish & Wildlife: Maine Dept of Inland Fisheries and Wildlife",
+    "editeur": "Maine Department of Inland Fisheries and Wildlife",
+    "url": "https://www.maine.gov/ifw/fish-wildlife/fisheries/species-information/brook-trout.html"
+   },
+   {
+    "titre": "Winter Ice Fishing Tips for Targeting Specific Species | IFW Blogs",
+    "editeur": "Maine Department of Inland Fisheries and Wildlife",
+    "url": "https://www.maine.gov/ifw/blogs/mdifw-blog/winter-ice-fishing-tips-targeting-specific-species"
+   },
+   {
+    "titre": "Brook trout",
+    "editeur": "Michigan Department of Natural Resources",
+    "url": "https://www.michigan.gov/dnr/education/michigan-species/fish-species/brook-trout"
+   },
+   {
+    "titre": "Guide To Brook Trout Fishing In Adirondack Ponds - NYSDEC",
+    "editeur": "New York State Department of Environmental Conservation",
+    "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/learn-to-fish/tips-skills/guide-to-brook-trout-fishing-adirondack-ponds"
+   },
+   {
+    "titre": "Fishing for Stream Trout - NYSDEC",
+    "editeur": "New York State Department of Environmental Conservation",
+    "url": "https://dec.ny.gov/things-to-do/freshwater-fishing/learn-to-fish/tips-skills/stream-trout"
+   },
+   {
+    "titre": "Omble de fontaine | ontario.ca",
+    "editeur": "Gouvernement de l'Ontario",
+    "url": "https://www.ontario.ca/fr/page/omble-de-fontaine"
+   },
+   {
+    "titre": "Pêche en lacs alpins : techniques, règles et espèces à connaître",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/51968/peche-en-lacs-alpins-techniques-regles-et-especes-a-connaitre"
+   },
+   {
+    "titre": "La pêche à la mouche en lacs d'altitude : diversité des approches et des poissons présents",
+    "editeur": "Peche.com",
+    "url": "https://www.peche.com/article/34312/la-peche-a-la-mouche-en-lacs-d-altitude-diversite-des-approches-et-des-poissons-presents"
+   },
+   {
+    "titre": "Omble de fontaine",
+    "editeur": "Gouvernement du Québec",
+    "url": "https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/faune/animaux-sauvages-quebec/fiches-especes-fauniques/omble-fontaine"
+   },
+   {
+    "titre": "sepaq.com",
+    "editeur": "Sépaq (Société des établissements de plein air du Québec)",
+    "url": "https://www.sepaq.com/resources/docs/rf/rf_guide_abcpeche_truite.pdf"
+   }
+  ]
+ },
+ "silure": {
+  "slug": "wels-catfish",
+  "latin": "Silurus glanis",
+  "categorie": "predators",
+  "groupe": "predators",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/silure-4ed47308.webp",
+   "w": 629,
+   "h": 146
+  },
+  "sources": [
+   {
+    "titre": "Lure fishing for catfish | Tips and tricks",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/lure-fishing-for-catfish-tips-and-tricks"
+   },
+   {
+    "titre": "Facts About Catfish (Wels)",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/enjoy-the-waterways/fishing/fish-species/invasive-and-non-native-fish/catfish-wels"
+   },
+   {
+    "titre": "federationpeche44.fr",
+    "editeur": "Fédération de pêche de Loire-Atlantique",
+    "url": "https://www.federationpeche44.fr/wp-content/uploads/2019/02/2018_08_21dépliant-silure-BD.pdf"
+   },
+   {
+    "titre": "Silurus glanis, Wels catfish : fisheries, aquaculture, gamefish",
+    "editeur": "FishBase",
+    "url": "https://fishbase.se/summary/289"
+   },
+   {
+    "titre": "Anglers urged to take care when fishing during hot conditions - GOV.UK",
+    "editeur": "Environment Agency",
+    "url": "https://www.gov.uk/government/news/anglers-urged-to-take-care-when-fishing-during-hot-conditions"
+   },
+   {
+    "titre": "miteco.gob.es",
+    "editeur": "MITECO",
+    "url": "https://www.miteco.gob.es:443/content/dam/miteco/es/biodiversidad/temas/inventarios-nacionales/silurus_glanis_linnaeus_1758_tcm30-98858.pdf"
+   },
+   {
+    "titre": "Overwintering aggregation patterns of European catfish Silurus glanis (Movement Ecology, 2023)",
+    "editeur": "Movement Ecology (BMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9903427/"
+   },
+   {
+    "titre": "Les différents appâts à employer pour pêcher efficacement le silure",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/51925/les-differents-appats-a-employer-pour-pecher-efficacement-le-silure"
+   },
+   {
+    "titre": "L'automne, le moment idéal pour pêcher le silure aux leurres",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/47104/l-automne-le-moment-ideal-pour-pecher-le-silure-aux-leurres"
+   },
+   {
+    "titre": "Pêche du silure en hiver, clonk teaser et vers de terre pour réussir",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/47866/peche-du-silure-en-hiver-clonk-teaser-et-vers-de-terre-pour-reussir"
+   },
+   {
+    "titre": "Pêche du silure aux leurres, 4 opportunités à identifier pour maximiser vos prises !",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/36282/la-peche-du-silure-aux-leurres-identifier-les-opportunites-pour-maximiser-vos-prises"
+   }
+  ]
+ },
+ "smallmouth-bass": {
+  "slug": "smallmouth-bass",
+  "latin": "Micropterus dolomieu",
+  "categorie": "predators",
+  "groupe": "ailleurs",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/smallmouth-bass-c133fe09.webp",
+   "w": 774,
+   "h": 280
+  },
+  "sources": [
+   {
+    "titre": "Micropterus dolomieu (Bass) | INFORMATION | Animal Diversity Web",
+    "editeur": "Animal Diversity Web (University of Michigan)",
+    "url": "https://animaldiversity.org/accounts/Micropterus_dolomieu/"
+   },
+   {
+    "titre": "Wading for stream smallmouth",
+    "editeur": "Bassmaster",
+    "url": "https://www.bassmaster.com/bank-fishing/news/wading-for-stream-smallmouth/"
+   },
+   {
+    "titre": "Micropterus dolomieu, Smallmouth bass : fisheries, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://fishbase.se/summary/3382"
+   },
+   {
+    "titre": "Smallmouth Bass",
+    "editeur": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/species/smallmouth-bass"
+   },
+   {
+    "titre": "This aggressive fishing tactic is irresistible to early-season smallmouth bass • Outdoor Canada",
+    "editeur": "Outdoor Canada",
+    "url": "https://www.outdoorcanada.ca/this-aggressive-fishing-tactic-is-irresistible-to-early-season-smallmouth-bass/"
+   },
+   {
+    "titre": "5 Tactics for Summer Smallmouths • Outdoor Canada",
+    "editeur": "Outdoor Canada",
+    "url": "https://www.outdoorcanada.ca/5-tactics-for-summer-smallmouths/"
+   },
+   {
+    "titre": "How to locate giant smallmouth bass in late fall • Outdoor Canada",
+    "editeur": "Outdoor Canada",
+    "url": "https://www.outdoorcanada.ca/how-to-locate-giant-smallmouth-bass-in-late-fall/"
+   },
+   {
+    "titre": "Why Canadians should never fish for bass during the spawn • Outdoor Canada",
+    "editeur": "Outdoor Canada",
+    "url": "https://www.outdoorcanada.ca/why-canadians-should-never-fish-for-bass-during-the-spawn/"
+   },
+   {
+    "titre": "Guide to Smallmouth Fishing in the Fall",
+    "editeur": "Outdoor Life",
+    "url": "https://www.outdoorlife.com/fishing/smallmouth-fishing-in-the-fall/"
+   },
+   {
+    "titre": "How to Catch Smallmouth Bass",
+    "editeur": "Outdoor Life",
+    "url": "https://www.outdoorlife.com/fishing/how-to-catch-smallmouth-bass/"
+   },
+   {
+    "titre": "How to Catch Smallmouth Bass in Rivers",
+    "editeur": "Outdoor Life",
+    "url": "https://www.outdoorlife.com/fishing/how-to-catch-smallmouth-bass-rivers/"
+   },
+   {
+    "titre": "Smallmouth Bass | ontario.ca",
+    "editeur": "Gouvernement de l'Ontario",
+    "url": "https://www.ontario.ca/page/smallmouth-bass"
+   },
+   {
+    "titre": "Smallmouth Bass",
+    "editeur": "Virginia DWR",
+    "url": "https://dwr.virginia.gov/wildlife/information/smallmouth-bass/"
+   },
+   {
+    "titre": "Smallmouth bass | Fishes of Wisconsin",
+    "editeur": "Wisconsin DNR",
+    "url": "https://dnr.wisconsin.gov/topic/fishing/species/smbass.html"
+   }
+  ]
+ },
+ "snakehead": {
+  "slug": "northern-snakehead",
+  "latin": "Channa argus",
+  "categorie": "predators",
+  "groupe": "ailleurs",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/snakehead-691f7aa8.webp",
+   "w": 1206,
+   "h": 280
+  },
+  "sources": [
+   {
+    "titre": "Chesapeake Channa",
+    "editeur": "Chesapeake Bay Program",
+    "url": "https://www.chesapeakebay.net/discover/field-guide/entry/northern-snakehead"
+   },
+   {
+    "titre": "Channa argus, Snakehead : fisheries, aquaculture, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Channa-argus.html"
+   },
+   {
+    "titre": "Ask an Expert: Captain Mike Sielicki of Apex Predators Potomac Creek",
+    "editeur": "FishTalk Magazine",
+    "url": "https://fishtalkmag.com/blog/ask-expert-captain-mike-sielicki-apex-predators-potomac-creek"
+   },
+   {
+    "titre": "雷魚釣り徹底攻略｜ねらい目の時間帯とポイント｜Honda釣り倶楽部｜Honda公式サイト",
+    "editeur": "Honda Fishing (Honda Motor Co.)",
+    "url": "https://www.honda.co.jp/fishing/enjoy/season/season-202207/step-4/"
+   },
+   {
+    "titre": "雷魚釣り徹底攻略｜初心者におすすめの釣り方｜Honda釣り倶楽部｜Honda公式サイト",
+    "editeur": "Honda Fishing (Honda Motor Co.)",
+    "url": "https://www.honda.co.jp/fishing/enjoy/season/season-202207/step-3/"
+   },
+   {
+    "titre": "雷魚釣り徹底攻略｜覚えておきたい知識をイチから詳しく解説｜Honda釣り倶楽部｜Honda公式サイト",
+    "editeur": "Honda Fishing (Honda Motor Co.)",
+    "url": "https://www.honda.co.jp/fishing/enjoy/season/season-202207/"
+   },
+   {
+    "titre": "Snakeheads Are the Ultimate Gamefish. Here's How to Catch Them",
+    "editeur": "Outdoor Life",
+    "url": "https://www.outdoorlife.com/fishing/snakehead-fishing-tips/"
+   },
+   {
+    "titre": "The Best Snakehead Lures: What You Need to Catch a Dragon",
+    "editeur": "Outdoor Life",
+    "url": "https://www.outdoorlife.com/fishing/best-snakehead-lures/"
+   },
+   {
+    "titre": "pubs.usgs.gov",
+    "editeur": "U.S. Geological Survey",
+    "url": "https://pubs.usgs.gov/circ/2004/1251/report.pdf"
+   },
+   {
+    "titre": "Northern Snakehead (Channa argus) - Species Profile",
+    "editeur": "U.S. Geological Survey",
+    "url": "https://nas.er.usgs.gov/queries/FactSheet.aspx?speciesID=2265"
+   },
+   {
+    "titre": "Northern Snakehead | Virginia DWR",
+    "editeur": "Virginia Department of Wildlife Resources",
+    "url": "https://dwr.virginia.gov/fishing/snakehead/"
+   }
+  ]
+ },
+ "spirlin": {
+  "slug": "spirlin",
+  "latin": "Alburnoides bipunctatus",
+  "categorie": "whites",
+  "groupe": "whites",
+  "milieu": "etang",
+  "migration": false,
+  "image": {
+   "src": "/images/species/spirlin-c33c444c.webp",
+   "w": 596,
+   "h": 210
+  },
+  "sources": [
+   {
+    "titre": "Alburnoides bipunctatus, Schneider : aquarium, bait",
+    "editeur": "FishBase",
+    "url": "https://fishbase.se/summary/4875"
+   },
+   {
+    "titre": "Le Spirlin (Alburnoides bipunctatus) | OPSN",
+    "editeur": "UFBSN (fédérations de pêche du bassin Seine-Normandie)",
+    "url": "https://www.observatoire-poissons-seine-normandie.fr/poissons/spirlin/"
+   },
+   {
+    "titre": "ybbs-aesche.at",
+    "editeur": "BUWAL, Office fédéral suisse de l’environnement (Breitenstein & Kirchhofer, Mitteilungen zur Fischerei 62)",
+    "url": "https://www.ybbs-aesche.at/wp-content/uploads/2015/02/Oekologie_Schneider_CH.pdf"
+   }
+  ]
+ },
+ "tanche": {
+  "slug": "tench",
+  "latin": "Tinca tinca",
+  "categorie": "whites",
+  "groupe": "whites",
+  "milieu": "etang",
+  "migration": false,
+  "image": {
+   "src": "/images/species/tanche-9a9d5b22.webp",
+   "w": 545,
+   "h": 234
+  },
+  "sources": [
+   {
+    "titre": "A beginners guide to tench fishing",
+    "editeur": "Angling Times",
+    "url": "https://www.anglingtimes.co.uk/advice/beginners/how-to-catch-tench/"
+   },
+   {
+    "titre": "How to catch tench from weedy lakes",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/catch-tench-from-weedy-lakes"
+   },
+   {
+    "titre": "How to create a perfect swim for tench",
+    "editeur": "Angling Times",
+    "url": "https://anglingtimes.co.uk/advice/tips/how-to-have-the-perfect-tench-swim"
+   },
+   {
+    "titre": "Tench | Fish species",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/enjoy-the-waterways/fishing/fish-species/tench"
+   },
+   {
+    "titre": "Tinca tinca, Tench : fisheries, aquaculture, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://fishbase.se/summary/269"
+   },
+   {
+    "titre": "Tench (Tinca tinca)",
+    "editeur": "Inland Fisheries Ireland",
+    "url": "https://www.fisheriesireland.ie/species/tench-tinca-tinca"
+   },
+   {
+    "titre": "Pêche au coup à la grande canne : quels poissons cibler ?",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/53007/peche-au-coup-a-la-grande-canne-quels-poissons-cibler"
+   },
+   {
+    "titre": "Lac ou étang : comment mieux adapter votre pêche pour réussir ?",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/52447/lac-ou-etang-comment-mieux-adapter-votre-peche-pour-reussir"
+   },
+   {
+    "titre": "ifs.tas.gov.au",
+    "editeur": "Inland Fisheries Service Tasmania",
+    "url": "https://ifs.tas.gov.au/media/publications/Tench.pdf"
+   },
+   {
+    "titre": "Winter Tench | The Tenchfishers",
+    "editeur": "Tenchfishers",
+    "url": "https://tenchfishers.com/winter-tench/"
+   }
+  ]
+ },
+ "truite-arc-en-ciel": {
+  "slug": "rainbow-trout",
+  "latin": "Oncorhynchus mykiss",
+  "categorie": "salmonids",
+  "groupe": "salmonids",
+  "milieu": "petite-riviere",
+  "migration": false,
+  "image": {
+   "src": "/images/species/truite-arc-en-ciel-613cd7ec.webp",
+   "w": 585,
+   "h": 200
+  },
+  "sources": [
+   {
+    "titre": "Rainbow trout fish species guide",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/things-to-do/fishing/caring-for-our-fish/freshwater-fish-species/rainbow-trout"
+   },
+   {
+    "titre": "How to Identify Trout Redds",
+    "editeur": "Fly Fisherman",
+    "url": "https://www.flyfisherman.com/editorial/how-to-identify-trout-redds/507404"
+   },
+   {
+    "titre": "Temperature Dependent Trout Strategies",
+    "editeur": "Fly Fisherman",
+    "url": "https://www.flyfisherman.com/editorial/temps-for-trout-how-to-catch-fish-that-behave-hot-n-cold/379972"
+   },
+   {
+    "titre": "Oncorhynchus mykiss, Rainbow trout : fisheries, aquaculture, gamefish",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Oncorhynchus-mykiss.html"
+   },
+   {
+    "titre": "Fall Fishing Ethics: Don't Tread on the Redd [Understanding the Brown Trout Spawn]",
+    "editeur": "Flylords Mag",
+    "url": "https://flylordsmag.com/fall-fishing-ethics-dont-tread-on-the-redd/"
+   },
+   {
+    "titre": "Rainbow trout (Oncorhynchus mykiss)",
+    "editeur": "Inland Fisheries Ireland",
+    "url": "https://www.fisheriesireland.ie/species/rainbow-trout-oncorhynchus-mykiss"
+   },
+   {
+    "titre": "Rainbow Trout",
+    "editeur": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/discover-nature/field-guide/rainbow-trout"
+   },
+   {
+    "titre": "Mastering Missouri’s Trout in the Wild",
+    "editeur": "Missouri Department of Conservation",
+    "url": "https://mdc.mo.gov/magazines/conservationist/2016-04/mastering-missouris-trout-wild"
+   },
+   {
+    "titre": "How to Find Trout in Winter: A Guide to Cold-Weather Success",
+    "editeur": "MidCurrent",
+    "url": "https://midcurrent.com/?p=68990"
+   },
+   {
+    "titre": "Truite arc-en-ciel, un salmonidé pour les débutants et les compétiteurs",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/39041/la-truite-arc-en-ciel-un-salmonide-recherche-par-les-debutants-et-les-competiteurs"
+   },
+   {
+    "titre": "Où pêcher la truite en période de fermeture de la première catégorie ?",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/34852/ou-pecher-la-truite-meme-en-periode-de-fermeture-de-la-premiere-categorie"
+   },
+   {
+    "titre": "Rainbow Trout (Oncorhynchus mykiss)",
+    "editeur": "Texas Parks and Wildlife Department",
+    "url": "https://tpwd.texas.gov/huntwild/wild/species/rbt/"
+   },
+   {
+    "titre": "Enjoy Fall's Reds But Avoid Its Redds",
+    "editeur": "Trout Unlimited",
+    "url": "https://www.tu.org/?p=74112"
+   },
+   {
+    "titre": "Safe Practices for Summer Trout Fishing | Virginia DWR",
+    "editeur": "Virginia Department of Wildlife Resources",
+    "url": "https://dwr.virginia.gov/blog/safe-practices-for-summer-trout-fishing/"
+   },
+   {
+    "titre": "Rainbow trout | Washington Department of Fish & Wildlife",
+    "editeur": "Washington Department of Fish and Wildlife",
+    "url": "https://wdfw.wa.gov/species-habitats/species/oncorhynchus-mykiss"
+   }
+  ]
+ },
+ "truite-fario": {
+  "slug": "brown-trout",
+  "latin": "Salmo trutta",
+  "categorie": "salmonids",
+  "groupe": "salmonids",
+  "milieu": "petite-riviere",
+  "migration": false,
+  "image": {
+   "src": "/images/species/truite-fario-b5a06bc6.webp",
+   "w": 606,
+   "h": 212
+  },
+  "sources": [
+   {
+    "titre": "medioambiente.asturias.es",
+    "editeur": "Principado de Asturias (Medio Ambiente)",
+    "url": "https://medioambiente.asturias.es/documents/646140/754452/Especies+objeto+de+pesca+fluvial_+Trucha+com%C3%BAn+y+Reo.pdf/36e9c823-7baf-7cdc-9b85-b20e8fd3c612"
+   },
+   {
+    "titre": "Brown trout | Fish species",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/enjoy-the-waterways/fishing/fish-species/brown-trout"
+   },
+   {
+    "titre": "biodiversite-centrevaldeloire.fr",
+    "editeur": "Biodiversité Centre-Val de Loire (Région, OFB)",
+    "url": "https://www.biodiversite-centrevaldeloire.fr/sites/default/files/content/ressources/pdf/2025-11/Fiche_emblematique_Truite.pdf"
+   },
+   {
+    "titre": "eawag.ch",
+    "editeur": "Eawag (institut de recherche sur l'eau, Suisse)",
+    "url": "https://www.eawag.ch/fileadmin/Domain1/Forschung/Oekosysteme/Biodiversitaet/Forellen_Broschuere_f.pdf"
+   },
+   {
+    "titre": "agricoltura.regione.emilia-romagna.it",
+    "editeur": "Regione Emilia-Romagna (con FIPSAS)",
+    "url": "https://agricoltura.regione.emilia-romagna.it/pesca/pubblicazioni/conoscere-lo-spinning/@@download/publicationFile"
+   },
+   {
+    "titre": "federationpeche44.fr",
+    "editeur": "Fédération de pêche de Loire-Atlantique",
+    "url": "https://www.federationpeche44.fr/wp-content/uploads/2019/02/2019_01_18Dépliant-truite-BD.pdf"
+   },
+   {
+    "titre": "How to Identify Trout Redds",
+    "editeur": "Fly Fisherman",
+    "url": "https://www.flyfisherman.com/editorial/how-to-identify-trout-redds/507404"
+   },
+   {
+    "titre": "Temperature Dependent Trout Strategies",
+    "editeur": "Fly Fisherman",
+    "url": "https://www.flyfisherman.com/editorial/temps-for-trout-how-to-catch-fish-that-behave-hot-n-cold/379972"
+   },
+   {
+    "titre": "Salmo trutta, Sea trout : fisheries, aquaculture, gamefish",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Salmo-trutta.html"
+   },
+   {
+    "titre": "Fall Fishing Ethics: Don't Tread on the Redd [Understanding the Brown Trout Spawn]",
+    "editeur": "Flylords Mag",
+    "url": "https://flylordsmag.com/fall-fishing-ethics-dont-tread-on-the-redd/"
+   },
+   {
+    "titre": "Brown Trout Fishing Tactics",
+    "editeur": "Field & Stream",
+    "url": "https://www.fieldandstream.com/fishing/brown-trout-fishing-guide"
+   },
+   {
+    "titre": "Spin Fishing for Trout 101",
+    "editeur": "Field & Stream",
+    "url": "https://www.fieldandstream.com/fishing/spin-fishing-for-trout/"
+   },
+   {
+    "titre": "A Temperature Guide for Trout Fishing",
+    "editeur": "Field & Stream",
+    "url": "https://fieldandstream.com/fishing/temperature-guide-trout-fishing"
+   },
+   {
+    "titre": "Track Brown Trout as They Move to Spring, Summer Haunts",
+    "editeur": "Game & Fish",
+    "url": "https://www.gameandfishmag.com/editorial/track-brown-trout-as-they-move-to-spring-summer-haunts/392585"
+   },
+   {
+    "titre": "The winter ecology of brown trout - Game and Wildlife Conservation Trust",
+    "editeur": "Game & Wildlife Conservation Trust",
+    "url": "https://gwct.org.uk/research/paper-summaries/the-winter-ecology-of-brown-trout/"
+   },
+   {
+    "titre": "pechehautesavoie.com",
+    "editeur": "Fédération de pêche de Haute-Savoie",
+    "url": "https://www.pechehautesavoie.com/wp-content/uploads/2016/04/Amenagement_frayeres_2002.pdf"
+   },
+   {
+    "titre": "Brown trout (Salmo trutta)",
+    "editeur": "Inland Fisheries Ireland",
+    "url": "https://www.fisheriesireland.ie/species/brown-trout-salmo-trutta"
+   },
+   {
+    "titre": "Brown trout are rebuilding their condition after winter",
+    "editeur": "Inland Fisheries Service Tasmania",
+    "url": "https://www.ifs.tas.gov.au/news/2018/sep/07/brown-trout-are-rebuilding-their-condition-after-winter"
+   },
+   {
+    "titre": "wasserundboden.kea-bw.de",
+    "editeur": "KEA-BW (Land Baden-Württemberg)",
+    "url": "https://wasserundboden.kea-bw.de/sites/default/files/2021-10/Steckbrief-Bachforelle-final-ob.pdf"
+   },
+   {
+    "titre": "provincedeliege.be",
+    "editeur": "Province de Liège",
+    "url": "https://www.provincedeliege.be:443/sites/default/files/media/10952/Truite%20fario%20%28Salmo%20trutta%20fario%29.pdf"
+   },
+   {
+    "titre": "Ask MidCurrent: Year-End Game Plan for Trout in the Northeast",
+    "editeur": "MidCurrent",
+    "url": "https://midcurrent.com/?p=66834"
+   },
+   {
+    "titre": "miteco.gob.es",
+    "editeur": "MITECO (Ministerio para la Transición Ecológica, España)",
+    "url": "https://www.miteco.gob.es/es/biodiversidad/temas/inventarios-nacionales/salmo_trutta_tcm30-199080.pdf"
+   },
+   {
+    "titre": "pa.gov",
+    "editeur": "Pennsylvania Fish and Boat Commission",
+    "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/fishandboat/documents/education/activitiesandeducationportal/troutlifepl.pdf"
+   },
+   {
+    "titre": "Conseils pour la pêche aux appâts naturels à l'ouverture de la truite",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/51397/conseils-pour-la-peche-aux-appats-naturels-a-l-ouverture-de-la-truite"
+   },
+   {
+    "titre": "Les différentes techniques de pêche de la truite aux appâts naturels",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/33560/conseils-sur-les-differentes-techniques-de-peche-de-la-truite-aux-appats-naturels"
+   },
+   {
+    "titre": "Débuter la pêche de la truite et réussir à prendre son premier poisson",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/51821/debuter-la-peche-de-la-truite-et-reussir-a-prendre-son-premier-poisson"
+   },
+   {
+    "titre": "La truite fario, le poisson emblématique des cours d'eau européens",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/39277/la-truite-fario-le-poisson-emblematique-des-cours-d-eau-europeens"
+   },
+   {
+    "titre": "Fenêtre de capture pour la truite : des résultats positifs !",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/51579/fenetre-de-capture-pour-la-truite-des-resultats-positifs"
+   },
+   {
+    "titre": "Pêcher la truite en fin de saison : conseils pour réussir sa fermeture",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/52433/pecher-la-truite-en-fin-de-saison-conseils-pour-reussir-sa-fermeture"
+   },
+   {
+    "titre": "Pêcher pendant les fortes chaleurs et en période de canicule",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/51966/pecher-pendant-les-fortes-chaleurs-et-en-periode-de-canicule"
+   },
+   {
+    "titre": "Pêche de la truite au leurre en début de saison, adapter sa pêche",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/33219/pecher-la-truite-au-leurre-en-debut-de-saison"
+   },
+   {
+    "titre": "Pêche de la truite au leurre, les principes de base pour débuter",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/42074/peche-de-la-truite-au-leurre-les-principes-de-base-pour-debuter"
+   },
+   {
+    "titre": "Pêcher la truite en nymphe au toc : une technique à découvrir",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/33301/pecher-la-truite-en-nymphe-au-toc-une-technique-a-decouvrir"
+   },
+   {
+    "titre": "Les postes à truite incontournables que vous devrez prospecter",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/45842/les-postes-a-truite-incontournables-que-vous-devrez-prospecter"
+   },
+   {
+    "titre": "Choisir ses secteurs de pêche pour prendre des truites à la mouche en début de saison",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/39546/bien-choisir-ses-secteurs-de-peche-pour-prendre-ses-premieres-truites-a-768-la-mouche-de-768-s-le-de-769-but-de-saison"
+   },
+   {
+    "titre": "La pêche à la mouche en rivière en début de saison au streamer",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/45375/peche-a-la-mouche-en-riviere-en-debut-de-saison-au-streamer"
+   },
+   {
+    "titre": "Stress thermique : quand la chaleur met les poissons en danger",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/52015/stress-thermique-quand-la-chaleur-met-les-poissons-en-danger"
+   },
+   {
+    "titre": "Température de l'eau en hausse, peut-on encore pratiquer la pêche ?",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/49805/temperature-de-l-eau-en-hausse-peut-on-encore-pratiquer-la-peche"
+   },
+   {
+    "titre": "Comment pêcher la truite en rivière à la cuillère tournante ?",
+    "editeur": "peche.com",
+    "url": "https://www.peche.com/article/39627/comment-pecher-a-la-tournante"
+   },
+   {
+    "titre": "Why Trout Move | Understanding Freshwater Migrations",
+    "editeur": "Sports Illustrated (On SI Fishing)",
+    "url": "https://www.si.com/onsi/fishing/fly-fishing/why-trout-move-understanding-freshwater-migrations"
+   },
+   {
+    "titre": "tu.org",
+    "editeur": "Trout Unlimited",
+    "url": "https://www.tu.org/wp-content/uploads/2019/02/TroutHabitat_Dieterman_Mitro_DASymp_Final.pdf"
+   },
+   {
+    "titre": "Enjoy Fall's Reds But Avoid Its Redds",
+    "editeur": "Trout Unlimited",
+    "url": "https://www.tu.org/?p=74112"
+   }
+  ]
+ },
+ "vairon": {
+  "slug": "minnow",
+  "latin": "Phoxinus spp.",
+  "categorie": "whites",
+  "groupe": "whites",
+  "milieu": "etang",
+  "migration": false,
+  "image": {
+   "src": "/images/species/vairon-691fa3ba.webp",
+   "w": 852,
+   "h": 280
+  },
+  "sources": [
+   {
+    "titre": "Minnow | Fish species",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/enjoy-the-waterways/fishing/fish-species/minnow"
+   },
+   {
+    "titre": "Phoxinus phoxinus, Eurasian minnow : fisheries, aquarium, bait",
+    "editeur": "FishBase",
+    "url": "https://fishbase.se/summary/4661"
+   },
+   {
+    "titre": "Eurasian Minnow (Phoxinus phoxinus), Ecological Risk Screening Summary",
+    "editeur": "U.S. Fish & Wildlife Service",
+    "url": "https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Eurasian-Minnow.pdf"
+   },
+   {
+    "titre": "Use of shallow marginal habitat by Phoxinus phoxinus: a trade-off between temperature and food?",
+    "editeur": "Journal of Fish Biology (Garner et al. 1998), dépôt ORCA de l'Université de Cardiff",
+    "url": "https://orca.cardiff.ac.uk/id/eprint/183006"
+   },
+   {
+    "titre": "Minnow (Phoxinus phoxinus)",
+    "editeur": "Inland Fisheries Ireland",
+    "url": "https://www.fisheriesireland.ie/species/minnow-phoxinus-phoxinus"
+   },
+   {
+    "titre": "La pêche des vairons, une pêche ludique extrêmement facile",
+    "editeur": "Pêche.com",
+    "url": "https://www.peche.com/article/39372/la-peche-des-vairons-une-peche-ludique-extremement-facile"
+   },
+   {
+    "titre": "Utiliser le vairon pour pêcher les carnassiers en saison hivernale",
+    "editeur": "Pêche.com",
+    "url": "https://www.peche.com/article/41833/le-vairon-roi-des-poissons-esches-pour-les-carnassiers-au-mois-de-decembre"
+   },
+   {
+    "titre": "Minnow",
+    "editeur": "The Wildlife Trusts",
+    "url": "https://www.wildlifetrusts.org/wildlife-explorer/freshwater-fish/minnow"
+   }
+  ]
+ },
+ "vandoise": {
+  "slug": "dace",
+  "latin": "Leuciscus leuciscus",
+  "categorie": "whites",
+  "groupe": "whites",
+  "milieu": "etang",
+  "migration": false,
+  "image": {
+   "src": "/images/species/vandoise-9cb92368.webp",
+   "w": 570,
+   "h": 182
+  },
+  "sources": [
+   {
+    "titre": "Liquidised bread and coconut milk combo brings clonking 1lb 2oz dace to the bank",
+    "editeur": "Angling Times",
+    "url": "https://www.anglingtimes.co.uk/news/stories/big-dace-caught-on-coconut-milk-and-bread/"
+   },
+   {
+    "titre": "Dream dace session ends with giant specimen",
+    "editeur": "Angling Times",
+    "url": "https://www.anglingtimes.co.uk/news/stories/dream-dace-session-ends-with-giant/"
+   },
+   {
+    "titre": "Light tackle tames specimen dace",
+    "editeur": "Angling Times",
+    "url": "https://www.anglingtimes.co.uk/news/stories/light-tackle-tames-specimen-dace/"
+   },
+   {
+    "titre": "How to catch big dace from tiny streams | Dan Bouskila",
+    "editeur": "Angling Times",
+    "url": "https://www.anglingtimes.co.uk/advice/tips/how-to-catch-big-dace-from-tiny-streams-dan-bouskila/"
+   },
+   {
+    "titre": "Dace | Fish species",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/things-to-do/fishing/caring-for-our-fish/freshwater-fish-species/dace"
+   },
+   {
+    "titre": "Hemp and tares fishing bait guide",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/things-to-do/fishing/learn-to-fish/fishing-baits/hemp-and-tares"
+   },
+   {
+    "titre": "The princely dace",
+    "editeur": "Canal & River Trust",
+    "url": "https://canalrivertrust.org.uk/things-to-do/fishing/the-fisheries-and-angling-team/the-princely-dace"
+   },
+   {
+    "titre": "Extreme heat: Environment Agency calls on public to help protect fish - GOV.UK",
+    "editeur": "Environment Agency",
+    "url": "https://www.gov.uk/government/news/extreme-heat-environment-agency-calls-on-public-to-help-protect-fish"
+   },
+   {
+    "titre": "assets.publishing.service.gov.uk",
+    "editeur": "Environment Agency (UK)",
+    "url": "https://assets.publishing.service.gov.uk/media/5c3c724b40f0b67c486b16d0/Appendix_3b_Review_of_available_literature_-_dace.pdf"
+   },
+   {
+    "titre": "Leuciscus leuciscus, Common dace : gamefish, bait",
+    "editeur": "FishBase",
+    "url": "https://fishbase.se/summary/4662"
+   },
+   {
+    "titre": "Freshwater rod fishing rules: Overview - GOV.UK",
+    "editeur": "GOV.UK (Environment Agency)",
+    "url": "https://www.gov.uk/freshwater-rod-fishing-rules/fishing-close-seasons"
+   },
+   {
+    "titre": "Dace (Leuciscus leucisus)",
+    "editeur": "Inland Fisheries Ireland",
+    "url": "https://www.fisheriesireland.ie/species/dace-leuciscus-leucisus"
+   },
+   {
+    "titre": "fisheriesireland.ie",
+    "editeur": "Inland Fisheries Ireland",
+    "url": "https://www.fisheriesireland.ie/sites/default/files/migrated/docman/iffemdace.pdf"
+   },
+   {
+    "titre": "La Vandoise (Leuciscus leuciscus) | OPSN",
+    "editeur": "UFBSN (fédérations de pêche du bassin Seine-Normandie)",
+    "url": "https://www.observatoire-poissons-seine-normandie.fr/poissons/vandoise/"
+   }
+  ]
+ },
+ "vendace": {
+  "slug": "vendace",
+  "latin": "Coregonus albula",
+  "categorie": "salmonids",
+  "groupe": "salmonids",
+  "milieu": "petite-riviere",
+  "migration": false,
+  "image": {
+   "src": "/images/species/vendace-5c6d2aba.webp",
+   "w": 599,
+   "h": 196
+  },
+  "sources": [
+   {
+    "titre": "Muikku (esite)",
+    "editeur": "Kalatalouden Keskusliitto",
+    "url": "https://ahven.net/wp-content/uploads/2019/09/Muikku_nettiversio.pdf"
+   },
+   {
+    "titre": "Muikku - Kalatalouden Keskusliitto - Ahven.net",
+    "editeur": "Kalatalouden Keskusliitto",
+    "url": "https://ahven.net/suomen-kalat/muikku-coregonus-albula/"
+   },
+   {
+    "titre": "Further investigation of vendace spawning grounds in Derwent Water",
+    "editeur": "Centre for Ecology & Hydrology (NERC)",
+    "url": "https://nora.nerc.ac.uk/id/eprint/9921/2/Further_investigation_of_vendace_Final_Report_%28LOW_RES%29.pdf"
+   },
+   {
+    "titre": "Coregonus albula, Vendace : fisheries, aquaculture",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Coregonus-albula.html"
+   },
+   {
+    "titre": "Isfiske",
+    "editeur": "Sportfiskarna",
+    "url": "https://www.sportfiskarna.se/fiske/fakta-fisketips/fiskemetoder/isfiske/"
+   },
+   {
+    "titre": "Muikku - Vapaa-ajankalastajat",
+    "editeur": "Suomen Vapaa-ajankalastajat",
+    "url": "https://www.vapaa-ajankalastaja.fi/kalastus/kalalajit/muikku/"
+   },
+   {
+    "titre": "Pilkkiminen - Vapaa-ajankalastajat",
+    "editeur": "Suomen Vapaa-ajankalastajat",
+    "url": "https://www.vapaa-ajankalastaja.fi/kalastus/kalastusmenetelmat/pilkkiminen/"
+   }
+  ]
+ },
+ "walleye": {
+  "slug": "walleye",
+  "latin": "Sander vitreus",
+  "categorie": "predators",
+  "groupe": "ailleurs",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/walleye-c6d14504.webp",
+   "w": 797,
+   "h": 280
+  },
+  "sources": [
+   {
+    "titre": "Sander vitreus, Walleye : fisheries, aquaculture, gamefish, aquarium",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Sander-vitreus.html"
+   },
+   {
+    "titre": "Fall Walleye Fishing: How to Find Walleyes in September, Oct",
+    "editeur": "Game & Fish",
+    "url": "https://www.gameandfishmag.com/editorial/fall-walleye-fishing-find-walleyes/559873"
+   },
+   {
+    "titre": "Boost your Hard-Water Walleye Catch Rate with These Proven T",
+    "editeur": "Game & Fish",
+    "url": "https://www.gameandfishmag.com/editorial/hard-water-walleye-tactics/545770"
+   },
+   {
+    "titre": "Expert Walleye Fishing Guide: How to Find and Catch Postspaw",
+    "editeur": "Game & Fish",
+    "url": "https://www.gameandfishmag.com/editorial/find-catch-postspawn-walleye/550630"
+   },
+   {
+    "titre": "Walleye Spawn: Learn How to Catch More this Spring",
+    "editeur": "Game & Fish",
+    "url": "https://www.gameandfishmag.com/editorial/walleye-spawn-river-lures-techniques/548714"
+   },
+   {
+    "titre": "Try Crankbaits to Ignite Big Walleyes in Cold Water",
+    "editeur": "In-Fisherman",
+    "url": "https://www.in-fisherman.com/editorial/try-crankbaits-to-ignite-big-walleyes-in-cold-water/550418"
+   },
+   {
+    "titre": "Why Fall Walleyes Suddenly Show Up Shallow",
+    "editeur": "In-Fisherman",
+    "url": "https://www.in-fisherman.com/editorial/why-fall-walleyes-suddenly-show-up-shallow/561203"
+   },
+   {
+    "titre": "Doré jaune | ontario.ca",
+    "editeur": "Gouvernement de l’Ontario, ministère des Richesses naturelles",
+    "url": "https://www.ontario.ca/fr/page/dore-jaune"
+   },
+   {
+    "titre": "Walleye Fishing Tips and Tactics",
+    "editeur": "Outdoor Life",
+    "url": "https://www.outdoorlife.com/fishing/walleye-fishing-tips/"
+   },
+   {
+    "titre": "Walleye | Washington Department of Fish & Wildlife",
+    "editeur": "Washington Department of Fish and Wildlife",
+    "url": "https://wdfw.wa.gov/species-habitats/species/sander-vitreus"
+   },
+   {
+    "titre": "Walleye | Fishes of Wisconsin | Wisconsin DNR",
+    "editeur": "Wisconsin Department of Natural Resources",
+    "url": "https://dnr.wisconsin.gov/topic/Fishing/species/walleye.html"
+   }
+  ]
+ },
+ "yamame-amago": {
+  "slug": "yamame-amago",
+  "latin": "Oncorhynchus masou",
+  "categorie": "salmonids",
+  "groupe": "ailleurs",
+  "milieu": "lac",
+  "migration": false,
+  "image": {
+   "src": "/images/species/yamame-amago-b1ef69b1.webp",
+   "w": 873,
+   "h": 280
+  },
+  "sources": [
+   {
+    "titre": "Oncorhynchus masou, Masu salmon : fisheries, aquaculture, gamefish",
+    "editeur": "FishBase",
+    "url": "https://www.fishbase.se/summary/Oncorhynchus-masou.html"
+   },
+   {
+    "titre": "エサの準備｜初めての「渓流エサ釣り」入門｜Honda釣り倶楽部｜Honda公式サイト",
+    "editeur": "Honda Fishing (Honda Motor Co.)",
+    "url": "https://www.honda.co.jp/fishing/enjoy/season/season-201704/step-1/"
+   },
+   {
+    "titre": "基本の流し方と取り込み｜初めての「渓流エサ釣り」入門｜Honda釣り倶楽部｜Honda公式サイト",
+    "editeur": "Honda Fishing (Honda Motor Co.)",
+    "url": "https://www.honda.co.jp/fishing/enjoy/season/season-201704/step-4/"
+   },
+   {
+    "titre": "ポイントの見つけ方｜初めての「渓流エサ釣り」入門｜Honda釣り倶楽部｜Honda公式サイト",
+    "editeur": "Honda Fishing (Honda Motor Co.)",
+    "url": "https://www.honda.co.jp/fishing/enjoy/season/season-201704/step-2/"
+   },
+   {
+    "titre": "ヤマメの特徴 | 釣魚図鑑（特徴・仕掛け・さばき方） | Honda釣り倶楽部 | Honda公式サイト",
+    "editeur": "Honda Fishing (Honda Motor Co.)",
+    "url": "https://www.honda.co.jp/fishing/picture-book/yamame/"
+   },
+   {
+    "titre": "env.go.jp",
+    "editeur": "Ministère de l'Environnement du Japon",
+    "url": "https://www.env.go.jp/council/content/i_07/900428219.pdf"
+   },
+   {
+    "titre": "島根県：ヤマメ（トップ / しごと・産業 / 水産業 / 水産振興 / 島根の川と湖 / 内水面の生物）",
+    "editeur": "Préfecture de Shimane",
+    "url": "https://www.pref.shimane.lg.jp/industry/suisan/shinkou/kawa_mizuumi/seibutu/yamame.html"
+   },
+   {
+    "titre": "渓流釣りに「禁漁期間」はなぜ必要？ アマゴ・ヤマメたちの産卵や禁漁期の過ごし方を解説",
+    "editeur": "TSURINEWS",
+    "url": "https://tsurinews.jp/413228/"
+   },
+   {
+    "titre": "「渓流釣りって何が釣れるの？」渓流釣りターゲット代表4魚種を一挙紹介",
+    "editeur": "TSURINEWS",
+    "url": "https://tsurinews.jp/336449/"
+   },
+   {
+    "titre": "季節別の渓流テンカラ釣り完全ガイド シーズンごとの魚の行動と毛鉤の選び方を大公開",
+    "editeur": "TSURINEWS",
+    "url": "https://tsurinews.jp/341985/"
+   },
+   {
+    "titre": "季節別の渓流テンカラ釣り完全ガイド シーズンごとの魚の行動と毛鉤の選び方を大公開 | TSURINEWS - Part 2",
+    "editeur": "TSURINEWS",
+    "url": "https://tsurinews.jp/341985/2/"
+   }
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{{ define "main" }}
+{{- /* Liste des espèces : les poissons pêchés en Europe d'abord (par famille, comme dans l'app), puis ceux d'ailleurs.
+       Pages et données générées par outils/fiches/generer.mjs. La recherche filtre les cartes sur place (site.js). */ -}}
+{{- $pages := .RegularPages -}}
+{{- $groupes := slice "predators" "salmonids" "whites" "others" "ailleurs" -}}
+<section class="hero hero--page">
+  <div class="wrap hero__text center on-sky">
+    <div class="kicker">{{ i18n "speciesKicker" (dict "Count" (len $pages)) }}</div>
+    <h1 class="display">{{ i18n "speciesTitle" }} <em>{{ i18n "speciesTitleEm" }}</em></h1>
+    <p class="lead">{{ i18n "speciesLead" }}</p>
+    <label class="search glass glass--pill glass--bar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="sr">{{ i18n "speciesSearchLabel" }}</span><input type="search" id="fm-fish-search" placeholder="{{ i18n "speciesSearchPlaceholder" }}" autocomplete="off" spellcheck="false"></label>
+  </div>
+</section>
+
+<div class="wrap">
+  <nav class="topics" aria-label="{{ i18n "speciesGroupsLabel" }}">
+    {{- range $groupes }}{{ $n := len (where $pages "Params.groupe" .) }}{{ if $n }}
+    <a class="chip glass glass--pill" href="#{{ . }}">{{ i18n (printf "grp-%s" .) }}<b>{{ $n }}</b></a>
+    {{- end }}{{ end }}
+  </nav>
+
+  {{- range $groupes }}
+  {{- $liste := (where $pages "Params.groupe" .).ByTitle }}
+  {{- with $liste }}
+  <section class="section fish-group" id="{{ (index . 0).Params.groupe }}" data-group>
+    <div class="fish-group__head">
+      <div class="kicker">{{ if eq (index . 0).Params.groupe "ailleurs" }}{{ i18n "outsideEurope" }}{{ else }}{{ i18n "europe" }}{{ end }}</div>
+      <h2 class="h2">{{ i18n (printf "grp-%s" (index . 0).Params.groupe) }} <span class="count">{{ len . }}</span></h2>
+    </div>
+    <div class="fishes">
+      {{- range . }}
+      {{ partial "especes/carte.html" . }}
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+  {{- end }}
+  <p class="fish-none" id="fm-fish-none" hidden>{{ i18n "speciesNone" }}</p>
+</div>
+
+{{ partial "cta.html" (dict "title" (i18n "spAppTitle") "em" (i18n "spAppTitleEm") "text" (i18n "spAppText")) }}
+{{ end }}

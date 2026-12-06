@@ -1,0 +1,45 @@
+{{ define "main" }}
+{{- $d := index site.Data.support .Language.Lang -}}
+<section class="hero hero--page">
+  <div class="wrap hero__text center on-sky">
+    <div class="kicker">Support</div>
+    <h1 class="display">{{ $d.title | htmlEscape | replaceRE `(\S+-\S+)` `<span class="nw">$1</span>` | safeHTML }} <em>{{ $d.titleEm }}</em></h1>
+    <p class="lead" style="margin-inline:auto">{{ $d.intro }}</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="faq">
+    {{- range $g, $group := $d.groups }}
+    <div class="group"><h2 class="kicker" style="margin:0">{{ $group.title }}</h2></div>
+    {{- range $i, $item := $group.items }}
+    <details class="q glass"{{ if and (eq $g 0) (eq $i 0) }} open{{ end }}>
+      <summary class="t">{{ $item.q }}</summary>
+      <p>{{ $item.a }}</p>
+    </details>
+    {{- end }}
+    {{- end }}
+  </div>
+
+  <section class="section">
+    <div class="help">
+      <div class="glass glass--vif">
+        <div class="kicker">{{ $d.contact.kicker }}</div>
+        <h3 class="h3" style="margin-top:10px">{{ $d.contact.title }}</h3>
+        <p class="muted" style="margin:10px 0 0;font-size:16px">{{ $d.contact.text }}</p>
+        <a class="mail glass glass--pill" href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
+      </div>
+      <div class="glass">
+        <div class="kicker">{{ $d.info.kicker }}</div>
+        <dl>
+          {{- range $d.info.rows }}
+          <dt>{{ .k }}</dt><dd>{{ .v }}</dd>
+          {{- end }}
+        </dl>
+      </div>
+    </div>
+  </section>
+</div>
+
+{{ partial "cta.html" dict }}
+{{ end }}

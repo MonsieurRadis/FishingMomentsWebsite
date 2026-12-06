@@ -1,0 +1,11 @@
+{{- /* Carte d'une espèce (liste, accueil, « d'autres poissons ») : l'illustration de l'app, le nom, le nom latin.
+       Contexte : la page de l'espèce. data-k : ce que la recherche de la liste lit (noms dans les deux langues, latin). */ -}}
+{{- $id := .Params.espece -}}
+{{- $c := index site.Data.especes.commun $id -}}
+{{- $k := slice .Title $c.latin -}}
+{{- range .AllTranslations }}{{ $k = $k | append .Title }}{{ end -}}
+<a class="fish glass" href="{{ .RelPermalink }}" data-k="{{ delimit (uniq $k) " " }}">
+  <span class="fish__art">{{ with $c.image }}<img src="{{ .src }}" width="{{ .w }}" height="{{ .h }}" alt="" loading="lazy" decoding="async">{{ end }}</span>
+  <span class="fish__bd"><b>{{ .Title }}</b>{{ with $c.latin }}<i>{{ . }}</i>{{ end }}</span>
+</a>
+{{- /**/ -}}

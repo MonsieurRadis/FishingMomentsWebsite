@@ -1,533 +1,172 @@
-[readMore]
-other = "Read more"
-
-[searchArticles]
-other = "Search articles..."
-
-[searchResults]
-other = "Search Results"
-
-[noResults]
-other = "No articles found for"
-
-[tryDifferentKeywords]
-other = "Try different keywords."
-
-[exploreByTopic]
-other = "Explore by Topic"
-
-[pillarGuides]
-other = "Pillar Guides"
-
-[latestArticles]
-other = "Latest Articles"
-
-[aboutKnowledgeCenter]
-other = "About This Knowledge Center"
-
-[article]
-one = "article"
-other = "articles"
-
-[comingSoon]
-other = "Coming soon"
-
-[relatedArticles]
-other = "Related Articles"
-
-[freeDownload]
-other = "Free download"
-
-[premiumFeatures]
-other = "Premium features available"
-
-[moreIn]
-other = "More in"
-
-[putIntoPractice]
-other = "Put this into practice"
-
-[appCtaText]
-other = "Fishing Moments gives you species-specific activity forecasts — hour by hour, based on real science. Free download."
-
-[downloadAppStore]
-other = "Download on the App Store"
-
-[downloadOnThe]
-other = "Download on the"
-
-[appStore]
-other = "App Store"
-
-[getItOn]
-other = "GET IT ON"
-
-[googlePlay]
-other = "Google Play"
-
-[androidComingSoon]
-other = "Available on Google Play"
-
-[minRead]
-other = "min read"
-
-# Homepage strings
-[heroLogoAlt]
-other = "Fishing Moments"
-
-[heroTagline]
-other = "Smart Fishing Forecasts"
-
-[heroTitle]
-other = "Know exactly when<br>fish are biting."
-
-[heroSubtitle]
-other = "Species-specific fishing forecasts powered by fish biology, local weather, river data, and precise timing. Available on iOS and Android."
-
-[statsSpecies]
-other = "Freshwater Species"
-
-[statsDays]
-other = "Day Forecasts"
-
-[statsHourly]
-other = "Hour by Hour"
-
-[statsCountries]
-other = "Forecasts"
-
-[statsCountriesValue]
-other = "Worldwide"
-
-[featureSpeciesLabel]
-other = "Species Intelligence"
-
-[featureSpeciesTitle]
-other = "44 Species, Each One Unique"
-
-[featureSpeciesDesc]
-other = "Every species has its own behavior model built on real biology. Pike don't feed like carp. Trout don't react to pressure like catfish. Our engine knows the difference."
-
-[featureSpeciesBullet1]
-other = "Individual sensitivity to temperature, pressure, light & seasons"
-
-[featureSpeciesBullet2]
-other = "Species-specific optimal conditions"
-
-[featureSpeciesBullet3]
-other = "Species-specific models with local context where available"
-
-[speciesPike]
-other = "Pike"
-
-[speciesZander]
-other = "Zander"
-
-[speciesBrownTrout]
-other = "Brown Trout"
-
-[speciesPerch]
-other = "Perch"
-
-[speciesCarp]
-other = "Carp"
-
-[speciesCatfish]
-other = "Catfish"
-
-[speciesBarbel]
-other = "Barbel"
-
-[speciesGrayling]
-other = "Grayling"
-
-[speciesTench]
-other = "Tench"
-
-[speciesEel]
-other = "Eel"
-
-[speciesBream]
-other = "Bream"
-
-[speciesRoach]
-other = "Roach"
-
-[speciesMore]
-other = "+32 more"
-
-[featureForecastLabel]
-other = "Precision Timing"
-
-[featureForecastTitle]
-other = "10-Day, Hour by Hour"
-
-[featureForecastDesc]
-other = "Plan your sessions ahead. See exactly when fish activity peaks so you're on the water at the right moment, not just hoping for the best."
-
-[featureForecastBullet1]
-other = "Hour-by-hour activity scores for 10 days"
-
-[featureForecastBullet2]
-other = "Combined weather + solunar + biology analysis"
-
-[featureForecastBullet3]
-other = "Visual timeline to spot the best windows"
-
-[featureScienceLabel]
-other = "Real Science"
-
-[featureScienceTitle]
-other = "Not Guesswork, Biology"
-
-[featureScienceDesc]
-other = "Every forecast is built on a multi-factor scoring engine. Solunar theory, barometric pressure trends, water temperature models, and species-specific biological rhythms — combined into one clear score."
-
-[featureScienceBullet1]
-other = "Solunar major & minor feeding periods"
-
-[featureScienceBullet2]
-other = "Barometric pressure trend analysis"
-
-[featureScienceBullet3]
-other = "Water temperature models per species"
-
-[scienceSolunar]
-other = "Solunar"
-
-[sciencePressure]
-other = "Pressure"
-
-[scienceTemperature]
-other = "Temperature"
-
-[scienceWeather]
-other = "Weather"
-
-[featureSpotsLabel]
-other = "Your Waters"
-
-[featureSpotsTitle]
-other = "Spot Map & Local Weather"
-
-[featureSpotsDesc]
-other = "Save your fishing spots and get hyper-local forecasts. Each spot uses precise GPS coordinates for accurate weather data — not just city-level estimates."
-
-[featureSpotsBullet1]
-other = "Save unlimited fishing spots on the map"
-
-[featureSpotsBullet2]
-other = "GPS-precise weather for each location"
-
-[featureSpotsBullet3]
-other = "Wind, pressure, cloud cover per spot"
-
-[spotMyLake]
-other = "My Lake Spot"
-
-[spotRiverBend]
-other = "River Bend"
-
-[spotDamPool]
-other = "Dam Pool"
-
-[spotWind]
-other = "Wind"
-
-[spotPressure]
-other = "Pressure"
-
-[spotCloud]
-other = "Cloud"
-
-[ctaTitle]
-other = "Start catching at the right time."
-
-[ctaDesc]
-other = "Join anglers who fish smarter with species-specific forecasts."
-
-[ctaFreeText]
-other = "Free download &middot; Premium features available"
-
-# App page strings
-[appHeroLabel]
-other = "iOS & Android App"
-
-[appHeroTitle]
-other = "Smart Fishing<br>Forecasts"
-
-[appHeroSubtitle]
-other = "Plan every session with species-specific forecasts, hourly precision, saved fishing spots, night-ready design, and river station data. Available on the App Store and Google Play."
-
-[appScreenAlt]
-other = "Fishing Moments Android home forecast screen"
-
-[appHourlyLabel]
-other = "Hourly Detail"
-
-[appHourlyTitle]
-other = "Hour by Hour Precision"
-
-[appHourlyDesc]
-other = "Open the detailed forecast to compare every part of the day. Activity scores, stars, weather conditions, pressure, wind, and light are organized hour by hour so you can choose the right window before you leave."
-
-[appHourlyBullet1]
-other = "Clear hourly activity windows"
-
-[appHourlyBullet2]
-other = "Weather, pressure, wind, and light at a glance"
-
-[appHourlyBullet3]
-other = "Fast score and star reading for each time slot"
-
-[appHourlyScreenAlt]
-other = "Hour by Hour Precision"
-
-[appSpeciesLabel]
-other = "Species Intelligence"
-
-[appSpeciesTitle]
-other = "44 Species, Each Fully Modeled"
-
-[appSpeciesDesc]
-other = "Every species has its own biological behavior model. Predators, salmonids, cyprinids, and more — each with unique sensitivity profiles for temperature, pressure, light, and seasonal patterns."
-
-[appSpeciesBullet1]
-other = "Individual models for 44 freshwater species"
-
-[appSpeciesBullet2]
-other = "Organized by family: predators, salmonids, cyprinids"
-
-[appSpeciesBullet3]
-other = "Species-specific models with local context where available"
-
-[appSpeciesScreenAlt]
-other = "44 Species Fully Modeled"
-
-[appHabitatLabel]
-other = "Your Waters"
-
-[appHabitatTitle]
-other = "Modeled for Their Habitat"
-
-[appHabitatDesc]
-other = "Save your fishing spots and get forecasts built from the exact place you fish. Each location uses precise GPS coordinates, local weather, and local data where available instead of broad city-level estimates."
-
-[appHabitatBullet1]
-other = "Save up to 30 favorite fishing spots"
-
-[appHabitatBullet2]
-other = "GPS-precise forecasts for each location"
-
-[appHabitatBullet3]
-other = "Local data where available"
-
-[appNightLabel]
-other = "Night Sessions"
-
-[appNightTitle]
-other = "Ready Before Sunrise and After Dark"
-
-[appNightDesc]
-other = "Use Fishing Moments comfortably in low light. The dark interface keeps forecasts readable during dawn, dusk, and night sessions while preserving the same fast access to scores, timing, weather, and saved spots."
-
-[appNightBullet1]
-other = "Dark interface for low-light conditions"
-
-[appNightBullet2]
-other = "Readable forecasts during night sessions"
-
-[appNightBullet3]
-other = "Quick access to timing, weather, and spots"
-
-[appNightScreenAlt]
-other = "Fishing Moments dark mode night forecast screen"
-
-[appHabitatScreenAlt]
-other = "Modeled for Their Habitat"
-
-[appStationsLabel]
-other = "River Stations"
-
-[appStationsTitle]
-other = "Hydrological Context for Rivers"
-
-[appStationsDesc]
-other = "Track river stations directly in the app and understand the water before you leave. Flow, level, recent trend, and seasonal context help you judge whether the river is stable, rising, low, or right where it should be."
-
-[appStationsBullet1]
-other = "Flow and water level from tracked stations"
-
-[appStationsBullet2]
-other = "Seasonal context to judge whether conditions are typical"
-
-[appStationsBullet3]
-other = "7-day trend view plus favorite stations for quick access"
-
-[appStationsScreenAlt]
-other = "Hydrological station details and river levels"
-
-[appDesignLabel]
-other = "Beautiful Design"
-
-[appDesignTitle]
-other = "Designed for Day and Night"
-
-[appDesignDesc]
-other = "A clean, focused interface that adapts to your environment. Light mode for bright conditions on the water, dark mode for dawn and dusk sessions. Every screen designed for clarity and quick reading."
-
-[appDesignBullet1]
-other = "Light and dark mode"
-
-[appDesignBullet2]
-other = "Designed for outdoor readability"
-
-[appDesignBullet3]
-other = "Clean, focused interface"
-
-[appDesignScreenAlt]
-other = "Designed for Day and Night"
-
-[appCountriesTitle]
-other = "Forecasts available worldwide"
-
-[appCountriesSubtitle]
-other = "Fishing forecasts work worldwide. Hydrometric stations, station history and some details depend on supported public data sources by country."
-
-[coverageForecasts]
-other = "Worldwide forecasts"
-
-[coverageLocalData]
-other = "Local data where available"
-
-[coverageHydro]
-other = "Hydrometric stations where public data is supported"
-
-[supportTitle]
-other = "Support"
-
-[supportHowHelp]
-other = "How can we help?"
-
-[supportIntro]
-other = "This FAQ focuses on what the app actually does today: species forecasts, saved spots, local weather, Premium, and river stations."
-
-[supportFaqTitle]
-other = "Frequently Asked Questions"
-
-[faqForecastTitle]
-other = "How does the forecast work?"
-
-[faqForecastAnswer]
-other = "The score is built first around species biology (daily rhythm, season, spawning), probable water temperature, and effective light. Wind, rain, cloud cover, and pressure trend then adjust the result. Solunar periods can be added as a complementary indicator if you enable them in the app."
-
-[faqScoreTitle]
-other = "What does the activity score mean?"
-
-[faqScoreAnswer]
-other = "It is an estimate of how favorable the current window looks for a species at your spot. A higher score means a better-looking opportunity for that species if it is actually present. The score helps compare time windows, not replace water reading or on-the-bank judgment."
-
-[faqSpeciesTitle]
-other = "Why does the score change from one species to another?"
-
-[faqSpeciesAnswer]
-other = "Because zander, carp, trout, or pike do not share the same daily rhythm, thermal window, or light sensitivity. Fishing Moments does not show one generic weather grade: the app uses a separate model for each freshwater species."
-
-[faqAccuracyTitle]
-other = "How reliable are the forecasts?"
-
-[faqAccuracyAnswer]
-other = "The forecast is a decision aid, not a catch guarantee. It is most useful for comparing time slots, days, and species on a given spot. Real water conditions, fishing pressure, flow, turbidity, and your approach on the bank can still change the outcome."
-
-[faqCoverageTitle]
-other = "What species are covered?"
-
-[faqCoverageAnswer]
-other = "The current catalog includes 44 modeled freshwater species. Fishing Moments uses species-specific biological models and local context where relevant."
-
-[faqCountriesTitle]
-other = "Where are forecasts and river stations available?"
-
-[faqCountriesAnswer]
-other = "Fishing forecasts are available worldwide. Hydrometric stations, station history and some details depend on supported public data sources by country."
-
-[faqAddSpotTitle]
-other = "How do I add a fishing spot?"
-
-[faqAddSpotAnswer]
-other = "Open the map, tap where you want to fish, or move the marker. You can also start from a place search. The app saves the spot's GPS coordinates, and you can keep up to 30 favorite spots."
-
-[faqPremiumTitle]
-other = "What is included in Premium?"
-
-[faqPremiumAnswer]
-other = "The download is free. Without a subscription, the app shows the current day. A 14-day free trial gives full access, then Premium unlocks up to 10 days of detailed forecasts. Monthly and yearly plans are offered through the store."
-
-[faqRestoreTitle]
-other = "How do I restore a purchase?"
-
-[faqRestoreAnswer]
-other = "Open the Premium page and use the \"Restore purchases\" button. This reconnects an already active subscription to your App Store or Google Play account."
-
-[faqWeatherTitle]
-other = "The weather looks wrong on my spot"
-
-[faqWeatherAnswer]
-other = "Weather is requested from the exact GPS coordinates of the spot, not from a nearby town. If it looks off, check the spot location carefully, especially near rivers, valleys, or relief. If you are offline, the app may also fall back to previously cached weather data."
-
-[supportHydroTitle]
-other = "Hydrometric Stations"
-
-[faqHydroPurposeTitle]
-other = "What are hydrometric stations for?"
-
-[faqHydroPurposeAnswer]
-other = "They add river context that weather alone cannot provide. On rivers, water level and flow can change everything: low water, a rise, a drop, or simply normal seasonal conditions. The Stations screen helps you understand whether the river looks stable and fishable before you leave."
-
-[faqHydroDataTitle]
-other = "What data does a station show?"
-
-[faqHydroDataAnswer]
-other = "Depending on the station, the app can show water level, flow, recent trend, a 7-day history, and seasonal context to place the current value in perspective. You can also save favorite stations for faster access."
-
-[faqHydroMissingTitle]
-other = "Why do some stations look incomplete or unavailable?"
-
-[faqHydroMissingAnswer]
-other = "Coverage depends on each country's public networks. Some stations publish real-time data, while others only provide partial or historical data. A level, a flow value, or a fresh update can therefore be missing depending on the source."
-
-[supportContactTitle]
-other = "Need More Help?"
-
-[supportContactText]
-other = "For a bug, a billing issue, or a specific station reading, email us with your device, country, and the spot or station involved."
-
-[supportEmailLabel]
-other = "Email us at:"
-
-[supportAppInfoTitle]
-other = "Useful Information"
-
-[supportAppName]
-other = "App name:"
-
-[supportAppNameValue]
-other = "Fishing Moments"
-
-[supportDeveloper]
-other = "Developer:"
-
-[supportDeveloperValue]
-other = "Anthony Expert"
-
-[supportPlatform]
-other = "Platforms:"
-
-[supportPlatformValue]
-other = "iOS and Android"
-
-[supportCoverage]
-other = "Coverage:"
-
-[supportCoverageValue]
-other = "44 freshwater species · worldwide forecasts · hydrometric stations where public data is supported"
+# Textes de l'interface, en anglais. Ils ne disent que ce que fait la 4.0 (docs/REFONTE-SITE-4-0.md, § 3) :
+# pas de prix ni de durée d'essai, pas de « Monday », pas de promesse de présence ou de prise,
+# pas de liste des facteurs du score, pas de température de l'eau mise en avant.
+# Les textes du Support sont dans data/support/en.yaml.
+
+# Partout
+skip = "Skip to content"
+navLabel = "Main menu"
+menu = "Menu"
+themeLabel = "Appearance"
+themeLight = "Light mode"
+themeDark = "Dark mode"
+navApp = "The App"
+navSpecies = "Species"
+badgeAppStore = "Download on the App Store"
+badgeGooglePlay = "Get it on Google Play"
+tagline = "The right moment to fish."
+footApp = "App"
+footLearn = "Learn"
+footLegal = "Legal"
+privacy = "Privacy"
+terms = "Terms"
+legalNotice = "Legal notice"
+devices = " · iPhone · iPad · Android"
+freeDownload = "Free download"
+ctaTitle = "Find your"
+ctaTitleEm = "next moment."
+matin = "Morning"
+jour = "Day"
+soir = "Evening"
+nuit = "Night"
+
+# Accueil
+homeKicker = "Freshwater fishing"
+homeTitle = "The right moment"
+homeTitleEm = "to fish."
+homeLead = "Choose your spot and your fish. Fishing Moments gives you a score out of 100 for every hour, and the best window of the day."
+homePhoneAlt = "Score screen: pike on a deep lake"
+trioKicker = "Before and after the trip"
+trioTitle = "When, where, and what you caught."
+score = "Score"
+radar = "Radar"
+logbook = "Logbook"
+trioScoreTitle = "The best window of the day"
+trioScoreText = "A score out of 100 for every hour, for your fish and your type of water. Today in full, for free."
+trioRadarTitle = "Which spot, which day"
+trioRadarText = "The radar compares up to 12 of your favorite spots for one fish, and shows which one scores best."
+trioLogTitle = "Every catch, kept"
+trioLogText = "Photo first, then size, weight and spot. A private logbook, available offline."
+momentsKicker = "Morning · Day · Evening · Night"
+momentsTitle = "Fishing in the evening?"
+momentsTitleEm = "Check the evening score."
+momentsLead = "Choose when you fish: morning, all day, evening, night, or a day-and-night bivouac. The score and the best window cover that time only."
+homeSpeciesKicker = "60 fish sheets"
+homeSpeciesTitle = "Your fish,"
+homeSpeciesTitleEm = "season by season."
+homeSpeciesLead = "What each fish looks like, where it lives, what it eats, and how to fish for it as the water changes through the year."
+allSpecies = "All species"
+homeCtaText = "Today’s full score stays free. Premium opens all ten days in full."
+
+# L'application
+appKicker = "The app"
+appTitle = "Your water, your fish,"
+appTitleEm = "your moment."
+appLead = "Fishing Moments rates every hour out of 100, for the fish you are after and the water you fish. Freshwater only. No account needed."
+appTabletAlt = "Score screen on iPad"
+appPhoneAlt = "Score screen on iPhone"
+scoreTitle = "One score out of 100,"
+scoreTitleEm = "every hour."
+scoreText = "Choose your spot and your fish, and see when to go: the best window of the day, the hour-by-hour score, the weather, sunrise and sunset."
+scoreTick1 = "Morning, all day, evening, night or bivouac: the score follows the time you fish."
+scoreTick2 = "Today in full, for free. Tomorrow and the day after as a preview."
+scoreTick3 = "With Premium: ten days in full, with the three best picked out for you."
+scoreFine = "The score is a guide to conditions. It does not say whether the fish is there, and it promises no catch."
+scoreAlt = "Score screen with the hour-by-hour curve"
+radarTitle = "Where to fish?"
+radarTitleEm = "The radar answers."
+radarText = "Pick a fish. The radar compares up to 12 of your favorite spots and shows which spot and which day score best, whether you fish from the bank, in a float tube or by boat."
+radarTick1 = "Today’s radar is free."
+radarTick2 = "Ten days with Premium."
+radarTick3 = "Up to 60 favorite spots, each with its type of water and its fish."
+radarAlt = "Radar screen"
+logTitle = "A logbook"
+logTitleEm = "that stays yours."
+logText = "Photo first: the app reads its date and place. Then touch the fish, and add size, weight and a note. Up to 4 photos per catch."
+logTick1 = "Album, spots and statistics: catches by month, records, top species."
+logTick2 = "A PDF of a month or a whole year, and a backup file you keep."
+logTick3 = "All free. Private, available offline."
+logAlt = "A catch in the logbook"
+stationsKicker = "Stations"
+stationsTitle = "Rivers, measured"
+stationsText = "Before you leave, see whether the river is rising, falling or steady: level and flow from public measuring stations, where they exist. Free."
+fishKicker = "60 fish"
+fishTitle = "A sheet for each fish"
+fishText = "What it looks like, where it lives, what it eats, and how to fish it as the water changes through the seasons."
+notifKicker = "Notification"
+notifTitle = "My fishing week"
+notifText = "Once a week, the best day and the best spot of the next 7 days among your favorites. Premium adds the time and the score."
+watersKicker = "Five types of water"
+watersTitle = "A pond is not a river."
+watersTitleEm = "The score knows the difference."
+watersLead = "Small river, large river, canal, shallow pond or deep lake: each spot has its type of water, and your fish’s score is worked out for that water."
+petite-riviere = "Small river"
+grande-riviere = "Large river"
+canal = "Canal"
+etang = "Shallow pond"
+lac = "Deep lake"
+plansKicker = "Free and Premium"
+plansTitle = "Today stays free."
+plansTitleEm = "Premium opens the rest."
+free = "Free"
+freeTitle = "No subscription"
+free1 = "Today’s score in full, hour by hour, for every fish"
+free2 = "Tomorrow and the day after as a preview"
+free3 = "Today’s radar"
+free4 = "River stations, map, 60 favorite spots, 60 fish sheets"
+free5 = "The whole logbook: album, statistics, PDF, backup"
+free6 = "My fishing week: one fish, the day and the spot"
+premiumTitle = "Your 10 days, in full."
+premium1 = "Ten days in full, hour by hour"
+premium2 = "The three best of the ten days, picked out for you"
+premium3 = "The radar over ten days"
+premium4 = "My fishing week with the time and the score, on the days you choose, for up to 3 fish"
+plansFine = "Premium is a monthly or yearly subscription, renewed automatically. The price, and any free trial, are shown in the App Store or Google Play before you subscribe."
+appCtaText = "No account needed. Today’s full score stays free."
+
+# Espèces : la liste (/species/) et la page de chaque poisson. Les titres des rubriques et des saisons viennent de
+# l'app (data/especes/titres.json, écrit par outils/fiches/generer.mjs).
+breadcrumbLabel = "Breadcrumb"
+readSheets = "Read the fish sheets"
+speciesKicker = "{{ .Count }} freshwater fish"
+speciesTitle = "Know"
+speciesTitleEm = "your fish."
+speciesLead = "For each fish: what it looks like, where it lives, what it eats, and how to fish for it as the water changes through the seasons."
+speciesSearchLabel = "Find a fish"
+speciesSearchPlaceholder = "Find a fish…"
+speciesNone = "No fish matches this search."
+speciesGroupsLabel = "Groups of fish"
+europe = "Europe"
+outsideEurope = "Outside Europe"
+grp-predators = "Predators"
+grp-salmonids = "Salmonids"
+grp-whites = "Cyprinids / White fish"
+grp-others = "Others"
+grp-ailleurs = "Elsewhere in the world"
+seasonsKicker = "The seven water seasons"
+seasonsTitle = "How to fish for it,"
+seasonsTitleEm = "season by season."
+seasonsLead = "This page shows all seven seasons, in the order the year brings them. The app tells you which one the water of your spot is in today."
+seasonsNav = "The seasons"
+sameAs = "Same advice as in “{{ .Season }}”."
+spAppKicker = "In the app"
+spAppTitle = "Which season is your water"
+spAppTitleEm = "in today?"
+spAppText = "The water of each spot lives its own season. Fishing Moments works it out for every one of your spots, opens the sheet on the season of the day, and rates every hour out of 100 for this fish."
+spAppTick1 = "The season of the day, for the water of each spot."
+spAppTick2 = "A score out of 100 for every hour, and the best window of the day."
+spAppTick3 = "Today in full, for free."
+spPhoneAlt = "A fish sheet in the app"
+otherSpecies = "Other fish"
+sourcesTitle = "Sources"
+sourcesLead = "The pages this sheet is based on."
+
+# Pages légales
+legalNoticeEmpty = "This page is being prepared."
+
+# Page introuvable
+notFoundTitle = "This page"
+notFoundTitleEm = "is not here."
+notFoundText = "The address may have changed. The home page and the fish sheets are a click away."
+notFoundSpecies = "See the fish species"
+notFoundHome = "Back to the home page"

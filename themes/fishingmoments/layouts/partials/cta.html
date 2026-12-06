@@ -1,0 +1,13 @@
+{{- /* Appel final, sur l'image de lancement de l'app. kicker, text : facultatifs. */ -}}
+<section class="cta-band section">
+  <div class="wrap">
+    <div class="cta glass glass--vif">
+      <div class="kicker">{{ .kicker | default (i18n "freeDownload") }}</div>
+      <h2 class="h2">{{ .title | default (i18n "ctaTitle") }} <em>{{ .em | default (i18n "ctaTitleEm") }}</em></h2>
+      {{- with .text }}
+      <p class="lead muted" style="margin-inline:auto">{{ . }}</p>
+      {{- end }}
+      {{ partial "stores.html" (dict "class" "stores--center") }}
+    </div>
+  </div>
+</section>

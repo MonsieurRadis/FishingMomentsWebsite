@@ -1,0 +1,11 @@
+{{ define "main" }}
+<section class="hero hero--page">
+  <div class="wrap hero__text center on-sky">
+    <div class="kicker">404</div>
+    <h1 class="display">{{ i18n "notFoundTitle" }} <em>{{ i18n "notFoundTitleEm" }}</em></h1>
+    <p class="lead" style="margin-inline:auto">{{ i18n "notFoundText" }}</p>
+    <p class="links404"><a class="more glass glass--pill" href="{{ site.Home.RelPermalink }}">{{ i18n "notFoundHome" }}</a>{{ with site.GetPage "/species" }} <a class="more glass glass--pill" href="{{ .RelPermalink }}">{{ i18n "notFoundSpecies" }}</a>{{ end }}</p>
+  </div>
+</section>
+<div class="section section--last"></div>
+{{ end }}

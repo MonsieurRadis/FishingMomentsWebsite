@@ -1,0 +1,89 @@
+name: Deploy to OVH
+
+# Chaque push sur main construit le site avec Hugo et l'envoie sur l'hébergement OVH (lftp, SFTP).
+# Mode d'emploi, secrets et bascule : docs/migration-ovh/BASCULE.md (hors dépôt public, voir NOTES.md).
+# Plus aucun commit automatique : ce workflow ne modifie jamais le dépôt.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      dossier:
+        description: "Dossier cible sur OVH, à la place du secret OVH_DIR (essai : par exemple fishingmoments-test). Vide = secret OVH_DIR."
+        required: false
+        default: ""
+        type: string
+      simulation:
+        description: "Simulation : liste ce qui serait envoyé ou supprimé, sans rien changer sur OVH"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+# Un seul envoi à la fois ; un envoi en cours n'est jamais interrompu (un --delete coupé en deux laisserait un site bancal).
+concurrency:
+  group: deploy-ovh
+  cancel-in-progress: false
+
+env:
+  HUGO_VERSION: "0.155.3"
+  # Somme SHA-256 de hugo_0.155.3_linux-amd64.tar.gz, lue dans hugo_0.155.3_checksums.txt de la release officielle.
+  # Changer de version = changer les deux lignes.
+  HUGO_SHA256: "6c280fb8aae09b0dea9a83dbb6c3429bf7fd683839b454bd00c4e21f60440c45"
+
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Verify static/.htaccess is the generated one
+        run: node ovh/generer-htaccess.mjs --verifier
+
+      - name: Install Hugo (standard, checksum verified)
+        run: |
+          set -euo pipefail
+          archive="hugo_${HUGO_VERSION}_linux-amd64.tar.gz"
+          curl --fail --silent --show-error --location --retry 3 \
+            --output "$RUNNER_TEMP/$archive" \
+            "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/${archive}"
+          echo "${HUGO_SHA256}  $RUNNER_TEMP/$archive" | sha256sum --check --strict -
+          mkdir -p "$RUNNER_TEMP/hugo"
+          tar -xzf "$RUNNER_TEMP/$archive" -C "$RUNNER_TEMP/hugo" hugo
+          echo "$RUNNER_TEMP/hugo" >> "$GITHUB_PATH"
+
+      - name: Build the site
+        run: |
+          set -euo pipefail
+          hugo version
+          # --minify : HTML 11 % plus léger, rendu et scripts identiques (vérifié le 06/12/2026), comme le faisait Vercel.
+          hugo --gc --minify --destination public
+
+      - name: Install lftp
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends lftp
+
+      - name: Upload to OVH (lftp mirror --reverse --delete)
+        env:
+          OVH_HOST: ${{ secrets.OVH_HOST }}
+          OVH_USER: ${{ secrets.OVH_USER }}
+          OVH_PASSWORD: ${{ secrets.OVH_PASSWORD }}
+          OVH_PROTOCOL: ${{ secrets.OVH_PROTOCOL }}
+          OVH_PORT: ${{ secrets.OVH_PORT }}
+          SECRET_OVH_DIR: ${{ secrets.OVH_DIR }}
+          INPUT_DOSSIER: ${{ inputs.dossier }}
+          INPUT_SIMULATION: ${{ inputs.simulation }}
+        run: |
+          set -euo pipefail
+          # Entrées passées par l'environnement, jamais collées dans le script (pas d'injection).
+          export OVH_DIR="${INPUT_DOSSIER:-$SECRET_OVH_DIR}"
+          if [ "${INPUT_SIMULATION:-false}" = "true" ]; then export SIMULATION=1; fi
+          bash ovh/deployer.sh

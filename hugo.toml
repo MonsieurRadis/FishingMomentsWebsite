@@ -3,6 +3,8 @@ defaultContentLanguage = 'en'
 defaultContentLanguageInSubdir = false
 title = 'Fishing Moments — Smart Fishing Forecasts'
 theme = 'fishingmoments'
+# Pas de pages de mots-clés ni de catégories : le site n'a plus de blog (06/12/2026).
+disableKinds = ['taxonomy', 'term']
 
 [languages]
   [languages.en]
@@ -11,7 +13,7 @@ theme = 'fishingmoments'
     weight = 1
     title = 'Fishing Moments — Smart Fishing Forecasts'
     [languages.en.params]
-      description = "Know when fish are biting with species-specific forecasts, saved spots, and river data. Available on iOS and Android."
+      description = "Fishing Moments rates every hour out of 100 for your fish and your type of water: the best window of the day, a radar of your spots and a private logbook. Freshwater. iPhone, iPad and Android."
       appStoreURL = "https://apps.apple.com/gb/app/fishing-moments/id6759101113"
       playStoreURL = "https://play.google.com/store/apps/details?id=com.ltdt.app"
 
@@ -21,7 +23,7 @@ theme = 'fishingmoments'
     weight = 2
     title = 'Fishing Moments — Prévisions de Pêche Intelligentes'
     [languages.fr.params]
-      description = "Sachez quand les poissons mordent avec des prévisions par espèce, vos spots et les données rivière. Disponible sur iOS et Android."
+      description = "Fishing Moments note chaque heure sur 100 pour votre poisson et votre type d’eau : le meilleur créneau du jour, un radar de vos spots et un carnet privé. Eau douce. iPhone, iPad et Android."
       appStoreURL = "https://apps.apple.com/fr/app/fishing-moments/id6759101113"
       playStoreURL = "https://play.google.com/store/apps/details?id=com.ltdt.app"
 
@@ -40,8 +42,8 @@ theme = 'fishingmoments'
     url = "/app/"
     weight = 2
   [[languages.en.menu.main]]
-    name = "Fishing Knowledge Center"
-    url = "/blog/"
+    name = "Species"
+    url = "/species/"
     weight = 3
   [[languages.en.menu.main]]
     name = "Support"
@@ -54,12 +56,12 @@ theme = 'fishingmoments'
     url = "/fr/"
     weight = 1
   [[languages.fr.menu.main]]
-    name = "L'Application"
+    name = "L’application"
     url = "/fr/app/"
     weight = 2
   [[languages.fr.menu.main]]
-    name = "Centre de Connaissances"
-    url = "/fr/blog/"
+    name = "Espèces"
+    url = "/fr/especes/"
     weight = 3
   [[languages.fr.menu.main]]
     name = "Support"
@@ -72,8 +74,25 @@ theme = 'fishingmoments'
       unsafe = true
 
 [outputs]
-  home = ["HTML", "RSS"]
+  home = ["HTML"]
+  section = ["HTML"]
 
 [sitemap]
   changefreq = "weekly"
   priority = 0.5
+
+# Contenu par langue : content/ (sauf content/fr) pour l'anglais, content/fr pour le français.
+# Mêmes chemins = traductions liées. Les pages espèces (content/species/, générées par outils/fiches/generer.mjs)
+# fixent leur adresse (url:) : /species/<nom anglais>/ en anglais, /fr/especes/<id de l'app>/ en français.
+[module]
+  [[module.mounts]]
+    source = 'content'
+    target = 'content'
+    files = ['! fr/**']
+    [module.mounts.sites.matrix]
+      languages = ['en']
+  [[module.mounts]]
+    source = 'content/fr'
+    target = 'content'
+    [module.mounts.sites.matrix]
+      languages = ['fr']

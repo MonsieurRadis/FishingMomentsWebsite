@@ -1,0 +1,8 @@
+{{- /* Typographie française à l'affichage : espace insécable avant « : ; ? ! » et à l'intérieur des guillemets.
+       Ne modifie aucun fichier de contenu (les articles restent tels quels). Entrée : dict "text" "lang". */ -}}
+{{- $t := .text -}}
+{{- if eq .lang "fr" -}}
+  {{- $t = replaceRE ` ([:;?!»])` " $1" $t -}}
+  {{- $t = replaceRE `« ` "« " $t -}}
+{{- end -}}
+{{- return $t -}}

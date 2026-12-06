@@ -1,0 +1,7 @@
+{{- /* Nom d'une saison, comme dans l'app : pour un poisson migrateur, « fraie » devient « La migration »
+       et « reprise » « Après la migration ». Entrée : dict "saison" "migration" "titres". */ -}}
+{{- $cles := dict "froid" "ficheSaisonFroid" "montee" "ficheSaisonMontee" "fraie" "ficheSaisonFraie" "reprise" "ficheSaisonReprise" "pleine" "ficheSaisonPleine" "chaud" "ficheSaisonChaud" "descente" "ficheSaisonDescente" -}}
+{{- $cle := index $cles .saison -}}
+{{- if and .migration (eq .saison "fraie") }}{{ $cle = "ficheMigration" }}{{ end -}}
+{{- if and .migration (eq .saison "reprise") }}{{ $cle = "ficheApresMigration" }}{{ end -}}
+{{- return index .titres $cle -}}

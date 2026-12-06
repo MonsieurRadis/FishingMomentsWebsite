@@ -1,4 +1,4 @@
 ---
-title: "L'Application"
-description: "Fishing Moments — prévisions de pêche par espèce avec précision heure par heure, spots enregistrés, stations rivière et design adapté à la nuit. Disponible sur iOS et Android."
+title: "L’application"
+description: "Fishing Moments note chaque heure sur 100 pour votre poisson et votre type d’eau. Score, radar de vos spots, carnet, stations des rivières et une fiche pour chacun des 60 poissons. iPhone, iPad et Android."
 ---

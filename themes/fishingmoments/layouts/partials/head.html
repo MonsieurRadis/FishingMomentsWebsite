@@ -1,50 +1,68 @@
-{{ $pageTitle := cond .IsHome .Site.Title (printf "%s — %s" .Title .Site.Title) }}
-{{ $socialTitle := cond .IsHome .Site.Title (printf "%s | %s" .Title .Site.Params.author) }}
-{{ $description := or .Description .Site.Params.description }}
-{{ $shareImage := "" }}
-{{ with .Params.image }}
-  {{ $shareImage = . | absURL }}
-{{ else }}
-  {{ with .Site.Params.ogImage }}
-    {{ $shareImage = . | absURL }}
-  {{ end }}
-{{ end }}
-{{ $isFrench := hasPrefix .RelPermalink "/fr/" }}
-{{ $ogLocale := cond $isFrench "fr_FR" "en_US" }}
+{{- $pageTitle := .Params.seoTitle | default (cond .IsHome site.Title (printf "%s — %s" .Title site.Title)) -}}
+{{- $socialTitle := .Params.seoTitle | default (cond .IsHome site.Title (printf "%s | %s" .Title site.Params.author)) -}}
+{{- $description := or .Description site.Params.description -}}
+{{- $shareImage := "" -}}
+{{- with .Params.image }}{{ $shareImage = . | absURL }}{{ else }}{{ with site.Params.ogImage }}{{ $shareImage = . | absURL }}{{ end }}{{ end -}}
+{{- $canonical := .Permalink -}}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ $pageTitle }}</title>
 <meta name="description" content="{{ $description }}">
-<link rel="stylesheet" href="/css/style.css?v=no-scroll-bounce-20260701">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="icon" type="image/svg+xml" href="/images/branding/logo.svg">
-<link rel="icon" type="image/png" href="/images/branding/icon.png">
-<link rel="apple-touch-icon" href="/images/branding/icon.png">
+{{- with .Params.robots }}
+<meta name="robots" content="{{ . }}">
+{{- end }}
+<link rel="canonical" href="{{ $canonical }}">
+{{- if ne .Kind "404" }}
+{{- range .AllTranslations }}
+<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
+{{- end }}
+{{- range .AllTranslations }}{{ if eq .Language.Lang "en" }}
+<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
+{{- end }}{{ end }}
+{{- end }}
+<script>
+/* Moment du visiteur, comme dans l'app : 6 h–9 h matin, 9 h–17 h journée, 17 h–20 h soir, sinon nuit. ?m= le force (essais). */
+(function () {
+  var d = document.documentElement, h = new Date().getHours();
+  var m = h >= 6 && h < 9 ? 'matin' : h >= 9 && h < 17 ? 'jour' : h >= 17 && h < 20 ? 'soir' : 'nuit';
+  /* bouton clair/sombre (partials/theme-switch.html) : le choix du visiteur passe avant l'heure */
+  var t = null; try { t = localStorage.getItem('fm-theme'); } catch (e) {}
+  if (t === 'clair') m = 'jour'; else if (t === 'sombre') m = 'nuit';
+  var q = /[?&]m=(matin|jour|soir|nuit)(&|$)/.exec(location.search);
+  if (q) m = q[1];
+  d.setAttribute('data-moment', m);
+  var l = document.createElement('link');
+  l.rel = 'preload'; l.as = 'image'; l.href = '/images/scene/ciel-' + d.getAttribute('data-milieu') + '-' + m + '.webp';
+  document.head.appendChild(l);
+})();
+</script>
+<link rel="preload" href="/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/InstrumentSerif-Regular-latin.woff2" as="font" type="font/woff2" crossorigin>
+{{- $css := resources.Get "css/site.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{- $js := resources.Get "js/site.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{- /* Icônes : celle de l'app 4.0 (le logo blanc en SVG était invisible sur un onglet clair). Nouveau nom à chaque changement : cache d'un an. */}}
+<link rel="icon" type="image/png" sizes="32x32" href="/images/branding/icone-app-40-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/images/branding/icone-app-40-192.png">
+<link rel="apple-touch-icon" href="/images/branding/icone-app-40-180.png">
+<meta name="theme-color" content="#05191d">
 <meta property="og:title" content="{{ $socialTitle }}">
 <meta property="og:description" content="{{ $description }}">
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
-<meta property="og:url" content="{{ .Permalink }}">
-<meta property="og:site_name" content="{{ .Site.Params.author }}">
-<meta property="og:locale" content="{{ $ogLocale }}">
-{{ with $shareImage }}<meta property="og:image" content="{{ . }}">
+<meta property="og:url" content="{{ $canonical }}">
+<meta property="og:site_name" content="{{ site.Params.author }}">
+<meta property="og:locale" content="{{ cond (eq .Language.Lang "fr") "fr_FR" "en_US" }}">
+{{- with $shareImage }}
+<meta property="og:image" content="{{ . }}">
 <meta property="og:image:secure_url" content="{{ . }}">
 <meta property="og:image:alt" content="Fishing Moments">
-<meta name="twitter:image" content="{{ . }}">{{ end }}
+<meta name="twitter:image" content="{{ . }}">
+{{- end }}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ $socialTitle }}">
 <meta name="twitter:description" content="{{ $description }}">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9567363888101576" crossorigin="anonymous"></script>
-<!-- Google Ads (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18033920482"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'AW-18033920482');
-</script>
-{{ partial "i18n-data.html" . }}
-<script src="/js/lang-detect.js"></script>
-<script src="/js/language-switcher.js?v=android-assets-20260612"></script>
-<script src="/js/search.js"></script>
+{{- if eq .Section "species" }}{{ partial "especes/jsonld.html" . }}{{ end }}
+{{- if .IsHome }}{{/* Nom du site affiché par Google au-dessus des résultats : les titres des pages ne le répètent plus. */}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "WebSite" "name" site.Params.author "url" site.Home.Permalink "inLanguage" site.Language.Lang | jsonify | safeJS }}</script>
+{{- end }}

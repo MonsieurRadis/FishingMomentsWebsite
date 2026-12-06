@@ -1,78 +1,11 @@
 {{ define "main" }}
-{{ if and (.Params.image) (eq .Section "blog") }}
-<!-- Blog article layout -->
-<article class="blog-article">
-  <div class="article-hero" style="background-image: url('{{ partial "webp-url.html" .Params.image }}');">
-    <div class="article-hero-overlay"></div>
-    <div class="container article-hero-content">
-      {{/* Breadcrumb */}}
-      {{ if .CurrentSection }}
-      <div class="breadcrumb">
-        {{ $blogHome := .Site.GetPage (printf "/%s/blog" .Language.Lang) }}
-        {{ if eq .Language.Lang "en" }}
-          {{ $blogHome = .Site.GetPage "/blog" }}
-        {{ end }}
-        <a href="{{ $blogHome.RelPermalink }}">{{ $blogHome.Title }}</a>
-        <span class="breadcrumb-sep">/</span>
-        <a href="{{ .CurrentSection.RelPermalink }}">{{ .CurrentSection.Title }}</a>
-        <span class="breadcrumb-sep">/</span>
-        <span>{{ .Title }}</span>
-      </div>
-      {{ end }}
-      {{ with .Params.tags }}
-      <div class="article-tags">
-        {{ range . }}<span class="article-tag">{{ . }}</span>{{ end }}
-      </div>
-      {{ end }}
-      <h1>{{ .Title }}</h1>
-      <div class="article-meta">
-        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
-        <span class="article-reading-time">{{ div (countwords .Content) 200 | add 1 }} {{ i18n "minRead" }}</span>
-      </div>
-    </div>
+<section class="hero hero--page">
+  <div class="wrap hero__text center on-sky">
+    <h1 class="display">{{ .Title }}</h1>
   </div>
-  <div class="container article-body">
-    {{ .Content }}
-
-    {{/* More in this category */}}
-    {{ if .CurrentSection }}
-      {{ $currentPage := . }}
-      {{ $siblings := where .CurrentSection.Pages "Permalink" "ne" .Permalink }}
-      {{ if $siblings }}
-      <div class="related-category">
-        <h2>{{ i18n "moreIn" }} {{ .CurrentSection.Title }}</h2>
-        <div class="related-grid">
-          {{ range first 3 $siblings }}
-            <a href="{{ .Permalink }}" class="related-card">
-              {{ $relatedTitle := .Title }}
-              {{ with .Params.image }}
-                <div class="related-card-image">
-                  <img src="{{ partial "webp-url.html" . }}" alt="{{ $relatedTitle }}" loading="lazy" decoding="async">
-                </div>
-              {{ end }}
-              <span>{{ .Title }}</span>
-            </a>
-          {{ end }}
-        </div>
-      </div>
-      {{ end }}
-    {{ end }}
-
-    <div class="article-cta-box">
-      <img src="/images/branding/logo.svg" alt="Fishing Moments" class="article-cta-logo">
-      <h3>{{ i18n "putIntoPractice" }}</h3>
-      <p>{{ i18n "appCtaText" }}</p>
-      {{ partial "store-badges.html" (dict "context" .) }}
-    </div>
-  </div>
-</article>
-{{ else }}
-<!-- Standard page layout -->
-<article class="page-content">
-  <div class="container">
-    <h1>{{ .Title }}</h1>
-    {{ .Content }}
-  </div>
-</article>
-{{ end }}
+</section>
+<div class="wrap">
+  <article class="reading glass glass--vif page-text">{{ .Content }}</article>
+</div>
+<div class="section"></div>
 {{ end }}

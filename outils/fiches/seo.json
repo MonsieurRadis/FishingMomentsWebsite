@@ -1,0 +1,494 @@
+{
+  "fr": {
+    "_liste": {
+      "title": "Poissons d’eau douce : 60 espèces, où et quand les pêcher",
+      "description": "Sandre, brochet, carpe, truite et 56 autres : à quoi chacun ressemble, où il vit et comment le pêcher dans les 7 saisons de l’eau. Conseils sourcés."
+    },
+    "able-de-heckel": {
+      "title": "Able de Heckel : reconnaître ce petit poisson des étangs",
+      "description": "Un poisson de 6 à 9 cm, en bancs, qui mord au coucher du soleil : comment le reconnaître, le pêcher à la ligne fine, et pourquoi ne pas le déplacer."
+    },
+    "ablette": {
+      "title": "Pêche de l’ablette : la pêcher fin, de l’aube à l’après-midi",
+      "description": "Fil de 0,08 mm, hameçon n° 22, amorce qui fait un nuage en surface : comment prendre l’ablette dans les 7 saisons de l’eau. Conseils sourcés."
+    },
+    "amour-blanc": {
+      "title": "Pêche de l’amour blanc : graines, pain et bonnes heures",
+      "description": "Jusqu’à 1,5 m. Maïs, chènevis, method-feeder, pain en surface : l’habituer à tes appâts et le pêcher au coucher du soleil, saison par saison."
+    },
+    "anguille": {
+      "title": "Anguille d’Europe : espèce en danger, ce qu’il faut savoir",
+      "description": "En danger critique, l’anguille a ses propres règles. Où elle vit, ses heures (la nuit), et comment la remettre à l’eau sans la blesser. Vérifie la loi."
+    },
+    "aspe": {
+      "title": "Pêche de l’aspe : popper, vitesse et chasses en surface",
+      "description": "Ses chasses font de grosses éclaboussures. Popper, pilker de 7 g, ramenés plus vite qu’au brochet : comment le prendre, saison après saison."
+    },
+    "ayu": {
+      "title": "Ayu : la pêche japonaise « à l’ami », saison par saison",
+      "description": "Au Japon, on prend l’ayu avec un ayu vivant, qu’il attaque pour défendre son coin : le tomozuri. Le geste de base, les bonnes heures et les règles."
+    },
+    "barbeau": {
+      "title": "Pêche du barbeau : feeder, leurre à vue et crépuscule",
+      "description": "Granulés de 8 mm, hameçon n° 12, cage relancée toutes les 5 à 10 minutes : prendre le barbeau dans les 7 saisons de l’eau, y compris en crue."
+    },
+    "barbeau-meridional": {
+      "title": "Barbeau méridional : reconnaître ce petit barbeau protégé",
+      "description": "Environ 15 cm, en bancs sur les graviers des rivières claires. Comment le reconnaître, où il vit, et pourquoi le relâcher : il est protégé en France."
+    },
+    "barramundi": {
+      "title": "Pêche du barramundi : leurres, marées et coucher du soleil",
+      "description": "Australie, eau douce ou salée : paddle-tail ramené lentement, fin de marée descendante, mulets à suivre. Comment le pêcher, saison par saison."
+    },
+    "black-bass": {
+      "title": "Pêche du black-bass : surface à l’aube, rubber jig au froid",
+      "description": "Popper à l’aube près des herbes, grenouille sur les tapis, crankbait au-dessus de 13 °C : le bon leurre dans les 7 saisons de l’eau, nid épargné."
+    },
+    "bluegill": {
+      "title": "Crapet arlequin (bluegill) : le pêcher saison par saison",
+      "description": "Petit jig sous un flotteur, grillon ou ver près des abris, au coucher du soleil : la pêche du bluegill dans les 7 saisons de l’eau, glace comprise."
+    },
+    "bouviere": {
+      "title": "Bouvière : le petit poisson protégé qui pond dans les moules",
+      "description": "6 à 9 cm, en bancs dans les herbes des eaux calmes : la reconnaître, savoir où elle vit, et pourquoi ses lieux de ponte sont protégés en France."
+    },
+    "breme": {
+      "title": "Pêche de la brème : trouver les bancs et l’heure qui compte",
+      "description": "Asticots, maïs, casters, feeder relancé toutes les 5 à 10 minutes : prendre la brème sur le fond dans les 7 saisons de l’eau. Conseils sourcés."
+    },
+    "breme-bordeliere": {
+      "title": "Brème bordelière : la reconnaître et la pêcher fin",
+      "description": "Elle ressemble à une jeune brème, sans être gluante, et se prend souvent sans le savoir. 20 à 30 cm, mi-hauteur, soir : la reconnaître et la pêcher."
+    },
+    "brochet": {
+      "title": "Pêche du brochet : le bon leurre selon la saison de l’eau",
+      "description": "Shad de 10 à 15 cm en eau froide, spinnerbait sur les herbes, bas de ligne acier : où et comment prendre le brochet dans les 7 saisons de l’eau."
+    },
+    "carassin": {
+      "title": "Pêche du carassin : flotteur fin, maïs et touches discrètes",
+      "description": "Méfiant, le carassin argenté veut un matériel fin : gros grain de maïs, feeder relancé toutes les 5 à 10 minutes. Le pêcher, saison par saison."
+    },
+    "carpe": {
+      "title": "Pêche de la carpe : combien amorcer, saison par saison",
+      "description": "Quelques dizaines de grammes d’amorce en eau froide, granulés flottants en belle saison : comment amorcer la carpe dans les 7 saisons de l’eau."
+    },
+    "chabot": {
+      "title": "Chabot : reconnaître ce petit poisson caché sous les pierres",
+      "description": "8 à 12 cm, caché le jour sous les pierres des eaux vives, il sort le soir. Comment le reconnaître, où il vit, et pourquoi il peut être protégé."
+    },
+    "channel-catfish": {
+      "title": "Poisson-chat de canal : le pêcher à l’appât, soir et nuit",
+      "description": "Le channel catfish, ou barbue de rivière : poisson coupé, gros ver, pâte qui sent fort, plomb coulissant. Comment le pêcher le soir, saison par saison."
+    },
+    "chevesne": {
+      "title": "Pêche du chevesne : à vue, en surface, saison par saison",
+      "description": "Popper, insecte qui dérive, cerise, foie de volaille : tromper le chevesne, qui mord 40 % de mieux à l’aube et au soir. Les 7 saisons de l’eau."
+    },
+    "coregone": {
+      "title": "Corégones : pêche à la nymphe et à la cuiller en lac froid",
+      "description": "Nymphes montées sur 2 m de fil, cuiller de 7 à 14 g près du fond, bancs suivis au sondeur : les corégones en lac, dans les 7 saisons de l’eau."
+    },
+    "crappie": {
+      "title": "Marigane noire (crappie) : petit jig, pontons et crépuscule",
+      "description": "Tête plombée de 2 à 3,5 g sous flotteur, ombre des pontons, branches noyées, coucher du soleil : le black crappie dans les 7 saisons de l’eau."
+    },
+    "cristivomer": {
+      "title": "Cristivomer ou touladi : traîne, jig et pêche sous la glace",
+      "description": "La truite de lac nord-américaine, introduite dans les Pyrénées : cuiller près du fond, traîne au downrigger, jig sous la glace, saison par saison."
+    },
+    "dorado": {
+      "title": "Golden dorado d’eau douce : mouche, leurre et bas acier",
+      "description": "Le golden dorado du Paraná, pas la dorade de mer : grosse mouche qui claque, bas de ligne acier de 25 cm, soleil haut. Le pêcher et le relâcher."
+    },
+    "epinoche": {
+      "title": "Épinoche : reconnaître et observer ce petit poisson à épines",
+      "description": "5 à 8 cm, des épines, un mâle rouge qui bâtit son nid : comment reconnaître l’épinoche, où l’observer, et la prendre à l’épuisette si la loi le permet."
+    },
+    "gardon": {
+      "title": "Pêche du gardon : casters, chènevis et bonnes heures",
+      "description": "Hameçon n° 20 à 24, casters, chènevis, une vesce juste au-dessus du fond : de beaux gardons dans les 7 saisons de l’eau, à l’aube et au soir."
+    },
+    "golden-perch": {
+      "title": "Golden perch (yellowbelly) : leurres vibrants et bois noyé",
+      "description": "Australie : vibe sombre sautillée sur le fond, lipless de 7 cm, spinnerbait dans le bois noyé. La golden perch dans chacune des 7 saisons de l’eau."
+    },
+    "goujon": {
+      "title": "Pêche du goujon : un asticot au fond, au coucher du soleil",
+      "description": "Petit poisson de fond en bancs, facile à prendre : un asticot au ras du fond, amorce sucrée peu mais souvent. Le goujon dans les 7 saisons de l’eau."
+    },
+    "gremille": {
+      "title": "Grémille : reconnaître la petite cousine de la perche",
+      "description": "Petit poisson de fond aux piquants dressés : la reconnaître, savoir où la trouver, et la prendre au ver posé au fond, du soir à l’aube, avec soin."
+    },
+    "hotu": {
+      "title": "Hotu : reconnaître et pêcher ce brouteur d’algues de rivière",
+      "description": "En bancs sur les graviers, il broute les algues des cailloux. Feeder, casters, chènevis, hameçon de 16 à 20 : le hotu dans les 7 saisons de l’eau."
+    },
+    "huchen": {
+      "title": "Huchen (saumon du Danube) : le poisson des mille lancers",
+      "description": "Espèce menacée des rivières fraîches : leurre souple de 12 à 20 cm au ras du fond, coucher du soleil, règles strictes. Le pêcher avec égards."
+    },
+    "ide": {
+      "title": "Ide mélanote : pain flottant, asticots et pêche discrète",
+      "description": "Très méfiant près du bord : croûte de pain qui flotte, 8 à 10 asticots lancés à la fois, aube et soir. Le pêcher sans jamais toucher à ses frayères."
+    },
+    "iwana": {
+      "title": "Iwana : l’omble des torrents japonais, tenkara et leurre",
+      "description": "L’omble qui vit le plus haut au Japon : mouche tenkara, minnow coulant de 4 à 5 cm, larve qui dérive au fond. Le pêcher selon la saison de l’eau."
+    },
+    "lamproie-riviere": {
+      "title": "Lamproie de rivière : une espèce protégée qui ne mord pas",
+      "description": "Elle grandit en mer, remonte pondre puis meurt sans manger : aucun appât ne la tente. La reconnaître, comprendre sa migration, la respecter."
+    },
+    "lavaret": {
+      "title": "Pêche du lavaret : la nymphe en lac, du bord ou en bateau",
+      "description": "Plusieurs nymphes, plomb de 7 à 20 g, canne courte au bout sensible, coucher du soleil : le lavaret des grands lacs dans les 7 saisons de l’eau."
+    },
+    "lotte": {
+      "title": "Pêche de la lotte de rivière : de nuit, au poisson frais",
+      "description": "Poisson de nuit qui mange le mieux de 11,5 à 14 °C : poisson frais au fond, jig dès le coucher du soleil, trou dans la glace. La lotte, par saison."
+    },
+    "murray-cod": {
+      "title": "Morue de Murray (Murray cod) : le pêcher au ras des abris",
+      "description": "Le plus grand poisson d’eau douce d’Australie : swimbait, leurre de surface la nuit, écrevisse contre une souche. Le pêcher, et le laisser frayer."
+    },
+    "muskellunge": {
+      "title": "Maskinongé (muskie) : gros leurres et huit au bateau",
+      "description": "Le poisson des 10 000 lancers : bucktail, huit au bateau, bas de ligne en acier, soleil haut. Le pêcher, saison par saison, et le relâcher."
+    },
+    "omble-chevalier": {
+      "title": "Pêche de l’omble chevalier : cuiller, glace et lacs froids",
+      "description": "Cuiller cuivre et rouge sous la glace, ondulante du bord, traîne lestée : pêcher l’omble chevalier, au mieux entre 14 et 17 °C, saison par saison."
+    },
+    "ombre-commun": {
+      "title": "Pêche de l’ombre commun : mouche sèche, nymphe ou flotteur",
+      "description": "Nymphe lestée au ras du fond, sèche quand il gobe, quatre asticots sous flotteur, fil de 0,10 mm : l’ombre dans les 7 saisons, et ses fermetures."
+    },
+    "pacu-tambaqui": {
+      "title": "Tambaqui (pacu) : le pêcher la nuit, du fond à la surface",
+      "description": "Il mord environ six fois plus la nuit que le jour : granulés flottants, saucisse, pâte, hameçon wide gap. Pêcher le tambaqui en Amazonie ou en étang."
+    },
+    "peacock-bass": {
+      "title": "Tucunaré (peacock bass) : leurres de surface, soleil haut",
+      "description": "Un chasseur de plein jour qui ne mord presque pas la nuit : poppers, streamers, imitations de petit poisson. Le tucunaré ocellé, saison par saison."
+    },
+    "perche": {
+      "title": "Pêche de la perche : drop-shot, shad ou popper selon l’eau",
+      "description": "Leurre lent au ras du fond en eau froide, drop-shot de 1,5 à 3 g, popper quand elles chassent : la perche dans chacune des 7 saisons de l’eau."
+    },
+    "perche-soleil": {
+      "title": "Perche soleil : la reconnaître et la pêcher en famille",
+      "description": "Petite, colorée, facile du bord : un ver sous un petit flotteur, hameçon n° 8 à 10, aube et soir. Mais en France, elle ne doit pas être remise à l’eau."
+    },
+    "rotengle": {
+      "title": "Rotengle : le pêcher en surface et le distinguer du gardon",
+      "description": "Bouche tournée vers le haut, nageoires rouges : il mange en surface. Pain en morceaux, casters flottants, ligne fine, dans les 7 saisons de l’eau."
+    },
+    "sandre": {
+      "title": "Pêche du sandre : où et quand il mord, saison par saison",
+      "description": "Poisson souple de 10 à 12 cm au ras du fond, drop-shot, dents de scie au crépuscule : où trouver le sandre et le prendre, saison par saison."
+    },
+    "saumon-atlantique": {
+      "title": "Pêche du saumon atlantique : mouche, cuiller et règles",
+      "description": "En rivière, il ne mange plus : il mord par agressivité. Mouche noyée près du fond, ligne flottante vers 9 °C, arrêt au-delà de 20 °C, saison par saison."
+    },
+    "saumon-fontaine": {
+      "title": "Pêche de l’omble de fontaine : cuiller, ver et eau fraîche",
+      "description": "L’omble de fontaine aime l’eau vers 12 à 13 °C : ver qui dérive en eau haute, cuiller argentée ou dorée selon le ciel. Le pêcher, saison par saison."
+    },
+    "silure": {
+      "title": "Pêche du silure : leurres, appâts forts et nuit tombée",
+      "description": "Leurres de 13 à 20 cm au ras du fond, grappe de gros vers, vif qui dérive : prendre le silure au coucher du soleil, dans les 7 saisons de l’eau."
+    },
+    "smallmouth-bass": {
+      "title": "Achigan à petite bouche : écrevisses, tubes et drop-shot",
+      "description": "Fou d’écrevisses : tube souple, jerkbait immobile aux pauses, drop-shot au profond. Comment pêcher le smallmouth dans les 7 saisons de l’eau."
+    },
+    "snakehead": {
+      "title": "Poisson-serpent du Nord : invasif, il se pêche au frog",
+      "description": "Le northern snakehead respire l’air et monte en surface : frog sur les herbes, swimbait, chatterbait. Hors de son aire, on demande parfois de le tuer."
+    },
+    "spirlin": {
+      "title": "Spirlin : reconnaître le petit poisson des eaux vives",
+      "description": "10 à 12 cm, en bancs sur les radiers des rivières claires, actif de jour : le reconnaître, où l’observer, et pourquoi le ménager là où il est rare."
+    },
+    "tanche": {
+      "title": "Pêche de la tanche : amorce, maïs et patience de nuit",
+      "description": "De jour, elle mord trois fois et demie moins que la nuit. Amorce tous les 2 ou 3 jours, maïs ou casters, feeder : prendre la tanche, saison par saison."
+    },
+    "truite-arc-en-ciel": {
+      "title": "Pêche de la truite arc-en-ciel : quand et à quoi elle mord",
+      "description": "Ver, asticot, maïs ou pâte, petite cuiller ondulante, coucher du soleil : pêcher la truite arc-en-ciel, qui mange le plus entre 14 et 18 °C."
+    },
+    "truite-fario": {
+      "title": "Pêche de la truite fario : nymphe, ver ou leurre selon l’eau",
+      "description": "Nymphe près du fond au froid, ver lancé en amont, streamer après la fraie, leurre de 7 à 9 cm quand l’eau fraîchit : la truite fario, saison par saison."
+    },
+    "vairon": {
+      "title": "Pêche du vairon : ligne fine, bout de ver et règles du vif",
+      "description": "Flotteur de moins d’un gramme, tout petit hameçon, bout de ver ou asticot : prendre des vairons pour le vif, les garder au frais, et ce que dit la loi."
+    },
+    "vandoise": {
+      "title": "Vandoise : la pêcher au flotteur qui dérive, en eau vive",
+      "description": "Asticot ou caster sous flotteur léger, ferrage immédiat, chènevis en eau rapide : pêcher la vandoise, et pourquoi épargner ses graviers à la fraie."
+    },
+    "vendace": {
+      "title": "Corégone blanc (vendace) : petit argenté des grands lacs",
+      "description": "10 à 20 cm, en bancs au large des lacs clairs d’Europe du Nord : comment le reconnaître, le pêcher sous la glace, et savoir où la loi le protège."
+    },
+    "walleye": {
+      "title": "Doré jaune (walleye) : tête plombée, traîne et crépuscule",
+      "description": "Il fuit la forte lumière et chasse peu : tête plombée garnie près du fond, traîne au ver et à la cuiller, pêche sous la glace, saison par saison."
+    },
+    "yamame-amago": {
+      "title": "Yamame et amago : la pêche des truites de torrent japonaises",
+      "description": "La « reine du torrent », méfiante : appât qui dérive au fond, mouche dans le courant vif, approche sans bruit. Yamame et amago, saison par saison."
+    }
+  },
+  "en": {
+    "_liste": {
+      "title": "Freshwater fish: 60 species, where and when they bite",
+      "description": "Zander, pike, carp, trout and 56 more: how to identify each one, where it lives and how to fish for it in the 7 water seasons. Every tip sourced."
+    },
+    "able-de-heckel": {
+      "title": "Sunbleak: how to identify this tiny shoaling pond fish",
+      "description": "A 6 to 9 cm silver fish of weedy, still water that bites best at sunset: how to identify it, catch it on a fine float line, and why never to move it."
+    },
+    "ablette": {
+      "title": "Bleak fishing: fine lines and the hours when it bites",
+      "description": "0.08 mm line, size 22 hook, groundbait that clouds the surface: how to catch bleak in each of the 7 water seasons, from dawn to mid-afternoon."
+    },
+    "amour-blanc": {
+      "title": "Grass carp fishing: seeds, bread and the best time to fish",
+      "description": "It can top 1.5 m. Sweetcorn, hemp, method feeder, floating bread: how to get grass carp onto your bait and fish at sunset, season by season."
+    },
+    "anguille": {
+      "title": "European eel: a critically endangered fish, what to know",
+      "description": "Critically endangered, the eel has its own rules. Where it lives, when it feeds (at night), and how to release it unharmed. Check the law first."
+    },
+    "aspe": {
+      "title": "Asp fishing: fast lures, poppers and surface strikes",
+      "description": "Its strikes throw up big splashes. Popper, 7 g pilker, a retrieve faster than for pike: how to catch asp in the 7 water seasons, at dawn and dusk."
+    },
+    "ayu": {
+      "title": "Ayu fishing: the Japanese tomozuri method, season by season",
+      "description": "In Japan, ayu are caught with a live ayu that the fish attacks to defend its patch: tomozuri. The core technique, the best hours and the rules to know."
+    },
+    "barbeau": {
+      "title": "How to catch barbel: feeder, lures and the dusk bite",
+      "description": "8 mm pellets, size 12 hook, feeder recast every 5 to 10 minutes: how to catch barbel in the 7 water seasons, and why a cold flood shuts it down."
+    },
+    "barbeau-meridional": {
+      "title": "Southern barbel: how to identify this protected small barbel",
+      "description": "About 15 cm, in shoals over the gravel of clear rivers. How to identify it, where it lives, and why to release it: it is protected in France."
+    },
+    "barramundi": {
+      "title": "How to catch barramundi: lures, tides and the sunset bite",
+      "description": "Fresh or salt water in Australia: slow paddle-tail, the last of the ebb, mullet schools to follow. How to catch barramundi in the 7 water seasons."
+    },
+    "black-bass": {
+      "title": "Largemouth bass fishing: topwater at dawn, jigs in the cold",
+      "description": "Popper by the weeds at dawn, frog over mats, crankbait above 13 °C: which lure for black bass in the 7 water seasons, and how to spare a nest."
+    },
+    "bluegill": {
+      "title": "How to catch bluegill: small jigs, worms and the sunset bite",
+      "description": "Small jig under a float, cricket or worm close to cover, sunset as the best time: how to catch bluegill in each of the 7 water seasons, ice included."
+    },
+    "bouviere": {
+      "title": "Bitterling: the tiny protected fish that spawns in mussels",
+      "description": "6 to 9 cm, in shoals among the weeds of still water: how to identify the bitterling, where it lives, and why its spawning sites are protected in France."
+    },
+    "breme": {
+      "title": "Bream fishing: finding the shoals and the evening bite",
+      "description": "Maggots, corn, casters, a feeder recast every 5 to 10 minutes: how to catch bream on the bottom in the 7 water seasons. Every tip is sourced."
+    },
+    "breme-bordeliere": {
+      "title": "Freshwater silver bream: how to identify and catch it",
+      "description": "It looks like a young common bream, but not slimy, and is often caught unnoticed. 20 to 30 cm, mid-water, evening: how to tell it apart and catch it."
+    },
+    "brochet": {
+      "title": "How to catch pike: the right lure for each water season",
+      "description": "10 to 15 cm shad in cold water, spinnerbait over the weeds, a steel trace every time: where and how to catch pike in each of the 7 water seasons."
+    },
+    "carassin": {
+      "title": "Prussian carp fishing: fine floats, corn and shy bites",
+      "description": "Wary and fussy, the Prussian carp needs fine tackle: one big grain of sweetcorn, a feeder recast every 5 to 10 minutes. How to catch it, by season."
+    },
+    "carpe": {
+      "title": "Carp fishing tips: how much bait to use, season by season",
+      "description": "A few dozen grams in cold water, a bed of feed after spawning, floating pellets in prime season: how to bait for carp in each of the 7 water seasons."
+    },
+    "chabot": {
+      "title": "Bullhead (miller’s thumb): how to identify this small fish",
+      "description": "8 to 12 cm, hidden by day under the stones of fast water, out at sunset: how to identify the bullhead, where it lives, and why it may be protected."
+    },
+    "channel-catfish": {
+      "title": "Channel catfish fishing: smelly baits and the night bite",
+      "description": "Cut fish, big worms, stinkbait on a treble, a sliding sinker: how to catch channel catfish at sunset and after dark, in each of the 7 water seasons."
+    },
+    "chevesne": {
+      "title": "How to catch chub: sight fishing and surface lures all year",
+      "description": "Popper, drifted insect, cherry or chicken liver: how to fool a wary chub, which bites 40% better at dawn and dusk. Tips for the 7 water seasons."
+    },
+    "coregone": {
+      "title": "Whitefish fishing: nymphs and spoons in cold, deep lakes",
+      "description": "Several nymphs on 2 m of line, a 7 to 14 g spoon near the bottom, shoals followed on the sonar: how to catch whitefish in the 7 water seasons."
+    },
+    "crappie": {
+      "title": "Black crappie fishing tips: small jigs, docks and sunset",
+      "description": "2 to 3.5 g jig head under a float, dock shade, sunken brush, the sunset bite: how to catch black crappie, season by season. Every tip sourced."
+    },
+    "cristivomer": {
+      "title": "How to catch lake trout: trolling, jigging and ice fishing",
+      "description": "Bright spoon from shore, downrigger near the bottom, jig or spoon tipped with fish through the ice: how to catch lake trout, season by season."
+    },
+    "dorado": {
+      "title": "Golden dorado fishing: big flies, lures and steel leaders",
+      "description": "The golden dorado of the Paraná basin: a big fly that splashes down, a 25 cm steel leader, high sun. How to catch it, and how to release it."
+    },
+    "epinoche": {
+      "title": "Three-spined stickleback: how to identify and watch it",
+      "description": "5 to 8 cm, spines, a red male building its nest: how to identify the stickleback, where to watch it, and how to catch it with a fine net or a size 26 hook."
+    },
+    "gardon": {
+      "title": "How to catch roach: casters, hemp and the best times",
+      "description": "Size 20 to 24 hooks, casters, hemp, a single tare just off the bottom: how to catch quality roach in each of the 7 water seasons, at dawn and at dusk."
+    },
+    "golden-perch": {
+      "title": "Golden perch (yellowbelly) fishing: vibes, lipless and snags",
+      "description": "Australia: dark soft vibe hopped on the bottom, 7 cm lipless, spinnerbait through the timber. How to catch golden perch in the 7 water seasons."
+    },
+    "goujon": {
+      "title": "Gudgeon fishing: one maggot, a size 20 hook and sunset",
+      "description": "A small bottom fish in shoals, easy to catch: a single maggot on the bottom, sweet groundbait little and often. Gudgeon in the 7 water seasons."
+    },
+    "gremille": {
+      "title": "Ruffe: how to identify the perch’s small bottom cousin",
+      "description": "A small bottom fish that raises its spines: how to identify the ruffe, where to find it, and how to catch it on a scrap of worm, from dusk to dawn."
+    },
+    "hotu": {
+      "title": "Nase: the algae-grazing river fish, and how to catch it",
+      "description": "In shoals over gravel, it grazes algae off the stones. Feeder, casters, hemp, size 16 to 20 hook: the nase in the 7 water seasons, and its rules."
+    },
+    "huchen": {
+      "title": "Huchen (Danube salmon): the fish of a thousand casts",
+      "description": "A threatened hunter of cool, fast rivers: 12 to 20 cm soft lure near the bottom, sunset, strict rules. How to fish for huchen with care, by season."
+    },
+    "ide": {
+      "title": "Ide (orfe) fishing: floating bread and a quiet approach",
+      "description": "Very wary near the bank: floating crust, 8 to 10 maggots thrown in at a time, dawn and sunset. How to catch ide in each of the 7 water seasons."
+    },
+    "iwana": {
+      "title": "Iwana fishing: tenkara and lures in Japan’s mountain streams",
+      "description": "The char that lives highest in Japan’s mountains: tenkara fly, 4 to 5 cm sinking minnow, natural larva on the bottom. How to catch iwana, by season."
+    },
+    "lamproie-riviere": {
+      "title": "River lamprey: a protected fish that never takes a bait",
+      "description": "It grows at sea, runs up rivers to spawn, then dies without feeding: it takes no bait. How to identify it, understand its run and respect its protection."
+    },
+    "lavaret": {
+      "title": "Lavaret fishing: nymphing for whitefish in Alpine lakes",
+      "description": "Several nymphs, a 7 to 20 g weight, a short rod with a sensitive tip, sunset: how to catch lavaret in big, cold lakes, in each of the 7 water seasons."
+    },
+    "lotte": {
+      "title": "How to catch burbot: night fishing with fresh fish bait",
+      "description": "A night fish that feeds best between 11.5 and 14 °C: fresh fish on the bottom, a jig from sunset, even through the ice. Burbot fishing by season."
+    },
+    "murray-cod": {
+      "title": "How to catch Murray cod: lures and baits right on the snags",
+      "description": "Australia’s largest freshwater fish: swimbait, surface lure at night, crayfish against a stump. How to fish for Murray cod, and when to let it spawn."
+    },
+    "muskellunge": {
+      "title": "Muskie fishing tips: big lures, figure-eights and high sun",
+      "description": "The fish of 10,000 casts: bucktails, a figure-eight at the boat, steel leader, high sun. Catching muskie in the 7 water seasons, and releasing it."
+    },
+    "omble-chevalier": {
+      "title": "Arctic char fishing: spoons, ice holes and cold lakes",
+      "description": "Copper and red spoon through the ice, wobbling spoon from shore, weighted trolling: arctic char, at its best from 14 to 17 °C, season by season."
+    },
+    "ombre-commun": {
+      "title": "How to catch grayling: dry fly, nymph or trotted float",
+      "description": "Nymph near the bottom, dry fly when it rises, four maggots under a float, 0.10 mm tippet: grayling in each of the 7 water seasons, and its closures."
+    },
+    "pacu-tambaqui": {
+      "title": "Tambaqui fishing: night baits, floats and floating pellets",
+      "description": "It bites about six times more at night than by day: floating pellets, sausage, paste, a wide-gap hook. How to catch tambaqui in Amazonia or a pond."
+    },
+    "peacock-bass": {
+      "title": "Peacock bass fishing: topwater lures under a high sun",
+      "description": "A daytime hunter that hardly bites at night: poppers, streamers and baitfish lures. How to catch butterfly peacock bass in the 7 water seasons."
+    },
+    "perche": {
+      "title": "Perch fishing tips: drop shot, shads or poppers by season",
+      "description": "A slow lure on the bottom in cold water, a 1.5 to 3 g drop shot, a popper when they chase on top: how to catch perch in each of the 7 water seasons."
+    },
+    "perche-soleil": {
+      "title": "Pumpkinseed sunfish: how to identify it and fish with kids",
+      "description": "Small, bright and easy from the bank: a worm under a tiny float, size 8 to 10 hook, dawn and dusk. But in France, it must not go back in the water."
+    },
+    "rotengle": {
+      "title": "Rudd fishing: bread on top, and how to tell it from roach",
+      "description": "Upturned mouth, bright red fins: it feeds at the surface. Bread thrown in small pieces, floating casters, a fine line, in each of the 7 water seasons."
+    },
+    "sandre": {
+      "title": "Zander fishing tips: where and when it bites, by season",
+      "description": "10 to 12 cm soft shad on the bottom, drop shot, sink-and-draw at dusk: where to find zander and how to catch it in each of the 7 water seasons."
+    },
+    "saumon-atlantique": {
+      "title": "Atlantic salmon fishing: wet fly, spinner and the rules",
+      "description": "In the river it stops feeding and bites out of aggression: wet fly near the bottom, floating line around 9 °C, stop above 20 °C. All 7 water seasons."
+    },
+    "saumon-fontaine": {
+      "title": "How to catch brook trout: worms, spinners and cool water",
+      "description": "Brook trout like water at 12 to 13 °C: worm drifted in high water, silver spinner on bright days, gold on dull ones. How to catch them by season."
+    },
+    "silure": {
+      "title": "Wels catfish fishing: big lures, smelly baits and nightfall",
+      "description": "13 to 20 cm lures worked slowly on the bottom, a bunch of big worms, a drifting live bait: wels catfish at sunset, in each of the 7 water seasons."
+    },
+    "smallmouth-bass": {
+      "title": "How to catch smallmouth bass: crayfish, tubes and drop shot",
+      "description": "A clear-water hunter crazy about crayfish: tube jig, paused jerkbait, deep drop shot. How to catch smallmouth bass in each of the 7 water seasons."
+    },
+    "snakehead": {
+      "title": "Northern snakehead fishing: frogs for an invasive fish",
+      "description": "It breathes air and comes up to the surface: hollow frog over the weeds, swimbait, chatterbait. Where introduced, you may be asked to kill it."
+    },
+    "spirlin": {
+      "title": "Spirlin: how to identify this small fast-water fish",
+      "description": "10 to 12 cm, in shoals on the riffles of clear rivers, active by day: how to identify the spirlin, where to watch it, and why to spare it where it is rare."
+    },
+    "tanche": {
+      "title": "How to catch tench: regular baiting and the night bite",
+      "description": "By day, tench bite three and a half times less than at night. Bait every 2 or 3 days, corn or casters, a feeder: how to catch them, season by season."
+    },
+    "truite-arc-en-ciel": {
+      "title": "Rainbow trout fishing: when it bites and what it takes",
+      "description": "Worm, maggot, corn or paste, a small wobbling spoon, sunset: how to catch rainbow trout, which feed most between 14 and 18 °C, by water season."
+    },
+    "truite-fario": {
+      "title": "Brown trout fishing: nymph, worm or lure, season by season",
+      "description": "Nymph near the bottom in cold water, worm cast upstream, streamer after spawning, 7 to 9 cm lure as the water cools: brown trout by water season."
+    },
+    "vairon": {
+      "title": "How to catch minnows for bait: fine line and a scrap of worm",
+      "description": "Float under one gram, tiny hook, a scrap of worm or a maggot: how to catch minnows for bait, keep them cool and alive, and what the rules allow."
+    },
+    "vandoise": {
+      "title": "Dace fishing: trotting a float through lively water",
+      "description": "Maggot or caster under a light float, an instant strike, hemp in fast water: how to catch dace, and why to keep off its gravel at spawning time."
+    },
+    "vendace": {
+      "title": "Vendace: the small silver whitefish of northern lakes",
+      "description": "10 to 20 cm, in shoals offshore in clear northern lakes: how to identify the vendace, fish for it through the ice, and where the law protects it."
+    },
+    "walleye": {
+      "title": "Walleye fishing tips: jigs, trolling and the sunset bite",
+      "description": "It shuns bright light and hardly chases: jig and minnow near the bottom, worm harness trolled slowly, ice fishing. Walleye, season by season."
+    },
+    "yamame-amago": {
+      "title": "Yamame and amago fishing: Japan’s wary mountain trout",
+      "description": "The queen of the torrent, and very wary: bait drifted on the bottom, fly in fast water, a silent approach. Yamame and amago, season by season."
+    }
+  }
+}

@@ -1,0 +1,2 @@
+{{- /* Une liste de phrases d'une fiche, à la suite, avec la typographie française. Entrée : dict "phrases" "lang". */ -}}
+{{- partial "typo.html" (dict "text" (delimit .phrases " ") "lang" .lang) -}}

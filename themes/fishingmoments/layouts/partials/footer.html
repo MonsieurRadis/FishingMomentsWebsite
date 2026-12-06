@@ -1,32 +1,10 @@
-<footer class="site-footer">
-  {{ $isFrench := eq .Site.Language.Lang "fr" }}
-  {{ $langPrefix := cond $isFrench "/fr" "" }}
-  <div class="container">
-    <div class="footer-ornament">
-      <img src="/images/branding/ornament-line.svg" alt="" class="ornament-line">
-      <img src="/images/branding/ornament-line.svg" alt="" class="ornament-line ornament-mirrored">
-    </div>
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <div class="footer-logo">
-          <img src="/images/branding/logo.svg" alt="Fishing Moments" class="footer-logo-icon">
-          <span>Fishing Moments</span>
-        </div>
-        <p>Smart fishing forecasts, species by species.</p>
-      </div>
-      <div class="footer-links">
-        <h4>Legal</h4>
-        <a href="{{ $langPrefix }}/privacy/">{{ cond $isFrench "Politique de confidentialite" "Privacy Policy" }}</a>
-        <a href="{{ $langPrefix }}/terms/">{{ cond $isFrench "Conditions d'utilisation" "Terms of Service" }}</a>
-        <a href="{{ $langPrefix }}/support/">Support</a>
-      </div>
-      <div class="footer-links">
-        <h4>Contact</h4>
-        <a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>&copy; {{ now.Year }} Fishing Moments. {{ cond $isFrench "Tous droits reserves." "All rights reserved." }}</p>
-    </div>
+{{- $legal := site.GetPage "/legal-notice" -}}
+<footer class="foot">
+  <div class="wrap">
+    <div><img class="logo" src="/images/branding/full-logo.svg" alt="Fishing Moments" width="96"><p style="margin:14px 0 0">{{ i18n "tagline" }}</p></div>
+    <div><h4>{{ i18n "footApp" }}</h4><a href="{{ relLangURL "app/" }}">{{ i18n "navApp" }}</a><a href="{{ site.Params.appStoreURL }}" rel="noopener">App Store</a><a href="{{ site.Params.playStoreURL }}" rel="noopener">Google Play</a></div>
+    <div><h4>{{ i18n "footLearn" }}</h4>{{ with site.GetPage "/species" }}<a href="{{ .RelPermalink }}">{{ i18n "navSpecies" }}</a>{{ end }}<a href="{{ relLangURL "support/" }}">Support</a></div>
+    <div><h4>{{ i18n "footLegal" }}</h4><a href="{{ relLangURL "privacy/" }}">{{ i18n "privacy" }}</a><a href="{{ relLangURL "terms/" }}">{{ i18n "terms" }}</a>{{ with $legal }}<a href="{{ .RelPermalink }}">{{ i18n "legalNotice" }}</a>{{ end }}<a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></div>
+    <div class="legal"><span>© {{ now.Year }} Fishing Moments</span><span class="foot__lang">{{ partial "lang-names.html" . }}</span></div>
   </div>
 </footer>

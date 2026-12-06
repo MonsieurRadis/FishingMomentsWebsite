@@ -1,0 +1,7 @@
+{{- /* Hauteur et rôle de la scène : home, app, page, ou court (pages légales, 404 : peu de texte en haut, ciel moins haut). */ -}}
+{{- $k := "page" -}}
+{{- if .IsHome }}{{ $k = "home" }}
+{{- else if eq .Section "app" }}{{ $k = "app" }}
+{{- else if or (eq .Kind "404") (in (slice "privacy" "terms" "legal-notice") .Section) }}{{ $k = "page scene--court" }}
+{{- end -}}
+{{- return $k -}}

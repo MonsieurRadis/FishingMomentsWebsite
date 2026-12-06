@@ -1,0 +1,6 @@
+{{- /* Badges officiels des magasins, sans retouche (Apple : toolbox.marketingtools.apple.com, badge noir ; Google : play.google.com/intl/en_us/badges, seule la marge transparente est retirée). App Store d'abord, même hauteur pour les deux, espace d'un quart de la hauteur au moins. Fichiers : static/images/badges/ (nouveau nom à chaque changement : cache d'un an). */ -}}
+{{- $fr := eq site.Language.Lang "fr" -}}
+<div class="stores{{ with .class }} {{ . }}{{ end }}">
+<a class="store" href="{{ site.Params.appStoreURL }}" rel="noopener"><img src="/images/badges/app-store-{{ cond $fr "fr" "en" }}-2026.svg" alt="{{ i18n "badgeAppStore" }}" width="{{ cond $fr 164 156 }}" height="52"></a>
+<a class="store" href="{{ site.Params.playStoreURL }}" rel="noopener"><img src="/images/badges/google-play-{{ cond $fr "fr" "en" }}-2026.webp" alt="{{ i18n "badgeGooglePlay" }}" width="175" height="52"></a>
+</div>

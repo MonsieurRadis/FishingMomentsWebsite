@@ -1,252 +1,76 @@
 {{ define "main" }}
-<!-- Hero Section -->
 <section class="hero">
-  <div class="hero-bg">
-    <img src="/images/backgrounds/splash-light.png" alt="" class="hero-bg-img">
-    <div class="hero-overlay"></div>
+  <div class="wrap hero__text center on-sky">
+    <div class="kicker">{{ i18n "homeKicker" }}<span class="kicker--wide">{{ i18n "devices" }}</span></div>
+    <h1 class="display">{{ i18n "homeTitle" }}<br><em>{{ i18n "homeTitleEm" }}</em></h1>
+    <p class="lead">{{ i18n "homeLead" }}</p>
+    {{ partial "stores.html" dict }}
   </div>
-  <div class="container hero-split">
-    <!-- Above water -->
-    <div class="hero-above">
-      <img src="/images/branding/full-logo.svg" alt="{{ i18n "heroLogoAlt" }}" class="hero-logo">
-      <p class="hero-tagline" data-i18n="heroTagline">{{ i18n "heroTagline" }}</p>
-      <h1 data-i18n="heroTitle" data-i18n-html>{{ i18n "heroTitle" | safeHTML }}</h1>
-    </div>
-    <!-- Below water -->
-    <div class="hero-below">
-      <p class="hero-subtitle" data-i18n="heroSubtitle">{{ i18n "heroSubtitle" }}</p>
-      <div class="hero-cta">
-        {{ partial "store-badges.html" (dict "context" . "size" "lg") }}
+  <div class="hero__phone phone">{{ partial "cap.html" (dict "page" . "name" "iphone-{l}-score-{m}-lac" "alt" (i18n "homePhoneAlt") "eager" true) }}</div>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section__head">
+        <div class="kicker">{{ i18n "trioKicker" }}</div>
+        <h2 class="h2">{{ i18n "trioTitle" }}</h2>
       </div>
+      <div class="trio">
+        <article class="card glass">
+          <div class="kicker"><span class="dot"></span>{{ i18n "score" }}</div>
+          <h3 class="h3">{{ i18n "trioScoreTitle" }}</h3>
+          <p>{{ i18n "trioScoreText" }}</p>
+          <div class="crop" style="--ar: 1 / .92; --y: -33%">{{ partial "cap.html" (dict "page" . "name" "iphone-{l}-score-{m}-lac") }}</div>
+        </article>
+        <article class="card glass">
+          <div class="kicker"><span class="dot"></span>{{ i18n "radar" }}</div>
+          <h3 class="h3">{{ i18n "trioRadarTitle" }}</h3>
+          <p>{{ i18n "trioRadarText" }}</p>
+          <div class="crop" style="--ar: 1 / .92; --y: -6%">{{ partial "cap.html" (dict "page" . "name" "iphone-{l}-radar") }}</div>
+        </article>
+        <article class="card glass">
+          <div class="kicker"><span class="dot"></span>{{ i18n "logbook" }}</div>
+          <h3 class="h3">{{ i18n "trioLogTitle" }}</h3>
+          <p>{{ i18n "trioLogText" }}</p>
+          <div class="crop" style="--ar: 1 / .92; --y: -36%">{{ partial "cap.html" (dict "page" . "name" "iphone-{l}-carnet-prise-brochet") }}</div>
+        </article>
+      </div>
+    </div>
+  </section>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section__head">
+      <div class="kicker">{{ i18n "momentsKicker" }}</div>
+      <h2 class="h2">{{ i18n "momentsTitle" }} <em>{{ i18n "momentsTitleEm" }}</em></h2>
+      <p class="lead">{{ i18n "momentsLead" }}</p>
+    </div>
+    <div class="moments">
+      {{- range site.Data.scene.moments }}
+      <div class="moment"><div class="phone">{{ partial "cap.html" (dict "page" $ "name" (printf "iphone-{l}-score-%s-lac" .)) }}</div><span class="label glass glass--pill">{{ i18n . }}</span></div>
+      {{- end }}
     </div>
   </div>
 </section>
 
-<!-- Stats Bar -->
-<section class="stats-bar">
-  <div class="container">
-    <div class="stats-grid">
-      <div class="stat-item">
-        <span class="stat-number">44</span>
-        <span class="stat-label" data-i18n="statsSpecies">{{ i18n "statsSpecies" }}</span>
-      </div>
-      <div class="stat-divider"></div>
-      <div class="stat-item">
-        <span class="stat-number">10</span>
-        <span class="stat-label" data-i18n="statsDays">{{ i18n "statsDays" }}</span>
-      </div>
-      <div class="stat-divider"></div>
-      <div class="stat-item">
-        <span class="stat-number">24/7</span>
-        <span class="stat-label" data-i18n="statsHourly">{{ i18n "statsHourly" }}</span>
-      </div>
-      <div class="stat-divider"></div>
-      <div class="stat-item">
-        <span class="stat-number" data-i18n="statsCountriesValue">{{ i18n "statsCountriesValue" }}</span>
-        <span class="stat-label" data-i18n="statsCountries">{{ i18n "statsCountries" }}</span>
-      </div>
+{{- /* Quelques fiches de poissons (les plus pêchés en Europe), puis toutes les espèces. */ -}}
+{{- with site.GetPage "/species" }}
+<section class="section">
+  <div class="wrap">
+    <div class="section__head">
+      <div class="kicker">{{ i18n "homeSpeciesKicker" }}</div>
+      <h2 class="h2">{{ i18n "homeSpeciesTitle" }} <em>{{ i18n "homeSpeciesTitleEm" }}</em></h2>
+      <p class="lead">{{ i18n "homeSpeciesLead" }}</p>
     </div>
-  </div>
-</section>
-
-<!-- Feature 1: Species -->
-<section class="feature-section">
-  <div class="container">
-    <div class="feature-row">
-      <div class="feature-visual">
-        <div class="feature-visual-card">
-          <div class="species-preview">
-            <div class="species-chip">{{ i18n "speciesPike" }}</div>
-            <div class="species-chip">{{ i18n "speciesZander" }}</div>
-            <div class="species-chip">{{ i18n "speciesBrownTrout" }}</div>
-            <div class="species-chip">{{ i18n "speciesPerch" }}</div>
-            <div class="species-chip">{{ i18n "speciesCarp" }}</div>
-            <div class="species-chip">{{ i18n "speciesCatfish" }}</div>
-            <div class="species-chip">{{ i18n "speciesBarbel" }}</div>
-            <div class="species-chip">{{ i18n "speciesGrayling" }}</div>
-            <div class="species-chip">{{ i18n "speciesTench" }}</div>
-            <div class="species-chip">{{ i18n "speciesEel" }}</div>
-            <div class="species-chip">{{ i18n "speciesBream" }}</div>
-            <div class="species-chip">{{ i18n "speciesRoach" }}</div>
-            <div class="species-chip muted">{{ i18n "speciesMore" }}</div>
-          </div>
-        </div>
-      </div>
-      <div class="feature-text">
-        <span class="feature-label" data-i18n="featureSpeciesLabel">{{ i18n "featureSpeciesLabel" }}</span>
-        <h2 data-i18n="featureSpeciesTitle">{{ i18n "featureSpeciesTitle" }}</h2>
-        <p data-i18n="featureSpeciesDesc">{{ i18n "featureSpeciesDesc" }}</p>
-        <ul class="feature-list">
-          <li>{{ i18n "featureSpeciesBullet1" }}</li>
-          <li>{{ i18n "featureSpeciesBullet2" }}</li>
-          <li>{{ i18n "featureSpeciesBullet3" }}</li>
-        </ul>
-      </div>
+    <div class="fishes fishes--rail">
+      {{- range slice "brochet" "sandre" "perche" "truite-fario" "carpe" "silure" "black-bass" "tanche" }}
+      {{- with site.GetPage (printf "/species/%s" .) }}{{ partial "especes/carte.html" . }}{{ end }}
+      {{- end }}
     </div>
+    <div class="center"><a class="more glass glass--pill" href="{{ .RelPermalink }}">{{ i18n "allSpecies" }}</a></div>
   </div>
 </section>
+{{- end }}
 
-<!-- Feature 2: Forecasts -->
-<section class="feature-section alt">
-  <div class="container">
-    <div class="feature-row reverse">
-      <div class="feature-visual">
-        <div class="feature-visual-card dark">
-          <div class="forecast-preview">
-            <div class="forecast-bar-group">
-              <div class="forecast-hour">6h</div>
-              <div class="forecast-bar" style="height: 25%;"></div>
-            </div>
-            <div class="forecast-bar-group">
-              <div class="forecast-hour">7h</div>
-              <div class="forecast-bar good" style="height: 55%;"></div>
-            </div>
-            <div class="forecast-bar-group">
-              <div class="forecast-hour">8h</div>
-              <div class="forecast-bar great" style="height: 85%;"></div>
-            </div>
-            <div class="forecast-bar-group">
-              <div class="forecast-hour">9h</div>
-              <div class="forecast-bar excellent" style="height: 95%;"></div>
-            </div>
-            <div class="forecast-bar-group">
-              <div class="forecast-hour">10h</div>
-              <div class="forecast-bar great" style="height: 75%;"></div>
-            </div>
-            <div class="forecast-bar-group">
-              <div class="forecast-hour">11h</div>
-              <div class="forecast-bar good" style="height: 50%;"></div>
-            </div>
-            <div class="forecast-bar-group">
-              <div class="forecast-hour">12h</div>
-              <div class="forecast-bar" style="height: 30%;"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="feature-text">
-        <span class="feature-label" data-i18n="featureForecastLabel">{{ i18n "featureForecastLabel" }}</span>
-        <h2 data-i18n="featureForecastTitle">{{ i18n "featureForecastTitle" }}</h2>
-        <p data-i18n="featureForecastDesc">{{ i18n "featureForecastDesc" }}</p>
-        <ul class="feature-list">
-          <li>{{ i18n "featureForecastBullet1" }}</li>
-          <li>{{ i18n "featureForecastBullet2" }}</li>
-          <li>{{ i18n "featureForecastBullet3" }}</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Feature 3: Science -->
-<section class="feature-section">
-  <div class="container">
-    <div class="feature-row">
-      <div class="feature-visual">
-        <div class="feature-visual-card">
-          <div class="science-preview">
-            <div class="science-factor">
-              <span class="science-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg>
-              </span>
-              <div class="science-info">
-                <span class="science-name">{{ i18n "scienceSolunar" }}</span>
-                <div class="science-bar"><div class="science-fill" style="width:78%"></div></div>
-              </div>
-            </div>
-            <div class="science-factor">
-              <span class="science-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v10l4.2 2.4"/><circle cx="12" cy="12" r="10"/></svg>
-              </span>
-              <div class="science-info">
-                <span class="science-name">{{ i18n "sciencePressure" }}</span>
-                <div class="science-bar"><div class="science-fill" style="width:62%"></div></div>
-              </div>
-            </div>
-            <div class="science-factor">
-              <span class="science-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/></svg>
-              </span>
-              <div class="science-info">
-                <span class="science-name">{{ i18n "scienceTemperature" }}</span>
-                <div class="science-bar"><div class="science-fill" style="width:85%"></div></div>
-              </div>
-            </div>
-            <div class="science-factor">
-              <span class="science-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.7 7.7a7.5 7.5 0 1 0 0 8.6"/><path d="M9.4 4.6A2 2 0 0 1 11 4h2a2 2 0 0 1 2 2v0a2 2 0 0 0 2 2h0"/></svg>
-              </span>
-              <div class="science-info">
-                <span class="science-name">{{ i18n "scienceWeather" }}</span>
-                <div class="science-bar"><div class="science-fill" style="width:71%"></div></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="feature-text">
-        <span class="feature-label" data-i18n="featureScienceLabel">{{ i18n "featureScienceLabel" }}</span>
-        <h2 data-i18n="featureScienceTitle">{{ i18n "featureScienceTitle" }}</h2>
-        <p data-i18n="featureScienceDesc">{{ i18n "featureScienceDesc" }}</p>
-        <ul class="feature-list">
-          <li>{{ i18n "featureScienceBullet1" }}</li>
-          <li>{{ i18n "featureScienceBullet2" }}</li>
-          <li>{{ i18n "featureScienceBullet3" }}</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Feature 4: Spots -->
-<section class="feature-section alt">
-  <div class="container">
-    <div class="feature-row reverse">
-      <div class="feature-visual">
-        <div class="feature-visual-card dark">
-          <div class="spots-preview">
-            <div class="spot-pin">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="#D4A34F" stroke="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3" fill="#fff"/></svg>
-              <span>{{ i18n "spotMyLake" }}</span>
-            </div>
-            <div class="spot-pin">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="#D4A34F" stroke="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3" fill="#fff"/></svg>
-              <span>{{ i18n "spotRiverBend" }}</span>
-            </div>
-            <div class="spot-pin">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="#D4A34F" stroke="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3" fill="#fff"/></svg>
-              <span>{{ i18n "spotDamPool" }}</span>
-            </div>
-            <div class="spot-data">
-              <div class="spot-data-row"><span>{{ i18n "spotWind" }}</span><span>12 km/h NE</span></div>
-              <div class="spot-data-row"><span>{{ i18n "spotPressure" }}</span><span>1018 hPa &uarr;</span></div>
-              <div class="spot-data-row"><span>{{ i18n "spotCloud" }}</span><span>40%</span></div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="feature-text">
-        <span class="feature-label" data-i18n="featureSpotsLabel">{{ i18n "featureSpotsLabel" }}</span>
-        <h2 data-i18n="featureSpotsTitle">{{ i18n "featureSpotsTitle" }}</h2>
-        <p data-i18n="featureSpotsDesc">{{ i18n "featureSpotsDesc" }}</p>
-        <ul class="feature-list">
-          <li>{{ i18n "featureSpotsBullet1" }}</li>
-          <li>{{ i18n "featureSpotsBullet2" }}</li>
-          <li>{{ i18n "featureSpotsBullet3" }}</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Final CTA -->
-<section class="final-cta">
-  <div class="container">
-    <img src="/images/branding/logo.svg" alt="" class="cta-logo">
-    <h2 data-i18n="ctaTitle">{{ i18n "ctaTitle" }}</h2>
-    <p data-i18n="ctaDesc">{{ i18n "ctaDesc" }}</p>
-    {{ partial "store-badges.html" (dict "context" . "size" "lg") }}
-    <p class="cta-free">{{ i18n "ctaFreeText" | safeHTML }}</p>
-  </div>
-</section>
+{{ partial "cta.html" (dict "text" (i18n "homeCtaText")) }}
 {{ end }}

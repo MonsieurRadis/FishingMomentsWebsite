@@ -1,90 +1,38 @@
 ---
-title: "Politique de Confidentialite"
-description: "Politique de confidentialite de l'application et du site Fishing Moments"
+title: "Politique de confidentialité"
+description: "Politique de confidentialité de l’application et du site Fishing Moments"
 ---
 
-*Derniere mise a jour : 13 fevrier 2026*
+*Mise à jour le 6 décembre 2026*
 
-## Introduction
+Éditeur : Anthony Expert, La Tour du Crieu, France, [contact@fishingmoments.eu](mailto:contact@fishingmoments.eu).
 
-Fishing Moments ("nous", "notre", "nos") s'engage a proteger votre vie privee. Cette politique de confidentialite explique comment nous collectons, utilisons et protegeons vos informations lorsque vous utilisez l'application mobile Fishing Moments (l'"Application") et notre site web fishingmoments.eu (le "Site").
+## Ce qui reste sur votre appareil
 
-## Informations que nous collectons
+Votre carnet (prises, photos, lieux, notes), vos spots, vos favoris et vos réglages restent sur votre appareil : nous n’en recevons rien. Le carnet garde sa propre copie des photos que vous choisissez, dans l’app, sans leur position ; vos photos d’origine ne sont ni modifiées ni envoyées. La notification de la semaine est calculée et programmée sur l’appareil.
 
-### Donnees de localisation
+Une copie ne sort que si vous la partagez vous-même (image d’une prise, PDF, sauvegarde du carnet), vers la destination que vous choisissez, ou si la sauvegarde de votre appareil est activée (Google ou iCloud) : elle va alors dans votre propre compte, pas chez nous. Sur iOS, les copies des photos du carnet font partie de la sauvegarde iCloud ; sur Android, elles ne vont pas dans le nuage Google et passent seulement d’un appareil à l’autre lors d’un transfert.
 
-L'Application utilise le GPS de votre appareil pour fournir des previsions de peche localisees et des donnees meteo pour vos spots de peche. **Les donnees de localisation sont traitees localement sur votre appareil et ne sont pas envoyees a nos serveurs.** Vos spots enregistres sont stockes uniquement sur votre appareil.
+## Ce qui part de l’appareil, et pourquoi
 
-### Donnees meteo
+- **Météo** : la position du spot choisi, et celle des favoris comparés, passe par notre relais (Cloudflare) vers Open-Meteo. Le relais garde la météo d’un point 24 heures au plus, sans aucun identifiant ; Open-Meteo garde ses journaux techniques 90 jours au plus.
+- **Carte et lieux** : sur iOS, Apple Plans (MapKit) ; sur Android, et sur iOS en secours, OpenStreetMap pour la carte, Photon (Komoot) pour la recherche et le nom d’un lieu. Ils reçoivent la zone affichée, le texte cherché ou le point touché, y compris quand vous placez une prise sur la carte.
+- **Stations hydrologiques** : l’app télécharge la liste des stations et leurs relevés auprès des services publics nationaux ou régionaux. Aucune position ne leur est envoyée.
+- **Achats** : Apple ou Google traitent le paiement ; RevenueCat gère l’abonnement avec un identifiant anonyme, sans nom ni e-mail, et reçoit aussi, sur iOS, un identifiant de l’appareil propre à l’éditeur. RevenueCat nous fournit des statistiques d’abonnements.
+- **Codes promo** : sur Android, le code est vérifié par notre relais, qui ne le garde pas.
 
-L'Application recupere des previsions meteo aupres d'API meteo tierces a partir des coordonnees GPS de vos spots de peche. Ces requetes contiennent uniquement des coordonnees geographiques, pas d'informations personnelles.
+Comme toute connexion à internet, chaque service reçoit l’adresse IP de l’appareil. Nous ne la gardons pas.
 
-### Informations d'achat
+## Ce que nous ne faisons pas
 
-Si vous souscrivez a Fishing Moments Premium, votre achat est traite integralement par Apple via l'App Store. Nous ne collectons, ne stockons et n'avons pas acces a vos informations de paiement. La validation des achats est geree par RevenueCat, qui recoit uniquement des donnees anonymes sur le statut de l'abonnement.
+Pas de compte, pas de publicité, pas d’outil de mesure d’audience, pas de suivi ; aucune donnée n’est vendue. La position de l’appareil n’est lue que lorsque vous touchez le bouton de position, jamais en arrière-plan.
 
-### Analyse du site web
+## Le site fishingmoments.eu
 
-Notre site web peut utiliser des outils d'analyse respectueux de la vie privee pour comprendre les tendances de trafic. Aucune donnee personnelle n'est collectee via le site web.
+Le site ne dépose aucun cookie et n’utilise ni publicité, ni outil de mesure d’audience. Il est hébergé par OVH (voir les [mentions légales](/fr/mentions-legales/)) : comme tout hébergeur, OVH reçoit l’adresse IP de chaque visiteur et la page demandée, dans ses journaux techniques. Le bouton clair/sombre retient votre choix dans votre navigateur (stockage local), sans rien nous envoyer. Les polices sont servies par le site lui-même. Les liens vers l’App Store et Google Play mènent à leurs sites, qui ont leurs propres règles.
 
-### Publicite (site web uniquement)
+## Vos choix et vos droits
 
-Notre site web utilise Google AdSense pour afficher des publicites. Google AdSense peut utiliser des cookies et des technologies similaires afin de proposer des annonces basees sur vos visites precedentes sur ce site ou sur d'autres sites. L'utilisation des cookies publicitaires par Google lui permet, ainsi qu'a ses partenaires, de diffuser des annonces en fonction de votre navigation. Vous pouvez desactiver la publicite personnalisee en consultant les [Parametres des annonces Google](https://www.google.com/settings/ads). Pour en savoir plus sur l'utilisation des donnees par Google, consultez les [regles de confidentialite et conditions de Google](https://policies.google.com/technologies/partner-sites).
+Vous pouvez choisir un spot en touchant la carte, sans donner la position de l’appareil. Les Paramètres effacent le carnet, les favoris ou toutes les données. « Effacer toutes les données » garde l’état de votre abonnement. La désinstallation efface les données de l’app, sauf l’état des achats (magasin, RevenueCat).
 
-### Informations que nous ne collectons PAS
-
-- Nous ne collectons **pas** votre nom, votre adresse e-mail ou votre numero de telephone via l'Application
-- Nous ne suivons **pas** votre localisation en arriere-plan
-- Nous ne creons **pas** de comptes utilisateur
-- Nous ne vendons ni ne partageons **aucune** donnee personnelle avec des tiers
-- Nous n'utilisons **pas** de traceurs publicitaires dans l'Application
-
-## Utilisation des informations
-
-Les informations limitees que nous traitons servent uniquement a :
-
-- Fournir des previsions meteo precises pour vos spots de peche
-- Valider le statut de l'abonnement Premium
-- Ameliorer l'Application a partir de tendances d'utilisation agregees et anonymes
-
-## Stockage des donnees
-
-Toutes les donnees de l'Application (spots de peche, favoris, preferences) sont stockees **localement sur votre appareil**. Nous n'exploitons pas de serveurs stockant les donnees utilisateur. Si vous supprimez l'Application, toutes les donnees locales sont definitivement supprimees.
-
-## Services tiers
-
-L'Application utilise les services tiers suivants :
-
-- **Open-Meteo** - Donnees de prevision meteo (aucune donnee personnelle partagee, uniquement des coordonnees GPS)
-- **RevenueCat** - Gestion des abonnements (validation anonyme des achats)
-- **Apple App Store** - Traitement des paiements
-
-Chacun de ces services dispose de sa propre politique de confidentialite concernant l'utilisation des donnees.
-
-## Confidentialite des enfants
-
-L'Application ne collecte pas sciemment d'informations personnelles concernant des enfants de moins de 13 ans. L'Application ne necessite ni creation de compte ni saisie de donnees personnelles.
-
-## Vos droits
-
-En vertu du RGPD et des lois applicables en matiere de protection des donnees, vous disposez des droits suivants :
-
-- **Acceder** aux donnees personnelles que nous detenons a votre sujet
-- **Supprimer** vos donnees (comme elles sont stockees localement, vous pouvez les supprimer en retirant l'Application)
-- **Vous opposer** au traitement des donnees
-- **Demander la portabilite** de vos donnees
-
-Comme nous ne stockons pratiquement aucune donnee personnelle sur nos serveurs, la plupart de ces droits sont satisfaits automatiquement.
-
-## Modifications de cette politique
-
-Nous pouvons mettre a jour cette politique de confidentialite de temps a autre. Les modifications seront publiees sur cette page avec une date de revision mise a jour.
-
-## Contact
-
-Pour toute question concernant cette politique de confidentialite, contactez-nous a :
-
-**Email :** [contact@fishingmoments.eu](mailto:contact@fishingmoments.eu)
-
-Anthony Expert
-La Tour du Crieu, France
+Ces traitements servent à fournir le service que vous utilisez. Certains prestataires sont situés hors de l’Union européenne, notamment aux États-Unis. Pour toute question ou demande d’accès ou d’effacement : [contact@fishingmoments.eu](mailto:contact@fishingmoments.eu). Vous pouvez aussi saisir la CNIL.

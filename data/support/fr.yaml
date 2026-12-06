@@ -1,0 +1,43 @@
+title: "Comment pouvons-nous"
+titleEm: "vous aider ?"
+intro: "Des réponses courtes sur le score, vos spots, le radar, Premium et les stations des rivières."
+groups:
+  - title: "Questions fréquentes"
+    items:
+      - q: "Que veut dire le score ?"
+        a: "C’est une note sur 100 pour un poisson, sur votre type d’eau, heure par heure. Plus elle est haute, plus les conditions semblent bonnes pour ce poisson. C’est un repère pour comparer les heures et les jours : ce n’est ni une probabilité de présence, ni une probabilité de capture."
+      - q: "Pourquoi le score change-t-il d’un poisson à l’autre ?"
+        a: "Fishing Moments note chaque poisson à part. Les poissons n’ont pas les mêmes habitudes : une même heure peut être bien notée pour l’un et mal pour un autre. Le type d’eau choisi pour votre spot change aussi la note."
+      - q: "Quels poissons sont couverts ?"
+        a: "60 poissons d’eau douce. Chacun a sa fiche dans l’onglet Poissons : à quoi il ressemble, où il vit, ce qu’il mange, et comment le pêcher selon la saison de l’eau."
+      - q: "Comment ajouter un spot de pêche ?"
+        a: "Ouvrez l’onglet Carte. Cherchez un lieu, touchez la carte ou déplacez le repère, puis touchez Enregistrer. Dans la fenêtre, choisissez le type d’eau et les poissons de ce spot, puis touchez à nouveau Enregistrer. Le spot rejoint Mes spots favoris, où vous pouvez changer ses poissons. Vous pouvez garder jusqu’à 60 spots favoris."
+      - q: "Que comprend Premium ?"
+        a: "Sans abonnement, le score d’aujourd’hui reste gratuit en entier, heure par heure, pour tous les poissons. Demain et après-demain s’affichent en aperçu, et le radar d’aujourd’hui est gratuit. La notification du lundi, Ma semaine de pêche, vous donne votre meilleur jour et votre meilleur spot, pour un poisson. Premium ouvre les 10 jours en entier, les trois meilleurs jours repérés pour vous (entourés d’or dans l’app), le radar sur 10 jours, et Ma semaine de pêche avec l’heure et la note, les jours de votre choix, jusqu’à 3 poissons. Premium est un abonnement mensuel ou annuel, renouvelé automatiquement. Le prix, et un éventuel essai gratuit, sont affichés dans l’App Store ou Google Play avant de vous abonner."
+      - q: "Comment restaurer un achat ?"
+        a: "Ouvrez Réglages, puis Premium, et touchez Restaurer en bas de la page. L’app demande à l’App Store ou à Google Play l’abonnement lié à votre compte. Utilisez le même compte que pour l’achat."
+      - q: "Comment annuler Premium ?"
+        a: "Ouvrez Réglages, puis Premium, et touchez Gérer l’abonnement : la page des abonnements de l’App Store ou de Google Play s’ouvre, et vous y annulez. Supprimer l’app n’annule pas l’abonnement. Premium reste ouvert jusqu’à la fin de la période déjà payée."
+      - q: "La météo semble fausse sur mon spot"
+        a: "La météo est demandée pour la position exacte de votre spot, pas pour la ville la plus proche. Si elle semble fausse, vérifiez où se trouve le repère, surtout près du relief, d’une vallée ou d’une grande étendue d’eau. Sans connexion, l’app peut afficher la dernière météo enregistrée pour ce spot, si elle a moins d’un jour."
+  - title: "Stations hydrométriques"
+    items:
+      - q: "À quoi servent les stations hydrométriques ?"
+        a: "Elles donnent le niveau et le débit des rivières, relevés par des stations de mesure publiques. Avant de partir, vous voyez si l’eau monte, descend ou tient. Dans l’onglet Carte, touchez Calques, puis Stations, et touchez une pastille. Les stations sont affichées à part du score : elles ne le changent pas."
+      - q: "Que montre une station ?"
+        a: "Selon la station : le niveau, le débit, si l’eau monte, descend ou tient, et une courbe des 15 derniers jours au plus. Pour la France et la Suisse, le débit est comparé aux années passées à la même date ; ailleurs, aux derniers jours. Touchez l’étoile pour garder une station dans Mes stations favorites."
+      - q: "Où trouve-t-on des stations ?"
+        a: "Dans les pays dont le réseau public est relié à l’app : de nombreux pays d’Europe, ainsi que les États-Unis, le Canada et l’Australie. Ailleurs, la carte vous indique qu’il n’y a pas de station dans ce pays."
+      - q: "Pourquoi certaines stations semblent-elles incomplètes ou indisponibles ?"
+        a: "Chaque station dépend du réseau public de son pays. Certaines donnent des mesures en direct, d’autres seulement des archives, ou seulement leur dernière mesure, sans courbe. Une source peut aussi cesser de répondre un moment. La page de la station vous l’indique alors."
+contact:
+  kicker: "Besoin d’aide ?"
+  title: "Écrivez-nous"
+  text: "Une question, un bug, une idée : écrivez-nous par e-mail. Pour un bug, indiquez votre téléphone ou votre tablette, la version de l’app affichée en bas des Réglages, et le spot ou la station concernés."
+info:
+  kicker: "Informations utiles"
+  rows:
+    - { k: "Plateformes", v: "iPhone, iPad et Android" }
+    - { k: "Poissons", v: "60 poissons d’eau douce, chacun avec sa fiche" }
+    - { k: "Langues", v: "L’app parle 17 langues" }
+    - { k: "Développeur", v: "Anthony Expert" }

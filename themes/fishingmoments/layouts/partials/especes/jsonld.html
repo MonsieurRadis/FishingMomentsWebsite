@@ -1,0 +1,20 @@
+{{- /* Données structurées des pages espèces : la liste (CollectionPage) et chaque fiche (Article et fil d'Ariane). */ -}}
+{{- $editeur := dict "@type" "Organization" "name" "Fishing Moments" "url" site.Home.Permalink "logo" ("/images/branding/icone-app-40-512.jpg" | absURL) -}}
+{{- $liste := site.GetPage "/species" -}}
+{{- $data := dict -}}
+{{- if .IsPage -}}
+  {{- $c := index site.Data.especes.commun .Params.espece -}}
+  {{- $article := dict "@type" "Article" "headline" .Params.seoTitle "name" .Title "description" .Description "inLanguage" .Language.Lang "url" .Permalink "mainEntityOfPage" .Permalink "publisher" $editeur "author" $editeur -}}
+  {{- with $c.image }}{{ $article = merge $article (dict "image" (.src | absURL)) }}{{ end -}}
+  {{- with $c.latin }}{{ $article = merge $article (dict "about" (dict "@type" "Taxon" "name" . "alternateName" $.Title)) }}{{ end -}}
+  {{- $fil := dict "@type" "BreadcrumbList" "itemListElement" (slice
+      (dict "@type" "ListItem" "position" 1 "name" "Fishing Moments" "item" site.Home.Permalink)
+      (dict "@type" "ListItem" "position" 2 "name" (i18n "navSpecies") "item" $liste.Permalink)
+      (dict "@type" "ListItem" "position" 3 "name" .Title "item" .Permalink)) -}}
+  {{- $data = dict "@context" "https://schema.org" "@graph" (slice $article $fil) -}}
+{{- else -}}
+  {{- $items := slice -}}
+  {{- range $i, $p := .RegularPages.ByTitle }}{{ $items = $items | append (dict "@type" "ListItem" "position" (add $i 1) "name" $p.Title "url" $p.Permalink) }}{{ end -}}
+  {{- $data = dict "@context" "https://schema.org" "@type" "CollectionPage" "name" .Title "description" .Description "inLanguage" .Language.Lang "url" .Permalink "publisher" $editeur "mainEntity" (dict "@type" "ItemList" "numberOfItems" (len $items) "itemListElement" $items) -}}
+{{- end }}
+<script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>

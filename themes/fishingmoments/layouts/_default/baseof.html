@@ -1,16 +1,20 @@
-{{ $htmlLang := cond (hasPrefix .RelPermalink "/fr/") "fr" "en" }}
+{{- $milieu := partial "milieu.html" . -}}
+{{- $kind := partial "scene-kind.html" . -}}
 <!DOCTYPE html>
-<html lang="{{ $htmlLang }}">
+<html lang="{{ .Language.Lang }}" data-milieu="{{ $milieu }}" data-moment="jour">
 <head>
-  {{ partial "head.html" . }}
+{{ partial "head.html" . }}
+{{ partial "scene-style.html" (dict "milieu" $milieu) }}
 </head>
 <body>
-  <div class="site-scroll">
-    {{ partial "header.html" . }}
-    <main>
-      {{ block "main" . }}{{ end }}
-    </main>
-    {{ partial "footer.html" . }}
-  </div>
+{{ partial "header.html" . }}
+<div class="scene scene--{{ $kind }}">
+  <div class="scene__sky"></div>
+  <div class="scene__water"></div>
+  <main id="contenu">
+{{ block "main" . }}{{ end }}
+  </main>
+{{ partial "footer.html" . }}
+</div>
 </body>
 </html>

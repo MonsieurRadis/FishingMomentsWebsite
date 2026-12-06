@@ -1,22 +1,26 @@
-<header class="site-header">
-  <div class="container">
-    <a href="{{ if .IsTranslated }}{{ (index .Translations 0).RelPermalink }}{{ else }}/{{ end }}" class="logo">
-      <img src="/images/branding/logo.svg" alt="Fishing Moments" class="logo-icon">
-      <span class="logo-text">Fishing Moments</span>
-    </a>
-    <nav class="main-nav">
-      {{ range .Site.Menus.main }}
-        {{ $i18nKey := "" }}
-        {{ if or (eq .URL "/") (eq .URL "/fr/") }}{{ $i18nKey = "menuHome" }}{{ end }}
-        {{ if or (eq .URL "/app/") (eq .URL "/fr/app/") }}{{ $i18nKey = "menuApp" }}{{ end }}
-        {{ if or (eq .URL "/blog/") (eq .URL "/fr/blog/") }}{{ $i18nKey = "menuBlog" }}{{ end }}
-        {{ if or (eq .URL "/support/") (eq .URL "/fr/support/") }}{{ $i18nKey = "menuSupport" }}{{ end }}
-        <a href="{{ .URL }}" class="{{ if $.IsMenuCurrent "main" . }}active{{ end }}" {{ if $i18nKey }}data-i18n="{{ $i18nKey }}"{{ end }}>{{ .Name }}</a>
-      {{ end }}
+{{- $cur := "" -}}
+{{- /* lien allumé : la section de la page (son adresse, qui peut différer de son dossier : /fr/especes/) */ -}}
+{{- if .IsHome }}{{ $cur = site.Home.RelPermalink }}{{ else }}{{ with .FirstSection }}{{ if not .IsHome }}{{ $cur = .RelPermalink }}{{ end }}{{ end }}{{ end -}}
+<a class="skip" href="#contenu">{{ i18n "skip" }}</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand glass glass--pill glass--bar" href="{{ site.Home.RelPermalink }}"><img src="/images/branding/logo.svg" alt="" width="34" height="34"><span>Fishing Moments</span></a>
+    <nav class="nav glass glass--pill glass--bar" aria-label="{{ i18n "navLabel" }}">
+      {{- range site.Menus.main }}
+      <a href="{{ .URL }}"{{ if eq .URL $cur }} class="on" aria-current="page"{{ end }}>{{ .Name }}</a>
+      {{- end }}
     </nav>
-    <div class="lang-switcher">
-      {{/* Language switcher - handled by JavaScript, no page reload */}}
-      <a href="#" class="lang-link" title="Change language">🇬🇧</a>
+    <div class="side">
+      <div class="lang glass glass--pill glass--bar">{{ partial "lang-links.html" . }}</div>
+      {{ partial "theme-switch.html" (dict "glass" true) }}
     </div>
+    <button class="burger glass glass--pill glass--bar" type="button" aria-expanded="false" aria-controls="menu"><span class="sr">{{ i18n "menu" }}</span><i></i></button>
   </div>
+  <nav class="menu glass glass--vif" id="menu" aria-label="{{ i18n "navLabel" }}" hidden>
+    {{- range site.Menus.main }}
+    <a href="{{ .URL }}"{{ if eq .URL $cur }} class="on" aria-current="page"{{ end }}>{{ .Name }}</a>
+    {{- end }}
+    <div class="menu__lang">{{ partial "lang-links.html" . }}</div>
+    <div class="menu__theme">{{ partial "theme-switch.html" (dict "glass" false) }}</div>
+  </nav>
 </header>

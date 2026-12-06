@@ -1,0 +1,43 @@
+title: "How can we"
+titleEm: "help?"
+intro: "Short answers about the score, your spots, the radar, Premium and river stations."
+groups:
+  - title: "Frequently Asked Questions"
+    items:
+      - q: "What does the score mean?"
+        a: "It is a score out of 100 for one fish, on your type of water, hour by hour. A higher score means the conditions look better for that fish. It is a guide to compare hours and days: it is neither a probability of presence nor a probability of capture."
+      - q: "Why does the score change from one fish to another?"
+        a: "Fishing Moments rates each fish on its own. Fish do not share the same habits, so the same hour can score high for one fish and low for another. The type of water you choose for your spot changes the score too."
+      - q: "Which fish are covered?"
+        a: "60 freshwater fish. Each one has its own sheet in the Fish tab: what it looks like, where it lives, what it eats, and how to fish it as the water changes through the seasons."
+      - q: "How do I add a fishing spot?"
+        a: "Open the Map tab. Search for a place, tap the map or move the pin, then tap Save. In the window, choose the type of water and the fish for this spot, then tap Save again. The spot goes into My favorite spots, where you can change its fish. You can keep up to 60 favorite spots."
+      - q: "What is included in Premium?"
+        a: "Without a subscription, today’s score stays free in full, hour by hour, for every fish. Tomorrow and the day after are shown as a preview, and today’s radar is free. The Monday notification, My fishing week, tells you your best day and your best spot, for one fish. Premium opens all 10 days in full, the three best days picked out for you (circled in gold in the app), the radar over 10 days, and My fishing week with the time and the score, on the days you choose, for up to 3 fish. Premium is a monthly or yearly subscription, renewed automatically. The price, and any free trial, are shown in the App Store or Google Play before you subscribe."
+      - q: "How do I restore a purchase?"
+        a: "Open Settings, then Premium, and tap Restore at the bottom of the page. The app asks the App Store or Google Play for the subscription linked to your account. Use the same store account as for the purchase."
+      - q: "How do I cancel Premium?"
+        a: "Open Settings, then Premium, and tap Manage subscription: the App Store or Google Play subscriptions page opens, and you cancel there. Deleting the app does not cancel the subscription. Premium stays open until the end of the period already paid."
+      - q: "The weather looks wrong on my spot"
+        a: "The weather is requested for the exact position of your spot, not for the nearest town. If it looks wrong, check where the pin is, especially near hills, valleys or large water. Without a connection, the app can show the last weather saved for this spot, if it is less than a day old."
+  - title: "Hydrometric Stations"
+    items:
+      - q: "What are hydrometric stations for?"
+        a: "They show the level and flow of rivers, read from public measuring stations. Before you leave, you can see whether the water is rising, falling or steady. On the Map tab, tap Layers, then Stations, and tap a marker. Stations are shown apart from the score: they do not change it."
+      - q: "What data does a station show?"
+        a: "Depending on the station: the level, the flow, whether the water is rising, falling or steady, and a chart of up to the last 15 days. For France and Switzerland, the flow is compared with past years around the same date; elsewhere, with the last few days. Tap the star to keep a station in My favorite stations."
+      - q: "Where are stations available?"
+        a: "In the countries whose public network is connected to the app: many countries in Europe, and the United States, Canada and Australia. Elsewhere, the map tells you there is no station in that country."
+      - q: "Why do some stations look incomplete or unavailable?"
+        a: "Each station depends on its country’s public network. Some give live readings, others only archives, or only their latest reading without a chart. A source can also stop answering for a while. The station page then tells you so."
+contact:
+  kicker: "Need more help?"
+  title: "Write to us"
+  text: "A question, a bug, an idea: write to us by email. For a bug, tell us your phone or tablet, the app version shown at the bottom of Settings, and the spot or station involved."
+info:
+  kicker: "Useful information"
+  rows:
+    - { k: "Platforms", v: "iPhone, iPad and Android" }
+    - { k: "Fish", v: "60 freshwater fish, each with its own sheet" }
+    - { k: "Languages", v: "The app speaks 17 languages" }
+    - { k: "Developer", v: "Anthony Expert" }

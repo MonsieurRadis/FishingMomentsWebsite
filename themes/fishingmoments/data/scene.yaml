@@ -1,0 +1,34 @@
+# Scène du site, par milieu (type d'eau) et par moment. Valeurs [app] reprises de l'app 4.0 :
+# - filtre : flou de l'eau du milieu (public/scene/eau/<filtre>/) ;
+# - top : couleur du haut de chaque ciel, mesurée sur les images ;
+# - plein / accent : src/styles/moments/*.css:46-85.
+# Les ciels du site (ciel-<milieu>-<moment>.webp) sont ceux de l'app prolongés vers le haut avec Codex.
+moments: [matin, jour, soir, nuit]
+milieux:
+  lac:
+    filtre: aucun
+    top: { matin: "#599bcd", jour: "#1682d8", soir: "#1b4a85", nuit: "#010c1f" }
+    plein: { matin: "#077798", jour: "#0077a6", soir: "#1a5d8b", nuit: "#16486f" }
+    accent: { matin: "#98dcf9", jour: "#9bdbfb", soir: "#a5d7ff", nuit: "#94c3ee" }
+  petite-riviere:
+    filtre: leger
+    top: { matin: "#4f5f4a", jour: "#497654", soir: "#12202c", nuit: "#091216" }
+    plein: { matin: "#177d6e", jour: "#008073", soir: "#00676a", nuit: "#005155" }
+    accent: { matin: "#9de1d3", jour: "#9be1d6", soir: "#98e0e2", nuit: "#85ccd0" }
+  grande-riviere:
+    filtre: moyen
+    top: { matin: "#4491d1", jour: "#117cd3", soir: "#1d4582", nuit: "#020818" }
+    plein: { matin: "#397b5b", jour: "#127f5b", soir: "#006758", nuit: "#005146" }
+    accent: { matin: "#abdfc2", jour: "#a8e0c5", soir: "#a1e0d1", nuit: "#8dccbf" }
+  etang:
+    filtre: fort
+    top: { matin: "#6a9bc1", jour: "#2686c3", soir: "#193b6c", nuit: "#040c17" }
+    plein: { matin: "#567650", jour: "#4e7849", soir: "#3d6342", nuit: "#2e4e33" }
+    accent: { matin: "#bfdab9", jour: "#bedbba", soir: "#badbbd", nuit: "#a7c8ab" }
+  canal:
+    filtre: fort
+    top: { matin: "#546b6f", jour: "#3c797e", soir: "#132840", nuit: "#050b12" }
+    plein: { matin: "#527469", jour: "#47776a", soir: "#3a605d", nuit: "#2d4b4a" }
+    accent: { matin: "#bbd9ce", jour: "#bad9d0", soir: "#b8d9d6", nuit: "#a5c5c3" }
+# Ordre des milieux pour les articles sans photo (matériel) : choisi d'après l'adresse de l'article.
+ordre: [lac, grande-riviere, etang, petite-riviere, canal]

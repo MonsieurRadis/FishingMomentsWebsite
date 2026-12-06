@@ -1,0 +1,9 @@
+{{- /* Liens vers la même page dans chaque langue ; sans traduction, vers l'accueil de l'autre langue. */ -}}
+{{- $p := . -}}
+{{- range slice "en" "fr" -}}
+  {{- $lang := . -}}
+  {{- $url := "" -}}
+  {{- range $p.AllTranslations -}}{{- if eq .Language.Lang $lang -}}{{- $url = .RelPermalink -}}{{- end -}}{{- end -}}
+  {{- if not $url -}}{{- $url = cond (eq $lang "fr") "/fr/" "/" -}}{{- end -}}
+  <a href="{{ $url }}" hreflang="{{ $lang }}" lang="{{ $lang }}"{{ if eq $lang $p.Language.Lang }} class="on" aria-current="true"{{ end }}>{{ upper $lang }}</a>
+{{- end -}}

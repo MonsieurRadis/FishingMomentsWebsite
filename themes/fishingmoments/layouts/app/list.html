@@ -1,3 +1,117 @@
 {{ define "main" }}
-{{ partial "app-content.html" . }}
+<section class="hero hero--app">
+  <div class="wrap hero__text center on-sky">
+    <div class="kicker">{{ i18n "appKicker" }}<span class="kicker--wide">{{ i18n "devices" }}</span></div>
+    <h1 class="display">{{ i18n "appTitle" }}<br><em>{{ i18n "appTitleEm" }}</em></h1>
+    <p class="lead">{{ i18n "appLead" }}</p>
+    {{ partial "stores.html" dict }}
+  </div>
+  <div class="devices">
+    <div class="tablet">{{ partial "cap.html" (dict "page" . "name" "ipad-{l}-score-matin-lac" "map" (dict "jour" "ipad-{l}-score-jour-etang" "soir" "ipad-{l}-score-soir-petite-riviere" "nuit" "ipad-{l}-score-nuit-lac") "alt" (i18n "appTabletAlt") "eager" true) }}</div>
+    <div class="phone">{{ partial "cap.html" (dict "page" . "name" "iphone-{l}-score-matin-lac" "map" (dict "jour" "iphone-{l}-score-jour-grande-riviere" "soir" "iphone-{l}-score-soir-grande-riviere" "nuit" "iphone-{l}-score-nuit-lac") "alt" (i18n "appPhoneAlt") "eager" true) }}</div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="feature">
+    <div class="feature__text glass">
+      <div class="kicker"><span class="dot"></span>{{ i18n "score" }}</div>
+      <h2 class="h2">{{ i18n "scoreTitle" }} <em>{{ i18n "scoreTitleEm" }}</em></h2>
+      <p>{{ i18n "scoreText" }}</p>
+      <ul class="ticks">
+        <li>{{ i18n "scoreTick1" }}</li>
+        <li>{{ i18n "scoreTick2" }}</li>
+        <li class="gold">{{ i18n "scoreTick3" }}</li>
+      </ul>
+      <p class="fine">{{ i18n "scoreFine" }}</p>
+    </div>
+    <div class="feature__media"><div class="phone">{{ partial "cap.html" (dict "page" . "name" "iphone-{l}-score-courbe-{m}-lac" "alt" (i18n "scoreAlt")) }}</div></div>
+  </section>
+
+  <section class="feature feature--flip">
+    <div class="feature__text glass">
+      <div class="kicker"><span class="dot"></span>{{ i18n "radar" }}</div>
+      <h2 class="h2">{{ i18n "radarTitle" }} <em>{{ i18n "radarTitleEm" }}</em></h2>
+      <p>{{ i18n "radarText" }}</p>
+      <ul class="ticks">
+        <li>{{ i18n "radarTick1" }}</li>
+        <li class="gold">{{ i18n "radarTick2" }}</li>
+        <li>{{ i18n "radarTick3" }}</li>
+      </ul>
+    </div>
+    <div class="feature__media"><div class="phone">{{ partial "cap.html" (dict "page" . "name" "iphone-{l}-radar" "alt" (i18n "radarAlt")) }}</div></div>
+  </section>
+
+  <section class="feature">
+    <div class="feature__text glass">
+      <div class="kicker"><span class="dot"></span>{{ i18n "logbook" }}</div>
+      <h2 class="h2">{{ i18n "logTitle" }} <em>{{ i18n "logTitleEm" }}</em></h2>
+      <p>{{ i18n "logText" }}</p>
+      <ul class="ticks">
+        <li>{{ i18n "logTick1" }}</li>
+        <li>{{ i18n "logTick2" }}</li>
+        <li>{{ i18n "logTick3" }}</li>
+      </ul>
+    </div>
+    <div class="feature__media"><div class="phone">{{ partial "cap.html" (dict "page" . "name" "iphone-{l}-carnet-prise-brochet" "alt" (i18n "logAlt")) }}</div></div>
+  </section>
+
+  <section class="section">
+    <div class="minis">
+      <article class="card glass">
+        <div class="kicker"><span class="dot"></span>{{ i18n "stationsKicker" }}</div>
+        <h3 class="h3">{{ i18n "stationsTitle" }}</h3>
+        <p>{{ i18n "stationsText" }}</p>
+        <div class="crop" style="--ar: 1 / .9; --y: -12.5%">{{ partial "cap.html" (dict "page" . "name" "iphone-{l}-station-lac") }}</div>
+      </article>
+      <article class="card glass">
+        <div class="kicker"><span class="dot"></span>{{ i18n "fishKicker" }}</div>
+        <h3 class="h3">{{ i18n "fishTitle" }}</h3>
+        <p>{{ i18n "fishText" }}{{ with site.GetPage "/species" }} <a class="link" href="{{ .RelPermalink }}">{{ i18n "readSheets" }} →</a>{{ end }}</p>
+        <div class="crop" style="--ar: 1 / .9; --y: -6%">{{ partial "cap.html" (dict "page" . "name" "iphone-{l}-poissons-fiche-brochet") }}</div>
+      </article>
+      <article class="card glass">
+        <div class="kicker"><span class="dot"></span>{{ i18n "notifKicker" }}</div>
+        <h3 class="h3">{{ i18n "notifTitle" }}</h3>
+        <p>{{ i18n "notifText" }}</p>
+        <div class="crop" style="--ar: 1 / .9; --y: -5%">{{ partial "cap.html" (dict "page" . "name" "android-{l}-notification-active") }}</div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section__head">
+      <div class="kicker">{{ i18n "watersKicker" }}</div>
+      <h2 class="h2">{{ i18n "watersTitle" }} <em>{{ i18n "watersTitleEm" }}</em></h2>
+      <p class="lead">{{ i18n "watersLead" }}</p>
+    </div>
+    <div class="waters">
+      {{- range slice "petite-riviere" "grande-riviere" "canal" "etang" "lac" }}
+      <div class="water"><div class="phone">{{ partial "cap.html" (dict "page" $ "name" (printf "iphone-{l}-score-jour-%s" .)) }}</div><b>{{ i18n . }}</b></div>
+      {{- end }}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section__head">
+      <div class="kicker">{{ i18n "plansKicker" }}</div>
+      <h2 class="h2">{{ i18n "plansTitle" }} <em>{{ i18n "plansTitleEm" }}</em></h2>
+    </div>
+    <div class="plans">
+      <article class="plan glass">
+        <span class="chip glass glass--pill">{{ i18n "free" }}</span>
+        <h3>{{ i18n "freeTitle" }}</h3>
+        <ul>{{ range seq 6 }}<li>{{ i18n (printf "free%d" .) }}</li>{{ end }}</ul>
+      </article>
+      <article class="plan plan--premium glass">
+        <span class="badge-gold">Premium</span>
+        <h3>{{ i18n "premiumTitle" }}</h3>
+        <ul>{{ range seq 4 }}<li>{{ i18n (printf "premium%d" .) }}</li>{{ end }}</ul>
+      </article>
+    </div>
+    <p class="fine center" style="max-width:640px;margin:22px auto 0">{{ i18n "plansFine" }}</p>
+  </section>
+</div>
+
+{{ partial "cta.html" (dict "text" (i18n "appCtaText")) }}
 {{ end }}

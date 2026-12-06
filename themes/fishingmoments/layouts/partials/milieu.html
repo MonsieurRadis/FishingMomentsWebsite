@@ -1,0 +1,10 @@
+{{- /* Milieu (type d'eau) de la scène d'une page : lac pour l'accueil, grande-riviere pour L'application,
+       petite-riviere pour le Support, celui de la page s'il est donné (pages espèces : params.milieu, posé par
+       outils/fiches/generer.mjs), canal pour le reste. */ -}}
+{{- $m := "canal" -}}
+{{- if .IsHome -}}{{- $m = "lac" -}}
+{{- else if eq .Section "app" -}}{{- $m = "grande-riviere" -}}
+{{- else if eq .Section "support" -}}{{- $m = "petite-riviere" -}}
+{{- else if .Params.milieu -}}{{- $m = .Params.milieu -}}
+{{- end -}}
+{{- return $m -}}

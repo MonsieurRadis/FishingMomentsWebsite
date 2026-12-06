@@ -1,0 +1,148 @@
+{{ define "main" }}
+{{- /* Page d'une espèce : l'illustration et le nom, « En bref », le poisson (4 rubriques), les sept saisons de l'eau dans
+       l'ordre de l'année (toutes lisibles), l'appel vers l'app, d'autres poissons, les sources.
+       Textes : data/especes/<langue>.json ; titres des rubriques : data/especes/titres.json (ceux de l'app).
+       Tout est écrit par outils/fiches/generer.mjs : rien ne se corrige ici, ni dans ces données.
+       Une rubrique absente n'a pas de titre (contrat des fiches de l'app). */ -}}
+{{- $id := .Params.espece -}}
+{{- $lang := .Language.Lang -}}
+{{- $c := index site.Data.especes.commun $id -}}
+{{- $t := index (index site.Data.especes $lang) $id -}}
+{{- $T := index site.Data.especes.titres $lang -}}
+{{- $liste := site.GetPage "/species" -}}
+{{- $clesPoisson := dict "aspect" "ficheAspect" "taille" "ficheTaille" "habitat" "ficheHabitat" "nourriture" "ficheNourriture" -}}
+{{- $clesSaison := dict "ou" "ficheOu" "comment" "ficheComment" "attention" "ficheAttention" -}}
+{{- /* saisons qui ont un texte (le contrat les garantit toutes ; une saison vide ne s'affiche pas) */ -}}
+{{- $saisons := slice -}}
+{{- range $t.saisons }}{{ if or .lecture .ou .comment .attention }}{{ $saisons = $saisons | append . }}{{ end }}{{ end -}}
+<section class="hero hero--page hero--fish">
+  <div class="wrap hero__text center on-sky">
+    <nav class="crumbs" aria-label="{{ i18n "breadcrumbLabel" }}"><a href="{{ $liste.RelPermalink }}">{{ i18n "navSpecies" }}</a><span aria-hidden="true">›</span><span>{{ .Title }}</span></nav>
+    <h1 class="display">{{ .Title }}</h1>
+    {{- with $c.latin }}
+    <p class="latin">{{ . }}</p>
+    {{- end }}
+  </div>
+  {{- with $c.image }}
+  <div class="wrap"><figure class="fish-art glass"><img src="{{ .src }}" width="{{ .w }}" height="{{ .h }}" alt="{{ $.Title }}{{ with $c.latin }} ({{ . }}){{ end }}" fetchpriority="high" decoding="async"></figure></div>
+  {{- end }}
+</section>
+
+<div class="wrap">
+  {{- with $t.enBref }}
+  <section class="brief glass glass--vif">
+    <h2 class="kicker">{{ $T.ficheEnBref }}</h2>
+    <p>{{ partial "especes/texte.html" (dict "phrases" . "lang" $lang) }}</p>
+  </section>
+  {{- end }}
+
+  {{- with $t.poisson }}
+  <section class="section">
+    <div class="section__head"><h2 class="h2">{{ $T.ficheLePoisson }}</h2></div>
+    <div class="rubriques">
+      {{- range $cle := slice "aspect" "taille" "habitat" "nourriture" }}
+      {{- with index $t.poisson $cle }}
+      <article class="rubrique glass">
+        <h3 class="kicker"><span class="dot"></span>{{ index $T (index $clesPoisson $cle) }}</h3>
+        <p>{{ partial "especes/texte.html" (dict "phrases" . "lang" $lang) }}</p>
+      </article>
+      {{- end }}
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+
+  {{- with $saisons }}
+  <section class="section" id="saisons">
+    <div class="section__head">
+      <div class="kicker">{{ i18n "seasonsKicker" }}</div>
+      <h2 class="h2">{{ i18n "seasonsTitle" }} <em>{{ i18n "seasonsTitleEm" }}</em></h2>
+      <p class="lead">{{ i18n "seasonsLead" }}</p>
+    </div>
+    <nav class="year" aria-label="{{ i18n "seasonsNav" }}">
+      {{- range $i, $s := . }}
+      <a class="chip glass glass--pill" href="#{{ $s.saison }}"><b>{{ add $i 1 }}</b>{{ partial "especes/nom-saison.html" (dict "saison" $s.saison "migration" $c.migration "titres" $T) }}</a>
+      {{- end }}
+    </nav>
+    <ol class="seasons">
+      {{- range $i, $s := . }}
+      <li class="season glass glass--vif" id="{{ $s.saison }}">
+        <div class="season__head">
+          <span class="season__n" aria-hidden="true">{{ add $i 1 }}</span>
+          <h3 class="h3">{{ partial "especes/nom-saison.html" (dict "saison" $s.saison "migration" $c.migration "titres" $T) }}</h3>
+        </div>
+        {{- with $s.comme }}
+        <p class="season__same">{{ i18n "sameAs" (dict "Season" (partial "especes/nom-saison.html" (dict "saison" . "migration" $c.migration "titres" $T))) }}</p>
+        {{- end }}
+        {{- with $s.lecture }}
+        <p class="season__lecture">{{ partial "especes/texte.html" (dict "phrases" . "lang" $lang) }}</p>
+        {{- end }}
+        <div class="season__cols">
+          {{- range $cle := slice "ou" "comment" "attention" }}
+          {{- with index $s $cle }}
+          <div class="season__col season__col--{{ $cle }}">
+            <h4>{{ index $T (index $clesSaison $cle) }}</h4>
+            <p>{{ partial "especes/texte.html" (dict "phrases" . "lang" $lang) }}</p>
+          </div>
+          {{- end }}
+          {{- end }}
+        </div>
+      </li>
+      {{- end }}
+    </ol>
+  </section>
+  {{- end }}
+
+  <section class="feature sp-app">
+    <div class="feature__text glass glass--vif">
+      <div class="kicker">{{ i18n "spAppKicker" }}</div>
+      <h2 class="h2">{{ i18n "spAppTitle" }} <em>{{ i18n "spAppTitleEm" }}</em></h2>
+      <p>{{ i18n "spAppText" }}</p>
+      <ul class="ticks">
+        <li>{{ i18n "spAppTick1" }}</li>
+        <li>{{ i18n "spAppTick2" }}</li>
+        <li class="gold">{{ i18n "spAppTick3" }}</li>
+      </ul>
+      {{ partial "stores.html" dict }}
+      <p class="fine" style="margin:18px 0 0">{{ i18n "scoreFine" }}</p>
+    </div>
+    <div class="feature__media"><div class="phone">{{ partial "cap.html" (dict "page" . "name" "iphone-{l}-poissons-fiche-brochet" "alt" (i18n "spPhoneAlt")) }}</div></div>
+  </section>
+
+  {{- $autres := where (where .CurrentSection.RegularPages "Params.groupe" .Params.groupe) "Params.espece" "ne" $id }}
+  {{- if lt (len $autres) 4 }}{{ $autres = where .CurrentSection.RegularPages "Params.espece" "ne" $id }}{{ end }}
+  {{- /* quatre voisins fixes, tirés de l'adresse : la même page montre toujours les mêmes */ -}}
+  {{- $autres = $autres.ByTitle }}
+  {{- $n := len $autres }}
+  {{- $debut := mod (hash.FNV32a $id) $n }}
+  {{- $choix := slice }}
+  {{- range seq 0 3 }}{{ $choix = $choix | append (index $autres (mod (add $debut .) $n)) }}{{ end }}
+  <section class="section">
+    <div class="section__head">
+      <h2 class="h2">{{ i18n "otherSpecies" }}</h2>
+    </div>
+    <div class="fishes fishes--rail">
+      {{- range $choix }}
+      {{ partial "especes/carte.html" . }}
+      {{- end }}
+    </div>
+    <div class="center"><a class="more glass glass--pill" href="{{ $liste.RelPermalink }}">{{ i18n "allSpecies" }}</a></div>
+  </section>
+
+  {{- with $c.sources }}
+  <section class="section section--last">
+    <div class="sources glass">
+      <h2 class="kicker">{{ i18n "sourcesTitle" }}</h2>
+      <p class="fine">{{ i18n "sourcesLead" }}</p>
+      <ol>
+        {{- range . }}
+        <li><a href="{{ .url }}" rel="noopener">{{ .titre }}</a>{{ with .editeur }} <span>· {{ . }}</span>{{ end }}</li>
+        {{- end }}
+      </ol>
+    </div>
+  </section>
+  {{- else }}
+  <div class="section section--last"></div>
+  {{- end }}
+</div>
+{{ end }}

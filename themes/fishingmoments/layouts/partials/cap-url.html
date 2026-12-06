@@ -1,0 +1,1 @@
+{{- replace (replace .name "{l}" .l) "{m}" .m | printf "/images/app-40/%s.jpg" | partial "webp-url.html" -}}
