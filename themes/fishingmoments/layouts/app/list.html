@@ -23,7 +23,7 @@
         <li>{{ i18n "scoreTick2" }}</li>
         <li class="gold">{{ i18n "scoreTick3" }}</li>
       </ul>
-      <p class="fine">{{ i18n "scoreFine" }}</p>
+      <p class="fine">{{ i18n "scoreFine" }}{{ with site.GetPage "/how-it-works" }} <a href="{{ .RelPermalink }}">{{ i18n "hiwFromApp" }}</a>{{ end }}</p>
     </div>
     <div class="feature__media"><div class="phone">{{ partial "cap.html" (dict "page" . "name" "iphone-{l}-score-courbe-{m}-lac" "alt" (i18n "scoreAlt")) }}</div></div>
   </section>

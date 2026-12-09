@@ -42,13 +42,17 @@ disableKinds = ['taxonomy', 'term']
     url = "/app/"
     weight = 2
   [[languages.en.menu.main]]
+    name = "How it works"
+    url = "/how-it-works/"
+    weight = 3
+  [[languages.en.menu.main]]
     name = "Species"
     url = "/species/"
-    weight = 3
+    weight = 4
   [[languages.en.menu.main]]
     name = "Support"
     url = "/support/"
-    weight = 4
+    weight = 5
 
 [languages.fr.menu]
   [[languages.fr.menu.main]]
@@ -60,13 +64,17 @@ disableKinds = ['taxonomy', 'term']
     url = "/fr/app/"
     weight = 2
   [[languages.fr.menu.main]]
+    name = "Comment ça marche"
+    url = "/fr/comment-ca-marche/"
+    weight = 3
+  [[languages.fr.menu.main]]
     name = "Espèces"
     url = "/fr/especes/"
-    weight = 3
+    weight = 4
   [[languages.fr.menu.main]]
     name = "Support"
     url = "/fr/support/"
-    weight = 4
+    weight = 5
 
 [markup]
   [markup.goldmark]

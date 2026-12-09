@@ -1,0 +1,113 @@
+{{ define "main" }}
+{{- /* Comment ça marche : d'où vient le score. Données : data/sources/<langue>.json, tirées des fiches de calcul du moteur
+     (références nettoyées, liens officiels seulement). Textes : i18n, clés hiw*. */ -}}
+{{- $d := index site.Data.sources .Language.Lang -}}
+<section class="hero hero--page">
+  <div class="wrap hero__text center on-sky">
+    <div class="kicker">{{ i18n "hiwKicker" }}</div>
+    <h1 class="display">{{ i18n "hiwTitle" }} <em>{{ i18n "hiwTitleEm" }}</em></h1>
+    <p class="lead" style="margin-inline:auto">{{ i18n "hiwLead" }}</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="hiw-chiffres">
+    <div class="hiw-chiffre glass"><b>{{ $d.chiffres.fiches }}</b><span>{{ i18n "hiwStatSheets" }}</span></div>
+    <div class="hiw-chiffre glass"><b>{{ $d.chiffres.etudes }}</b><span>{{ i18n "hiwStatStudies" }}</span></div>
+    <div class="hiw-chiffre glass"><b>{{ $d.chiffres.ouvrages }}</b><span>{{ i18n "hiwStatBooks" }}</span></div>
+    <div class="hiw-chiffre glass"><b>{{ $d.chiffres.mesures }}</b><span>{{ i18n "hiwStatSeries" }}</span></div>
+  </div>
+
+  <section class="section">
+    <div class="hiw-regle glass glass--vif">
+      <div class="kicker"><span class="dot"></span>{{ i18n "hiwRuleKicker" }}</div>
+      <h2 class="h2">{{ i18n "hiwRuleTitle" }} <em>{{ i18n "hiwRuleTitleEm" }}</em></h2>
+      <ul class="ticks">
+        <li>{{ i18n "hiwRule1" }}</li>
+        <li>{{ i18n "hiwRule2" }}</li>
+        <li class="gold">{{ i18n "hiwRule3" }}</li>
+      </ul>
+      <p class="fine">{{ i18n "scoreFine" }}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section__head">
+      <div class="kicker">{{ i18n "hiwTopicsKicker" }}</div>
+      <h2 class="h2">{{ i18n "hiwTopicsTitle" }} <em>{{ i18n "hiwTopicsTitleEm" }}</em></h2>
+      <p class="lead">{{ i18n "hiwTopicsLead" }}</p>
+    </div>
+    <div class="hiw-sujets">
+      {{- range $d.themes }}
+      <article class="hiw-sujet glass">
+        <div class="kicker"><span class="dot"></span>{{ i18n "hiwSources" (int .n) }}</div>
+        <h3 class="h3">{{ .titre }}</h3>
+        <p>{{ .texte }}</p>
+        <ol>
+          {{- range .refs }}
+          <li><b>{{ .qui }}{{ with .annee }}, {{ . }}{{ end }}</b>{{ if .lien }}<a href="{{ .lien }}" rel="noopener">{{ .titre }}</a>{{ else }}{{ .titre }}{{ end }}<span class="revue">{{ .revue }}</span></li>
+          {{- end }}
+        </ol>
+      </article>
+      {{- end }}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section__head">
+      <div class="kicker">{{ i18n "hiwFieldKicker" }}</div>
+      <h2 class="h2">{{ i18n "hiwFieldTitle" }} <em>{{ i18n "hiwFieldTitleEm" }}</em></h2>
+      <p class="lead">{{ i18n "hiwFieldLead" }}</p>
+    </div>
+    <div class="hiw-terrain">
+      {{- range $d.terrain }}
+      <div class="glass"><b>{{ if .lien }}<a href="{{ .lien }}" rel="noopener">{{ .nom }}</a>{{ else }}{{ .nom }}{{ end }}</b><span>{{ .quoi }}</span></div>
+      {{- end }}
+    </div>
+    <p class="fine center hiw-note">{{ i18n "hiwCopernicus" (dict "Year" 2026) }}</p>
+  </section>
+
+  <section class="section">
+    <div class="section__head">
+      <div class="kicker">{{ i18n "hiwListKicker" }}</div>
+      <h2 class="h2">{{ i18n "hiwListTitle" }} <em>{{ i18n "hiwListTitleEm" }}</em></h2>
+      <p class="lead">{{ i18n "hiwListLead" (int $d.chiffres.total) }}</p>
+    </div>
+    <div class="faq">
+      {{- range $d.liste }}
+      <details class="q glass">
+        <summary class="t">{{ .titre }} · {{ len .items }}</summary>
+        <ol class="hiw-biblio">
+          {{- range .items }}
+          <li>{{ .cite }}{{ with .lien }} <a href="{{ . }}" rel="noopener">{{ i18n "hiwRead" }}</a>{{ end }}{{ if .inaccessible }} <span class="hors-ligne">{{ i18n "hiwOffline" }}</span>{{ end }}</li>
+          {{- end }}
+        </ol>
+      </details>
+      {{- end }}
+    </div>
+    <p class="fine center hiw-note">{{ i18n "hiwNotListed" }}</p>
+    <p class="fine center hiw-note hiw-note--serre">{{ i18n "hiwNotAffiliated" }}</p>
+  </section>
+
+  <section class="section">
+    <div class="help">
+      <div class="glass glass--vif">
+        <div class="kicker">{{ i18n "hiwErrorKicker" }}</div>
+        <h3 class="h3" style="margin-top:10px">{{ i18n "hiwErrorTitle" }}</h3>
+        <p class="muted" style="margin:10px 0 0;font-size:16px">{{ i18n "hiwErrorText" }}</p>
+        <a class="mail glass glass--pill" href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
+      </div>
+      <div class="glass">
+        <div class="kicker">{{ i18n "hiwDailyKicker" }}</div>
+        <dl>
+          {{- range $d.quotidien }}
+          <dt>{{ .k }}</dt><dd>{{ .v }}</dd>
+          {{- end }}
+        </dl>
+      </div>
+    </div>
+  </section>
+</div>
+
+{{ partial "cta.html" (dict "text" (i18n "appCtaText")) }}
+{{ end }}

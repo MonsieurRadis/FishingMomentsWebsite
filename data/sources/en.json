@@ -1,0 +1,2305 @@
+{
+ "chiffres": {
+  "fiches": 58,
+  "etudes": 276,
+  "ouvrages": 108,
+  "mesures": 10,
+  "total": 394
+ },
+ "themes": [
+  {
+   "id": "eau",
+   "titre": "Water temperature",
+   "texte": "What cold or warm water changes in each fish’s appetite and movements.",
+   "n": 55,
+   "refs": [
+    {
+     "qui": "Souchon and Tissot",
+     "annee": "2012",
+     "titre": "Synthesis of thermal tolerances of the common freshwater fish species in large Western Europe rivers",
+     "revue": "Knowledge and Management of Aquatic Ecosystems",
+     "lien": "https://doi.org/10.1051/kmae/2012008"
+    },
+    {
+     "qui": "Keskinen et al.",
+     "annee": "2008",
+     "titre": "A Bioenergetics Model for Zander: Construction, Validation, and Evaluation of Uncertainty Caused by Multiple Input Parameters",
+     "revue": "Transactions of the American Fisheries Society",
+     "lien": "https://doi.org/10.1577/t07-113.1"
+    },
+    {
+     "qui": "Solomon and Lightfoot",
+     "annee": "2008",
+     "titre": "The thermal biology of brown trout and Atlantic salmon",
+     "revue": "Environment Agency Science Report (United Kingdom)",
+     "lien": "https://www.gov.uk/government/publications/the-thermal-biology-of-brown-trout-and-atlantic-salmon"
+    }
+   ]
+  },
+  {
+   "id": "lumiere",
+   "titre": "Light and time of day",
+   "texte": "Morning, evening, night, bright sun and cloud.",
+   "n": 65,
+   "refs": [
+    {
+     "qui": "Young",
+     "annee": "1999",
+     "titre": "Summer diel activity and movement of adult brown trout in high‐elevation streams in Wyoming, U.S.A.",
+     "revue": "Journal of Fish Biology",
+     "lien": "https://doi.org/10.1111/j.1095-8649.1999.tb00621.x"
+    },
+    {
+     "qui": "Lucas et al.",
+     "annee": "2023",
+     "titre": "Effects of behavioral strategies on catchability, bait selectivity, and hunting behavior in northern pike (Esox lucius)",
+     "revue": "Canadian Journal of Fisheries and Aquatic Sciences",
+     "lien": "https://doi.org/10.1139/cjfas-2023-0004"
+    },
+    {
+     "qui": "Říha et al.",
+     "annee": "2026",
+     "titre": "Daily nocturnal homing reveals goal-directed navigation in a wild teleost",
+     "revue": "iScience",
+     "lien": "https://doi.org/10.1016/j.isci.2026.116364"
+    }
+   ]
+  },
+  {
+   "id": "pression",
+   "titre": "Pressure and fronts",
+   "texte": "Pressure rising or falling, a front passing through.",
+   "n": 10,
+   "refs": [
+    {
+     "qui": "Shaw, Renik and Sass",
+     "annee": "2021",
+     "titre": "Angler and environmental influences on walleye Sander vitreus and muskellunge Esox masquinongy angler catch in Escanaba Lake, Wisconsin 2003–2015",
+     "revue": "PLOS ONE",
+     "lien": "https://doi.org/10.1371/journal.pone.0257882"
+    },
+    {
+     "qui": "Hundt et al.",
+     "annee": "2022",
+     "titre": "Social associations in common carp (Cyprinus carpio): Insights from induced feeding aggregations for targeted management strategies",
+     "revue": "Ecology and Evolution",
+     "lien": "https://doi.org/10.1002/ece3.8666"
+    },
+    {
+     "qui": "Røste",
+     "annee": "2020",
+     "titre": "How Northern pike's (Esox lucius) traits, environmental factors, and angler characteristics influence angling vulnerability explored through an angling experiment",
+     "revue": "NMBU",
+     "lien": null
+    }
+   ]
+  },
+  {
+   "id": "vent",
+   "titre": "Wind",
+   "texte": "The day’s wind, the gusts and a wind that turns.",
+   "n": 11,
+   "refs": [
+    {
+     "qui": "Kuparinen, Klefoth and Arlinghaus",
+     "annee": "2010",
+     "titre": "Abiotic and fishing-related correlates of angling catch rates in pike (Esox lucius)",
+     "revue": "Fisheries Research",
+     "lien": "https://doi.org/10.1016/j.fishres.2010.03.011"
+    },
+    {
+     "qui": "Environment Agency (UK)",
+     "annee": "2018",
+     "titre": "Review of available literature – pike",
+     "revue": "Coarse fishing close season on English rivers, appendix",
+     "lien": "https://assets.publishing.service.gov.uk/media/5c3c7273e5274a70bb3aae8c/Appendix_3c_Review_of_available_literature_-_pike.pdf"
+    },
+    {
+     "qui": "Aprahamian et al.",
+     "annee": "2021",
+     "titre": "The changing times of Europe's largest remaining commercially harvested population of eel Anguilla anguilla L.",
+     "revue": "Journal of Fish Biology",
+     "lien": "https://doi.org/10.1111/jfb.14820"
+    }
+   ]
+  },
+  {
+   "id": "pluie",
+   "titre": "Rain, storms and snow",
+   "texte": "A shower, a summer storm, snow falling or lying.",
+   "n": 34,
+   "refs": [
+    {
+     "qui": "Kume et al.",
+     "annee": "2022",
+     "titre": "Water temperature and precipitation stimulate small-sized Japanese eels to climb a low-height vertical weir",
+     "revue": "PLOS ONE",
+     "lien": "https://doi.org/10.1371/journal.pone.0279617"
+    },
+    {
+     "qui": "Haugen",
+     "annee": "2018",
+     "titre": "Effects from environmental factors and individual characters on activity and depth use in a northern pike population",
+     "revue": "Thesis",
+     "lien": null
+    },
+    {
+     "qui": "Klein",
+     "annee": "2003",
+     "titre": "Investigation of trout permanence and angler catch in the Chattahoochee River below Buford Dam",
+     "revue": "Georgia Department of Natural Resources",
+     "lien": null
+    }
+   ]
+  },
+  {
+   "id": "trouble",
+   "titre": "Murky water and floods",
+   "texte": "What a fish hunting by sight can see, and what a fish searching by smell can sense.",
+   "n": 31,
+   "refs": [
+    {
+     "qui": "Lunt and Smee",
+     "annee": "2015",
+     "titre": "Turbidity interferes with foraging success of visual but not chemosensory predators",
+     "revue": "PeerJ",
+     "lien": "https://peerj.com/articles/1212/"
+    },
+    {
+     "qui": "Benito et al.",
+     "annee": "2015",
+     "titre": "Diel cycle and effects of water flow on activity and use of depth by common carp",
+     "revue": "Transactions of the American Fisheries Society",
+     "lien": "https://www.tandfonline.com/doi/abs/10.1080/00028487.2015.1017656"
+    },
+    {
+     "qui": "Ende et al.",
+     "annee": "2021",
+     "titre": "Low turbidity in recirculating aquaculture systems (RAS) reduces feeding behavior and increases stress-related physiological parameters in pikeperch (Sander lucioperca) during grow-out",
+     "revue": "Translational Animal Science",
+     "lien": "https://doi.org/10.1093/tas/txab223"
+    }
+   ]
+  },
+  {
+   "id": "fraie",
+   "titre": "Spawning and migration",
+   "texte": "When each fish spawns, and how long it eats less.",
+   "n": 140,
+   "refs": [
+    {
+     "qui": "Charpy",
+     "annee": "1944",
+     "titre": "De la fraye de la carpe, du rotengle et de la tanche à l'établissement domanial de cypriniculture de Courville près de Fismes (Marne) et dans les étangs et canaux du Domaine National de Rambouillet",
+     "revue": "Bulletin Français de Pisciculture",
+     "lien": "https://doi.org/10.1051/kmae:1944006"
+    },
+    {
+     "qui": "Klemetsen et al.",
+     "annee": "2003",
+     "titre": "Atlantic salmon Salmo salar L., brown trout Salmo trutta L. and Arctic charr Salvelinus alpinus (L.): a review of aspects of their life histories",
+     "revue": "Ecology of Freshwater Fish",
+     "lien": "https://doi.org/10.1034/j.1600-0633.2003.00010.x"
+    },
+    {
+     "qui": "Gortázar et al.",
+     "annee": "2007",
+     "titre": "Spawning period of a southern brown trout population in a highly unpredictable stream",
+     "revue": "Ecology of Freshwater Fish",
+     "lien": "https://doi.org/10.1111/j.1600-0633.2007.00246.x"
+    }
+   ]
+  },
+  {
+   "id": "lune",
+   "titre": "Moon",
+   "texte": "Moonlight at night, and what studies of its phases really measure.",
+   "n": 20,
+   "refs": [
+    {
+     "qui": "Quigley, Gonzalez Murcia and Kauwe",
+     "annee": "2023",
+     "titre": "Popular solunar tables fail to predict fishing success in North American recreational freshwater trout fisheries",
+     "revue": "SN Applied Sciences",
+     "lien": "https://doi.org/10.1007/s42452-023-05379-8"
+    },
+    {
+     "qui": "Horký et al.",
+     "annee": "2006",
+     "titre": "The effect of the moon phase and seasonality on the behaviour of pikeperch in the Elbe River",
+     "revue": "Folia Zoologica",
+     "lien": "https://vuzv.cz/publikace/the-effect-of-the-moon-phase-and-seasonality-on-the-behaviour-of-pikeperch-in-the-elbe-river/"
+    },
+    {
+     "qui": "Kyba, Mohar and Posch",
+     "annee": "2017",
+     "titre": "How bright is moonlight?",
+     "revue": "Astronomy & Geophysics",
+     "lien": "https://doi.org/10.1093/astrogeo/atx025"
+    }
+   ]
+  },
+  {
+   "id": "biologie",
+   "titre": "Each fish’s life",
+   "texte": "Where it lives, what it eats, how it reacts to a bait.",
+   "n": 159,
+   "refs": [
+    {
+     "qui": "Raat",
+     "annee": "1985",
+     "titre": "Analysis of angling vulnerability of common carp, Cyprinus carpio L., in catch-and-release angling in ponds",
+     "revue": "Aquaculture Research",
+     "lien": "https://doi.org/10.1111/j.1365-2109.1985.tb00305.x"
+    },
+    {
+     "qui": "Monk and Arlinghaus",
+     "annee": "2017",
+     "titre": "Encountering a bait is necessary but insufficient to explain individual variability in vulnerability to angling in two freshwater benthivorous fish in the wild",
+     "revue": "PLoS ONE",
+     "lien": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0173989"
+    },
+    {
+     "qui": "Kestemont, Dabrowski and Summerfelt (eds)",
+     "annee": "2015",
+     "titre": "Biology and Culture of Percid Fishes: Principles and Practices",
+     "revue": "Springer Netherlands",
+     "lien": "https://doi.org/10.1007/978-94-017-7227-3"
+    }
+   ]
+  }
+ ],
+ "terrain": [
+  {
+   "nom": "Hub’Eau",
+   "quoi": "Turbidity and flow of French rivers",
+   "lien": "https://hubeau.eaufrance.fr/"
+  },
+  {
+   "nom": "ERA5, Copernicus",
+   "quoi": "Past weather, hour by hour, worldwide, used to calibrate the sheets",
+   "lien": "https://doi.org/10.24381/cds.adbb2d47"
+  },
+  {
+   "nom": "NYSDEC and PFBC",
+   "quoi": "Survey of Delaware River trout anglers, 2018",
+   "lien": "https://extapps.dec.ny.gov/docs/fish_marine_pdf/dtcreelsurvey2018.pdf"
+  },
+  {
+   "nom": "Fish Bioenergetics 4.0",
+   "quoi": "What each species eats depending on water temperature",
+   "lien": "https://doi.org/10.1080/03632415.2017.1377558"
+  },
+  {
+   "nom": "NOAA",
+   "quoi": "Sunrise, sunset and day length, worldwide",
+   "lien": "https://gml.noaa.gov/grad/solcalc/"
+  },
+  {
+   "nom": "Saône-et-Loire angling federation",
+   "quoi": "Water temperature during pikeperch spawning, from its loggers",
+   "lien": "https://www.peche-saone-et-loire.fr/mise-en-place-de-reserves-temporaires-pour-le-sandre/"
+  }
+ ],
+ "quotidien": [
+  {
+   "k": "Weather",
+   "v": "Open-Meteo, forecast and past days"
+  },
+  {
+   "k": "Rivers",
+   "v": "Hub’Eau in France, public services elsewhere"
+  },
+  {
+   "k": "Maps",
+   "v": "Apple Maps, OpenStreetMap"
+  }
+ ],
+ "liste": [
+  {
+   "titre": "Scientific studies",
+   "items": [
+    {
+     "cite": "Abuwa V. et al. 2026. Cannibalism as a mechanism to offset reproductive costs in three-spined sticklebacks. openRxiv.",
+     "lien": "https://doi.org/10.64898/2026.01.02.697382",
+     "inaccessible": false
+    },
+    {
+     "cite": "Alberta Lake Management Society. LakeWatch: Lac Ste. Anne West Basin 2018; Lac Ste. Anne East Basin 2021.",
+     "lien": "https://alms.ca/wp-content/uploads/2019/04/Lacsteanne_2018.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Aldoori 1972. The ecology of the roach (Rutilus rutilus L.) in Humbie reservoir. Thesis. University of Edinburgh.",
+     "lien": "http://hdl.handle.net/1842/14243",
+     "inaccessible": false
+    },
+    {
+     "cite": "Algera D.A. 2016. The influence of exogenous cortisol manipulation on parental investment and reproductive success in nest guarding male smallmouth bass. M.Sc. thesis. Carleton University, Ottawa.",
+     "lien": "https://hdl.handle.net/20.500.14718/38939",
+     "inaccessible": false
+    },
+    {
+     "cite": "Allen K.O., Strawn K. 1968. Heat tolerance of channel catfish, Ictalurus punctatus. Proceedings of the 21st Annual Conference of the Southeastern Association of Game and Fish Commissioners 21: 399-410.",
+     "lien": "https://seafwa.org/sites/default/files/journal-articles/ALLEN-399.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Anraku K., Kubo T., Haga H. 2025. Influence of hydrological environments on the spawning behavior of landlocked amago salmon in the headwater streams of the Tendani River, Japan. Ichthyological Research 72(4): 471–476.",
+     "lien": "https://doi.org/10.1007/s10228-024-01010-x",
+     "inaccessible": false
+    },
+    {
+     "cite": "Aprahamian M.W. et al. 2021. The changing times of Europe's largest remaining commercially harvested population of eel Anguilla anguilla L. Journal of Fish Biology 99(4): 1201–1221.",
+     "lien": "https://doi.org/10.1111/jfb.14820",
+     "inaccessible": false
+    },
+    {
+     "cite": "Arlinghaus R. et al. 2018. Recreational piking – sustainably managing pike in recreational fisheries. In: Biology and Ecology of Pike, CRC Press, pp. 288–336.",
+     "lien": "https://doi.org/10.1201/9781315119076-15",
+     "inaccessible": false
+    },
+    {
+     "cite": "Arlinghaus R., Wolter C. 2003. Amplitude of ecological potential: chub Leuciscus cephalus (L.) spawning in an artificial lowland canal. Journal of Applied Ichthyology 19(1): 52–54.",
+     "lien": "https://doi.org/10.1046/j.1439-0426.2003.00343.x",
+     "inaccessible": false
+    },
+    {
+     "cite": "Aronsuu K., Marjomäki T.J., Tuohino S., Wennman J., Vikström V., Ojutkangas T. 2015. Migratory behaviour and holding habitats of adult river lampreys (Lampetra fluviatilis) in two Finnish rivers. Boreal Environment Research 20(1): 120-144.",
+     "lien": "https://www.borenv.net/BER/archive/pdfs/ber20/ber20-120.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Baer J. et al. 2021. All day-long: Sticklebacks effectively forage on whitefish eggs during all light conditions. PLOS ONE 16(8): e0255497.",
+     "lien": "https://doi.org/10.1371/journal.pone.0255497",
+     "inaccessible": false
+    },
+    {
+     "cite": "Baktoft H. et al. 2012. Seasonal and diel effects on the activity of northern pike studied by high‐resolution positional telemetry. Ecology of Freshwater Fish 21(3): 386–394.",
+     "lien": "https://doi.org/10.1111/j.1600-0633.2012.00558.x",
+     "inaccessible": false
+    },
+    {
+     "cite": "Banet N.V. 2016. Partial migration, homing, diel activity, and distribution of adult common carp across a large, model watershed in the North American Midwest. Master's thesis. University of Minnesota.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Barbieri G., Salles F.A., Cestarolli M.A. 2001. Reproductive and nutritional dynamics of Salminus maxillosus Valenciennes, 1849 at Mogi Guaçu river, São Paulo. Acta Scientiarum 23(2): 441-444.",
+     "lien": "https://periodicos.uem.br/ojs/index.php/ActaSciBiolSci/article/view/2698",
+     "inaccessible": false
+    },
+    {
+     "cite": "Baril M., Magnan P. 2002. Seasonal Timing and Diel Activity of Lacustrine Brook Charr, Salvelinus Fontinalis, Spawning in a Lake Outlet. Environmental Biology of Fishes 64(1-3): 175–181.",
+     "lien": "https://doi.org/10.1023/a:1016097704008",
+     "inaccessible": false
+    },
+    {
+     "cite": "Barry J. et al. 2020. The spatial ecology of brown trout (Salmo trutta) and dace (Leuciscus leuciscus) in an artificially impounded riverine habitat: results from an acoustic telemetry study. Aquatic Sciences 82(3).",
+     "lien": "https://doi.org/10.1007/s00027-020-00737-9",
+     "inaccessible": false
+    },
+    {
+     "cite": "Batias A. 1954. Le lavaret du lac du Bourget. Productivité et alevinage. Bulletin Français de Pisciculture: 150–163.",
+     "lien": "https://doi.org/10.1051/kmae:1954006",
+     "inaccessible": false
+    },
+    {
+     "cite": "Beaumont et al. 2005. Activity patterns in pike, as determined by motion-sensing telemetry.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Benito J., Benejam L., Zamora L., García-Berthou E. 2015. Diel cycle and effects of water flow on activity and use of depth by common carp. Transactions of the American Fisheries Society 144(3): 491-501.",
+     "lien": "https://www.tandfonline.com/doi/abs/10.1080/00028487.2015.1017656",
+     "inaccessible": false
+    },
+    {
+     "cite": "Berezina N.A. et al. 2024. Seasonal Diet Changes and Trophic Links of Cold-Water Fish (Coregonus albula) within a Northern Lake Ecosystem. Animals 14(3): 394.",
+     "lien": "https://doi.org/10.3390/ani14030394",
+     "inaccessible": false
+    },
+    {
+     "cite": "Bergström K. et al. 2024. Seasonal and Daily Movement Patterns by Wels Catfish (Silurus glanis) at the Northern Fringe of Its Distribution Range. Fishes 9(7): 280.",
+     "lien": "https://doi.org/10.3390/fishes9070280",
+     "inaccessible": false
+    },
+    {
+     "cite": "Bertinetti C. et al. 2025. Robust Sensory Traits Across Light Habitats: Visual Signals but Not Receptors Vary in Centrarchids Inhabiting Distinct Photic Environments. Molecular Ecology 34(8).",
+     "lien": "https://doi.org/10.1111/mec.17721",
+     "inaccessible": false
+    },
+    {
+     "cite": "Blanchfield P.J. et al. 2023. Seasonal variation in activity and nearshore habitat use of Lake Trout in a subarctic lake. Movement Ecology 11(1).",
+     "lien": "https://doi.org/10.1186/s40462-023-00417-x",
+     "inaccessible": false
+    },
+    {
+     "cite": "Blanchfield P.J., Ridgway M.S. 1997. Reproductive timing and use of redd sites by lake-spawning brook trout (Salvelinus fontinalis). Canadian Journal of Fisheries and Aquatic Sciences 54(4): 747–756.",
+     "lien": "https://doi.org/10.1139/f96-344",
+     "inaccessible": false
+    },
+    {
+     "cite": "Bondarev D., Kunakh O., Zhukov O. 2018. Assessment of the impact of seasonal patterns climatic conditions on spawning events of the white bream Blicca bjoerkna (Linnaeus, 1758) in astronomical and biological time. Acta Biologica Sibirica 4(2): 61.",
+     "lien": "https://doi.org/10.14258/abs.v4i2.4125",
+     "inaccessible": false
+    },
+    {
+     "cite": "Bondarev D.L. et al. 2019. The impact of temporal patterns of temperature and precipitation on silver Prussian carp (Carassius gibelio) spawning events. Biosystems Diversity 27(2): 106–117.",
+     "lien": "https://doi.org/10.15421/011915",
+     "inaccessible": false
+    },
+    {
+     "cite": "Borcherding J. 2002. Lateral migrations of fishes between floodplain lakes and their drainage channels at the Lower Rhine: diel and seasonal aspects. Journal of Fish Biology 61(5): 1154–1170.",
+     "lien": "https://doi.org/10.1006/jfbi.2002.2129",
+     "inaccessible": false
+    },
+    {
+     "cite": "Bousseba M. et al. 2024. [Diet of pikeperch in the Al Massira reservoir (Morocco)]. Environmental Biology of Fishes.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Boyd J.W. 2008. Effects of water temperature and angling on brown and rainbow trout in the Gallatin and Smith rivers, Montana. Master's thesis. Montana State University.",
+     "lien": "https://myfwp.mt.gov/getRepositoryFile?objectID=90944",
+     "inaccessible": false
+    },
+    {
+     "cite": "Braga L.G.T., Borghesi R., Cyrino J.E.P. 2008. Apparent digestibility of ingredients in diets for Salminus brasiliensis. Pesquisa Agropecuária Brasileira.",
+     "lien": "https://www.scielo.br/j/pab/a/ddyDypgDfnNMq7nm7gSwY4K/?lang=en",
+     "inaccessible": false
+    },
+    {
+     "cite": "Breitenstein M., Kirchhofer A. 2000. Biologie, Gefährdung und Schutz des Schneiders (Alburnoides bipunctatus) in der Schweiz [Biology, threats and protection of the spirlin (Alburnoides bipunctatus) in Switzerland]. Mitteilungen zur Fischerei 62, BUWAL/EAWAG, Bern.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Breton B. et al. 1980. Temperature and reproduction in tench: Effect of a rise in the annual temperature regime on gonadotropin level, gametogenesis and spawning. I. The male. Reproduction Nutrition Développement 20(1A): 105–118.",
+     "lien": "https://doi.org/10.1051/rnd:19800106",
+     "inaccessible": false
+    },
+    {
+     "cite": "Bretzel J.B. et al. 2021. Feeding Ecology of Invasive Three-Spined Stickleback (Gasterosteus aculeatus) in Relation to Native Juvenile Eurasian Perch (Perca fluviatilis) in the Pelagic Zone of Upper Lake Constance. Frontiers in Environmental Science 9.",
+     "lien": "https://doi.org/10.3389/fenvs.2021.670125",
+     "inaccessible": false
+    },
+    {
+     "cite": "Brochu M.-P., Aubin-Horth N. 2021. Shedding light on the circadian clock of the threespine stickleback. Journal of Experimental Biology 224(24).",
+     "lien": "https://doi.org/10.1242/jeb.242970",
+     "inaccessible": false
+    },
+    {
+     "cite": "Brodersen J. et al. 2011. Temperature and Resource Availability May Interactively Affect Over-Wintering Success of Juvenile Fish in a Changing Climate. PLoS ONE 6(10): e24022.",
+     "lien": "https://doi.org/10.1371/journal.pone.0024022",
+     "inaccessible": false
+    },
+    {
+     "cite": "Brönmark C. et al. 2008. Seasonal Migration Determined by a Trade-Off between Predator Avoidance and Growth. PLoS ONE 3(4): e1957.",
+     "lien": "https://doi.org/10.1371/journal.pone.0001957",
+     "inaccessible": false
+    },
+    {
+     "cite": "Buchinger T.J. et al. 2024. Male lake char release taurocholic acid as part of a mating pheromone. Journal of Experimental Biology 227(2).",
+     "lien": "https://doi.org/10.1242/jeb.246801",
+     "inaccessible": false
+    },
+    {
+     "cite": "Buijse A.D., Schaap L.A., Bust T.P. 1992. Influence of Water Clarity on the Catchability of Six Freshwater Fish Species in Bottom Trawls. Canadian Journal of Fisheries and Aquatic Sciences 49(5): 885–893.",
+     "lien": "https://doi.org/10.1139/f92-099",
+     "inaccessible": false
+    },
+    {
+     "cite": "Bunnell D.B. et al. 1998. Diel Movement of Brown Trout in a Southern Appalachian River. Transactions of the American Fisheries Society 127(4): 630–636.",
+     "lien": "https://doi.org/10.1577/1548-8659(1998)127<0630:dmobti>2.0.co;2",
+     "inaccessible": false
+    },
+    {
+     "cite": "Cala P. 1970. On the ecology of the ide Idus idus (L.) in the River Kävlingeån, south Sweden. Report of the Institute of Freshwater Research Drottningholm 50: 45–99.",
+     "lien": "https://gupea.ub.gu.se/server/api/core/bitstreams/80e8f127-7e7e-4f46-a55d-cf0cdb49ad9b/content",
+     "inaccessible": false
+    },
+    {
+     "cite": "Carrillo-Longoria J.-A. et al. 2024. Effect of temperature on growth, survival, and chronic stress responses of Arctic Grayling juveniles. Transactions of the American Fisheries Society 153(1): 3–22.",
+     "lien": "https://doi.org/10.1002/tafs.10453",
+     "inaccessible": false
+    },
+    {
+     "cite": "Champigneulle A. et al. 1988. Suivi des pêches de géniteurs d'omble chevalier (Salvelinus alpinus L.) sur la partie française du lac Léman de 1982 à 1987. Premières données sur le pacage lacustre de l'omble. Bulletin Français de la Pêche et de la Pisciculture: 85–100.",
+     "lien": "https://doi.org/10.1051/kmae:1988008",
+     "inaccessible": false
+    },
+    {
+     "cite": "Charpy R. 1944. De la fraye de la carpe, du rotengle et de la tanche à l'établissement domanial de cypriniculture de Courville près de Fismes (Marne) et dans les étangs et canaux du Domaine National de Rambouillet. Bulletin Français de Pisciculture: 20–32.",
+     "lien": "https://doi.org/10.1051/kmae:1944006",
+     "inaccessible": false
+    },
+    {
+     "cite": "Claësson D., Wang T., Malte H. 2016. Maximal oxygen consumption increases with temperature in the European eel (Anguilla anguilla) through increased heart rate and arteriovenous extraction. Conservation Physiology 4(1): cow027.",
+     "lien": "https://doi.org/10.1093/conphys/cow027",
+     "inaccessible": false
+    },
+    {
+     "cite": "Clapp D.F., Clark R.D., Diana J.S. 1990. Range, Activity, and Habitat of Large, Free-Ranging Brown Trout in a Michigan Stream. Transactions of the American Fisheries Society 119(6): 1022–1034.",
+     "lien": "https://doi.org/10.1577/1548-8659(1990)119<1022:raahol>2.3.co;2",
+     "inaccessible": false
+    },
+    {
+     "cite": "Clough S. 1999. Migration and habitat use of dace (Leuciscus leuciscus (L.)) in an English chalk stream. Doctoral thesis. University of St Andrews.",
+     "lien": "http://hdl.handle.net/10023/14939",
+     "inaccessible": false
+    },
+    {
+     "cite": "Coffill-Rivera M.E. 2022. Effects of temperature on growth, metabolic rate, and lower dissolved oxygen tolerance of Speckled Peacock Bass Cichla temensis. Master's thesis (M.S.). Department of Wildlife, Fisheries and Aquaculture, Mississippi State University.",
+     "lien": "https://scholarsjunction.msstate.edu/td/5621",
+     "inaccessible": false
+    },
+    {
+     "cite": "Colby P.J., McNicol R.E., Ryder R.A. 1979. Synopsis of biological data on the walleye Stizostedion v. vitreum. FAO Fisheries Synopsis 119.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Cote D. et al. 2020. Seasonal and diel patterns in activity and habitat use by brook trout (Salvelinus fontinalis) in a small Newfoundland lake. Environmental Biology of Fishes 103(1): 31–47.",
+     "lien": "https://doi.org/10.1007/s10641-019-00931-1",
+     "inaccessible": false
+    },
+    {
+     "cite": "Couch A.J., Dyer F., Lintermans M. 2020. Multi-year pair-bonding in Murray cod (Maccullochella peelii). PeerJ 8: e10460.",
+     "lien": "https://doi.org/10.7717/peerj.10460",
+     "inaccessible": false
+    },
+    {
+     "cite": "Dahlgren R.A. et al. 2004. Transparency tube provides reliable water-quality measurements. California Agriculture 58: 149-153.",
+     "lien": "https://escholarship.org/uc/item/0dk4b70s",
+     "inaccessible": false
+    },
+    {
+     "cite": "De Fries L. et al. 2019. Movement and longitudinal distribution of a migratory fish (Salminus brasiliensis) in a small reservoir in southern Brazil. Neotropical Ichthyology 17(3).",
+     "lien": "https://doi.org/10.1590/1982-0224-20180119",
+     "inaccessible": false
+    },
+    {
+     "cite": "De Leeuw J.J., Winter H.V. 2006. Telemetriestudie naar migratiebarrières voor riviervis (winde, barbeel, kopvoorn, sneep) [Telemetry study of migration barriers for river fish (ide, barbel, chub, nase)]. IMARES report C074/06, Wageningen.",
+     "lien": "https://edepot.wur.nl/148246",
+     "inaccessible": false
+    },
+    {
+     "cite": "Delacoste M. et al. 1997. Bilan des introductions de salmonidés dans les lacs et ruisseaux d'altitude des Hautes-Pyrénées. Bulletin Français de la Pêche et de la Pisciculture: 205–219.",
+     "lien": "https://doi.org/10.1051/kmae:1997023",
+     "inaccessible": false
+    },
+    {
+     "cite": "Denys G.P.J., Dettai A., Persat H., Daszkiewicz P., Hautecœur M., Keith P. 2020. Revision of Phoxinus in France with the description of two new species (Teleostei, Leuciscidae). Cybium 44(3): 205–237.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Dieterman D.J., Thorn W.C., Anderson C.S. 2004. Application of a bioenergetics model for brown trout to evaluate growth in southeast Minnesota streams. Minnesota DNR Investigational Report 513.",
+     "lien": "https://files.dnr.state.mn.us/publications/fisheries/investigational_reports/513.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Domagała J. 2015. Sexual cycle of white bream, Blicca bjoerkna (Actinopterygii, Cypriniformes, Cyprinidae), from three sites of the lower Oder River (NW Poland) differing in temperature regimes. Acta Ichthyologica et Piscatoria 45(3): 285–298.",
+     "lien": "https://doi.org/10.3750/aip2015.45.3.07",
+     "inaccessible": false
+    },
+    {
+     "cite": "Dong J. et al. 2025. Diel Catch Variation of the Primary Fish Species Captured by Trammel Nets in a Shallow Eutrophic Lake in Jiangsu Province, China. Fishes 10(8): 409.",
+     "lien": "https://www.mdpi.com/2410-3888/10/8/409",
+     "inaccessible": false
+    },
+    {
+     "cite": "Dubos V. et al. 2025. The potential of oviduct tags and fine‐scale acoustic telemetry to reveal the timing and location of spawning in Arctic salmonids (Salvelinus spp.). Journal of Fish Biology 106(5): 1639–1653.",
+     "lien": "https://doi.org/10.1111/jfb.15951",
+     "inaccessible": false
+    },
+    {
+     "cite": "Dumont B., Rivier B. 1997. Le saumon de fontaine (Salvelinus fontinalis) du lac de Melo (Corse) : biologie et dynamique de la population [The brook trout (Salvelinus fontinalis) of Lake Melo (Corsica): biology and population dynamics]. Cemagref report.",
+     "lien": "https://hal.inrae.fr/hal-02606645",
+     "inaccessible": false
+    },
+    {
+     "cite": "Eckmann R., Becker M., Schmid M. 2002. Estimating food consumption by a heavily fished stock of zooplanktivorous Coregonus lavaretus. Transactions of the American Fisheries Society 131: 946-955.",
+     "lien": "https://kops.uni-konstanz.de/handle/123456789/8781",
+     "inaccessible": false
+    },
+    {
+     "cite": "Eggers F. et al. 2025. Fish Behaviour in a Vertical Slot Fishway: Multi‐Species Upstream Passage Success, Size Selectivity and Diel Passage Patterns in a Large Italian River. River Research and Applications 41(4): 849–863.",
+     "lien": "https://doi.org/10.1002/rra.4409",
+     "inaccessible": false
+    },
+    {
+     "cite": "Ende S.S.W. et al. 2021. Low turbidity in recirculating aquaculture systems (RAS) reduces feeding behavior and increases stress-related physiological parameters in pikeperch (Sander lucioperca) during grow-out. Translational Animal Science 5(4).",
+     "lien": "https://doi.org/10.1093/tas/txab223",
+     "inaccessible": false
+    },
+    {
+     "cite": "Environment Agency (UK) 2018. Review of available literature – pike. Coarse fishing close season on English rivers, appendix 3c.",
+     "lien": "https://assets.publishing.service.gov.uk/media/5c3c7273e5274a70bb3aae8c/Appendix_3c_Review_of_available_literature_-_pike.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Esteves K.E., Pinto Lôbo A.V. 2001. Feeding pattern of Salminus maxillosus (Pisces, Characidae) at Cachoeira das Emas, Mogi-Guaçu River (São Paulo State, Southeast Brazil). Revista Brasileira de Biologia 61(2): 267–276.",
+     "lien": "https://doi.org/10.1590/s0034-71082001000200009",
+     "inaccessible": false
+    },
+    {
+     "cite": "Evans O.J. et al. 2024. Rethinking fish-friendliness of pumps by shifting focus to both safe and timely fish passage for effective conservation. Scientific Reports 14(1).",
+     "lien": "https://doi.org/10.1038/s41598-024-67870-5",
+     "inaccessible": false
+    },
+    {
+     "cite": "Fausch K.D. et al. 2024. The past, present, and a future for native charr in Japan. Ichthyological Research 71(4): 461–485.",
+     "lien": "https://doi.org/10.1007/s10228-024-00955-3",
+     "inaccessible": false
+    },
+    {
+     "cite": "Filipiak J., Sadowski J., Trzebiatowski R. 1997. Comparative analysis of results of using different food rations in juvenile wels (Silurus glanis) culture. Acta Ichthyologica et Piscatoria 27(1): 41–51.",
+     "lien": "https://doi.org/10.3750/aip1997.27.1.03",
+     "inaccessible": false
+    },
+    {
+     "cite": "Flávio H. et al. 2026. High Levels of Straying in Returning, Repeat‐Spawning Atlantic Salmon Between Two Neighbouring Danish Rivers. Ecology and Evolution 16(7).",
+     "lien": "https://doi.org/10.1002/ece3.73997",
+     "inaccessible": false
+    },
+    {
+     "cite": "Flood M.J. et al. 2011. Examining the daily feeding rhythms of amago Oncorhynchus masou masou using self-feeding systems. Aquaculture 318(1-2): 244–247.",
+     "lien": "https://doi.org/10.1016/j.aquaculture.2011.05.007",
+     "inaccessible": false
+    },
+    {
+     "cite": "Forrester G.E., Chace J.G., McCarthy W. 1994. Diel and density-related changes in food consumption and prey selection by brook charr in a New Hampshire stream. Environmental Biology of Fishes 39(3): 301–311.",
+     "lien": "https://doi.org/10.1007/bf00005131",
+     "inaccessible": false
+    },
+    {
+     "cite": "Fountain A.M. 2025. Movement activity of burbot (Mizay; Lota lota) in a spring-fed Minnesota lake. Master's thesis (M.Sc. Biology). Bemidji State University, Bemidji, Minnesota.",
+     "lien": "https://faculty.bemidjistate.edu/ahafs/wp-content/uploads/sites/2/2025/02/Thesis.-2025.-Fountain-A.M.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "French W.E. et al. 2014. Winter feeding, growth and condition of brown troutSalmo truttain a groundwater-dominated stream. Journal of Freshwater Ecology 29(2): 187–200.",
+     "lien": "https://doi.org/10.1080/02705060.2013.847868",
+     "inaccessible": false
+    },
+    {
+     "cite": "Freyhof J. et al. 2025. Handbook of Freshwater Fishes of West Asia.",
+     "lien": "https://zenodo.org/records/17978863",
+     "inaccessible": false
+    },
+    {
+     "cite": "Frisk M., Skov P.V., Steffensen J.F. 2012. Thermal optimum for pikeperch (Sander lucioperca) and the use of ventilation frequency as a predictor of metabolic rate. Aquaculture 324-325: 151–157.",
+     "lien": "https://doi.org/10.1016/j.aquaculture.2011.10.024",
+     "inaccessible": false
+    },
+    {
+     "cite": "Futia M.H., Marsden J.E. 2025. Movement behaviours of stocked and wild lake trout Salvelinus namaycush determined using acoustic telemetry. Journal of Fish Biology 107(2): 613–627.",
+     "lien": "https://doi.org/10.1111/jfb.70071",
+     "inaccessible": false
+    },
+    {
+     "cite": "García-Berthou E. 2001. Size- and depth-dependent variation in habitat and diet of the common carp (Cyprinus carpio). Aquatic Sciences 63: 466-476.",
+     "lien": "https://doi.org/10.1007/s00027-001-8045-6",
+     "inaccessible": false
+    },
+    {
+     "cite": "Gee A.S. 1971. A study of the minnow, Phoxinus phoxinus L. in the river Wear, County Durham, with special reference to feeding habits. Master's thesis. Durham University.",
+     "lien": "https://etheses.durham.ac.uk/id/eprint/9163/",
+     "inaccessible": false
+    },
+    {
+     "cite": "Geeraerts C. et al. 2007. Mobility of individual roach Rutilus rutilus (L.) in three weir-fragmented Belgian rivers. Hydrobiologia 582(1): 143–153.",
+     "lien": "https://doi.org/10.1007/s10750-006-0561-x",
+     "inaccessible": false
+    },
+    {
+     "cite": "Gillet C., QuéTin P. 2006. Effect of temperature changes on the reproductive cycle of roach in Lake Geneva from 1983 to 2001. Journal of Fish Biology 69(2): 518–534.",
+     "lien": "https://doi.org/10.1111/j.1095-8649.2006.01123.x",
+     "inaccessible": false
+    },
+    {
+     "cite": "Giroux F. 2000. Relationship between the drift of macroinvertebrates and the activity of brown trout in a small stream. Journal of Fish Biology 56(5): 1248–1257.",
+     "lien": "https://doi.org/10.1006/jfbi.2000.1248",
+     "inaccessible": false
+    },
+    {
+     "cite": "Gomeiro L.M., Villares-Júnior G.A., Naous F. 2008. Pesca experimental do tucunaré (Cichla kelberi Kullander & Ferreira, 2006) introduzido em um lago artificial no sudeste brasileiro [Experimental fishing of the peacock bass (Cichla kelberi) introduced into an artificial lake in south-eastern Brazil]. Revista Brasileira de Engenharia de Pesca 4(2): 11–19.",
+     "lien": "https://doi.org/10.18817/repesca.v4i2.156",
+     "inaccessible": false
+    },
+    {
+     "cite": "Gomiero L.M., Braga F.M.S. 2004. Reproduction of species of the genus Cichla in a reservoir in Southeastern Brazil. Brazilian Journal of Biology 64(3b): 613–624.",
+     "lien": "https://doi.org/10.1590/s1519-69842004000400008",
+     "inaccessible": false
+    },
+    {
+     "cite": "Gortázar J. et al. 2007. Spawning period of a southern brown trout population in a highly unpredictable stream. Ecology of Freshwater Fish 16(4): 515–527.",
+     "lien": "https://doi.org/10.1111/j.1600-0633.2007.00246.x",
+     "inaccessible": false
+    },
+    {
+     "cite": "Graham R.J. 1984. Time and duration of spawning by smallmouth bass in the New River drainage. Master's thesis. Virginia Polytechnic Institute and State University, Blacksburg.",
+     "lien": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/df1f7df3-49a6-4dde-a809-aa839d66e617/content",
+     "inaccessible": false
+    },
+    {
+     "cite": "Grudniewska J. et al. 2013. Preliminary attempts to start feed huchen (Hucho hucho). Archives of Polish Fisheries 21(3).",
+     "lien": "https://doi.org/10.2478/aopf-2013-0022",
+     "inaccessible": false
+    },
+    {
+     "cite": "Guy C.S., Neumann R.M., Willis D.W. 1992. Movement Patterns of Adult Black Crappie,Pomoxis nigromaculatus, in Brant Lake, South Dakota. Journal of Freshwater Ecology 7(2): 137–147.",
+     "lien": "https://doi.org/10.1080/02705060.1992.9664679",
+     "inaccessible": false
+    },
+    {
+     "cite": "Haddeland P.J. et al. 2015. Genetic parentage analysis confirms a polygynandrous breeding system in the European grayling (Thymallus thymallus). PLoS ONE 10.",
+     "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4368113/",
+     "inaccessible": false
+    },
+    {
+     "cite": "Haertel S. 2002. Diel diet shift of roach and its implications for the estimation of daily rations. Journal of Fish Biology 60(4): 876–892.",
+     "lien": "https://doi.org/10.1006/jfbi.2002.1890",
+     "inaccessible": false
+    },
+    {
+     "cite": "Harding D.J. et al. 2024. Movement patterns of Murray cod (Maccullochella peelii) and golden perch (Macquaria ambigua) in a northern Murray–Darling Basin dryland river. Marine and Freshwater Research 75(10).",
+     "lien": "https://doi.org/10.1071/mf24043",
+     "inaccessible": false
+    },
+    {
+     "cite": "Hartman G.F. 2009. A biological synopsis of walleye (Sander vitreus). Fisheries and Oceans Canada.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Harvey 2009. A Biological Synopsis of Northern Pike (Esox lucius). Can. Manuscr. Rep. Fish. Aquat. Sci. 2885.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Harvey A.C. et al. 2017. Timing is everything: Fishing‐season placement may represent the most important angling‐induced evolutionary pressure on Atlantic salmon populations. Ecology and Evolution 7(18): 7490–7502.",
+     "lien": "https://doi.org/10.1002/ece3.3304",
+     "inaccessible": false
+    },
+    {
+     "cite": "Harvey‐Lavoie S. et al. 2016. Differences in movements of northern pike inhabiting rivers with contrasting flow regimes. Ecohydrology 9(8): 1687–1699.",
+     "lien": "https://doi.org/10.1002/eco.1758",
+     "inaccessible": false
+    },
+    {
+     "cite": "Hata K. 1950. 環境の變化が淡水魚類に及ぼす影響水温の上昇が鱒稚魚に及ぼす影響に就て [Effects of environmental change on freshwater fish: the effect of rising water temperature on young trout]. Nippon Suisan Gakkaishi 15(11): 665–670.",
+     "lien": "https://doi.org/10.2331/suisan.15.665",
+     "inaccessible": false
+    },
+    {
+     "cite": "Haugen 2018. Effects from environmental factors and individual characters on activity and depth use in a northern pike population. Thesis.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Haverinen J. et al. 2022. Three steps down: metabolic depression in winter-acclimatized crucian carp (Carassius carassius L.). Research Square Platform LLC.",
+     "lien": "https://doi.org/10.21203/rs.3.rs-2072526/v1",
+     "inaccessible": false
+    },
+    {
+     "cite": "Hay J., Young R.G., Hayes J.W. et al. 2009. [Report on drift-feeding brown trout]. Cawthron Report 1620.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Henson F.G., Newman R.M. 2000. Effect of Temperature on Growth at Ration and Gastric Evacuation Rate of Ruffe. Transactions of the American Fisheries Society 129(2): 552–560.",
+     "lien": "https://doi.org/10.1577/1548-8659(2000)129<0552:eotoga>2.0.co;2",
+     "inaccessible": false
+    },
+    {
+     "cite": "Hessler T.M. et al. 2023. Movement ecology of diploid and triploid grass carp in a large reservoir and upstream tributaries. PLOS ONE 18(3): e0281128.",
+     "lien": "https://doi.org/10.1371/journal.pone.0281128",
+     "inaccessible": false
+    },
+    {
+     "cite": "Hirsch P.E. et al. 2013. Phenotypic and genetic divergence within a single whitefish form – detecting the potential for future divergence. Evolutionary Applications 6(8): 1119–1132.",
+     "lien": "https://doi.org/10.1111/eva.12087",
+     "inaccessible": false
+    },
+    {
+     "cite": "Hlina B.L. et al. 2026. Monthly differences in the movement ecology of lake whitefish (Coregonus clupeaformis) in eastern Lake Ontario. Journal of Fish Biology 108(2): 694–706.",
+     "lien": "https://doi.org/10.1111/jfb.70269",
+     "inaccessible": false
+    },
+    {
+     "cite": "Hlina B.L. et al. 2026. Seasonal effects on the acceleration of largemouth bass and Northern Pike in Toronto harbour. Animal Biotelemetry 14(1).",
+     "lien": "https://doi.org/10.1186/s40317-026-00444-6",
+     "inaccessible": false
+    },
+    {
+     "cite": "Honda K. et al. 2014. Movement patterns of adult Sakhalin taimen, Parahucho perryi, between stream habitats of the Bekanbeushi River system, eastern Hokkaido, Japan. Ichthyological Research 61(2): 142–151.",
+     "lien": "https://doi.org/10.1007/s10228-013-0387-2",
+     "inaccessible": false
+    },
+    {
+     "cite": "Horak D.L., Tanner H.A. 1964. The Use of Vertical Gill Nets in Studying Fish Depth Distribution, Horsetooth Reservoir, Colorado. Transactions of the American Fisheries Society 93(2): 137–145.",
+     "lien": "https://doi.org/10.1577/1548-8659%281964%2993%5B137%3ATUOVGN%5D2.0.CO%3B2",
+     "inaccessible": false
+    },
+    {
+     "cite": "Horký P. et al. 2007. Docksides as winter habitats of chub and pikeperch in the channelised Elbe River. Fundamental and Applied Limnology 168(3): 281–287.",
+     "lien": "https://doi.org/10.1127/1863-9135/2007/0168-0281",
+     "inaccessible": false
+    },
+    {
+     "cite": "Horký P., Slavík O., Bartoš L., Kolářová J., Randák T. 2006. The effect of the moon phase and seasonality on the behaviour of pikeperch in the Elbe River. Folia Zoologica 55: 411–417.",
+     "lien": "https://vuzv.cz/publikace/the-effect-of-the-moon-phase-and-seasonality-on-the-behaviour-of-pikeperch-in-the-elbe-river/",
+     "inaccessible": false
+    },
+    {
+     "cite": "Howell B.E. et al. 2024. Sex and season influence behaviour and physiology of lake trout following angling. Conservation Physiology 12(1).",
+     "lien": "https://doi.org/10.1093/conphys/coae041",
+     "inaccessible": false
+    },
+    {
+     "cite": "Hundt P.J. et al. 2022. Social associations in common carp (Cyprinus carpio): Insights from induced feeding aggregations for targeted management strategies. Ecology and Evolution 12(3).",
+     "lien": "https://doi.org/10.1002/ece3.8666",
+     "inaccessible": false
+    },
+    {
+     "cite": "Říha M. et al. 2015. Patterns in diel habitat use of fish covering the littoral and pelagic zones in a reservoir. Hydrobiologia 747(1): 111–131.",
+     "lien": "https://doi.org/10.1007/s10750-014-2124-x",
+     "inaccessible": false
+    },
+    {
+     "cite": "Říha M. et al. 2025. A fresh perspective on carp feeding behavior in an aquaculture pond and its consequences for individual growth. Preprint. bioRxiv.",
+     "lien": "https://www.biorxiv.org/content/10.1101/2025.01.27.635164v1.full",
+     "inaccessible": false
+    },
+    {
+     "cite": "Říha M. et al. 2026. Daily nocturnal homing reveals goal-directed navigation in a wild teleost. iScience 29(7): 116364.",
+     "lien": "https://doi.org/10.1016/j.isci.2026.116364",
+     "inaccessible": false
+    },
+    {
+     "cite": "Imecs I. et al. 2025. Supporting natural populations of European bullhead (Cottus gobio) through ex situ breeding and rearing. Journal of Central European Agriculture 26(4): 876–886.",
+     "lien": "https://doi.org/10.5513/jcea01/26.4.4967",
+     "inaccessible": false
+    },
+    {
+     "cite": "Inui R. et al. 2021. Spatiotemporal Changes of the Environmental DNA Concentrations of Amphidromous Fish Plecoglossus altivelis altivelis in the Spawning Grounds in the Takatsu River, Western Japan. Frontiers in Ecology and Evolution 9.",
+     "lien": "https://doi.org/10.3389/fevo.2021.622149",
+     "inaccessible": false
+    },
+    {
+     "cite": "Jansen T. et al. 2013. Voluntary angler logbooks reveal long‐term changes in a lentic pike, Esox lucius, population. Fisheries Management and Ecology 20(2-3): 125–136.",
+     "lien": "https://doi.org/10.1111/j.1365-2400.2012.00866.x",
+     "inaccessible": false
+    },
+    {
+     "cite": "Jaspaert H., Verhelst P., Baetens J.M. 2026. Environmental factors influencing downstream migration of European eel (Anguilla anguilla L.) in a free-flowing river system. Movement Ecology.",
+     "lien": "https://doi.org/10.1186/s40462-026-00700-7",
+     "inaccessible": false
+    },
+    {
+     "cite": "Kålås S. 1995. The ecology of ruffe,Gymnocephalus cernuus (Pisces: Percidae) introduced to Mildevatn, western Norway. Environmental Biology of Fishes 42(3).",
+     "lien": "https://doi.org/10.1007/bf00004915",
+     "inaccessible": false
+    },
+    {
+     "cite": "Kara C., Alp A. 2005. Feeding habits and diet composition of brown trout (Salmo trutta) in the upper streams of River Ceyhan and River Euphrates in Turkey. Turkish Journal of Veterinary and Animal Sciences 29: 417-428.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Kärgenberg E. 2020. Movement patterns of lithophilous migratory fish in free-flowing and fragmented rivers. Doctoral thesis. Dissertationes Biologicae Universitatis Tartuensis 381, University of Tartu.",
+     "lien": "https://dspace.ut.ee/handle/10062/70334",
+     "inaccessible": false
+    },
+    {
+     "cite": "Karjalainen J. et al. 2016. Phenotypic plasticity in growth and fecundity induced by strong population fluctuations affects reproductive traits of female fish. Ecology and Evolution 6(3): 779–790.",
+     "lien": "https://doi.org/10.1002/ece3.1936",
+     "inaccessible": false
+    },
+    {
+     "cite": "Karjalainen J. et al. 2021. Vendace (Coregonus albula) Disperse Their Eggs Widely during Spawning. Annales Zoologici Fennici 58(4-6): 141–153.",
+     "lien": "https://doi.org/10.5735/086.058.0403",
+     "inaccessible": false
+    },
+    {
+     "cite": "Kato G. et al. 2023. Decreased resistance to bacterial cold-water disease and excessive inflammatory response in ayu (Plecoglossus altivelis) reared at high water temperature. Frontiers in Immunology 14.",
+     "lien": "https://doi.org/10.3389/fimmu.2023.1101491",
+     "inaccessible": false
+    },
+    {
+     "cite": "Kelly N.I. et al. 2014. Ice age fish in a warming world: minimal variation in thermal acclimation capacity among lake trout (Salvelinus namaycush) populations. Conservation Physiology 2(1): cou025–cou025.",
+     "lien": "https://doi.org/10.1093/conphys/cou025",
+     "inaccessible": false
+    },
+    {
+     "cite": "Kelly S. et al. 2020. Warming winters threaten peripheral Arctic charr populations of Europe. Climatic Change 163(1): 599–618.",
+     "lien": "https://doi.org/10.1007/s10584-020-02887-z",
+     "inaccessible": false
+    },
+    {
+     "cite": "Keskinen T. et al. 2008. A Bioenergetics Model for Zander: Construction, Validation, and Evaluation of Uncertainty Caused by Multiple Input Parameters. Transactions of the American Fisheries Society 137(6): 1741–1755.",
+     "lien": "https://doi.org/10.1577/t07-113.1",
+     "inaccessible": false
+    },
+    {
+     "cite": "Kestemont P., Dabrowski K., Summerfelt R.C. (eds) 2015. Biology and Culture of Percid Fishes: Principles and Practices. Springer Netherlands.",
+     "lien": "https://doi.org/10.1007/978-94-017-7227-3",
+     "inaccessible": false
+    },
+    {
+     "cite": "Killen S.S. 2014. Growth trajectory influences temperature preference in fish through an effect on metabolic rate. Journal of Animal Ecology 83(6): 1513–1522.",
+     "lien": "https://doi.org/10.1111/1365-2656.12244",
+     "inaccessible": false
+    },
+    {
+     "cite": "Kim J.-H. et al. 2020. Movement Patterns and Diel Activity of Anguilla japonica in the Middle Part of a Large River in South Korea. Animals 10(12): 2424.",
+     "lien": "https://doi.org/10.3390/ani10122424",
+     "inaccessible": false
+    },
+    {
+     "cite": "Kitchell J.F., Stewart D.J., Weininger D. 1977. Applications of a bioenergetics model to yellow perch (Perca flavescens) and walleye (Stizostedion vitreum vitreum). J. Fish. Res. Board Can. 34: 1922–1935.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Klein L. 2003. Investigation of trout permanence and angler catch in the Chattahoochee River below Buford Dam. Final report. Georgia Department of Natural Resources.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Klemetsen A. et al. 2003. Atlantic salmon Salmo salar L., brown trout Salmo trutta L. and Arctic charr Salvelinus alpinus (L.): a review of aspects of their life histories. Ecology of Freshwater Fish 12(1): 1–59.",
+     "lien": "https://doi.org/10.1034/j.1600-0633.2003.00010.x",
+     "inaccessible": false
+    },
+    {
+     "cite": "Kruckman H.G. 2016. Diel and Seasonal Patterns of Channel Catfish Movement and Habitat Use in the Lower Wabash River. Master's thesis. Eastern Illinois University.",
+     "lien": "https://thekeep.eiu.edu/theses/2504",
+     "inaccessible": false
+    },
+    {
+     "cite": "Kujawa R., Piech P. 2021. Rearing of Bitterling (Rhodeus amarus) Larvae and Fry under Controlled Conditions for the Restitution of Endangered Populations. Animals 11(12): 3534.",
+     "lien": "https://doi.org/10.3390/ani11123534",
+     "inaccessible": false
+    },
+    {
+     "cite": "Kulíšková P. et al. 2009. Factors influencing movement behaviour and home range size in ide Leuciscus idus. Journal of Fish Biology 74(6): 1269–1279.",
+     "lien": "https://doi.org/10.1111/j.1095-8649.2009.02198.x",
+     "inaccessible": false
+    },
+    {
+     "cite": "Kume M. et al. 2022. Water temperature and precipitation stimulate small-sized Japanese eels to climb a low-height vertical weir. PLOS ONE 17(12): e0279617.",
+     "lien": "https://doi.org/10.1371/journal.pone.0279617",
+     "inaccessible": false
+    },
+    {
+     "cite": "Kunakh O.M. et al. 2022. Multiscale oscillations of the annual course of temperature affect the spawning events of rudd (Scardinus erythrophthalmus). Regulatory Mechanisms in Biosystems 13(2): 180–188.",
+     "lien": "https://doi.org/10.15421/022223",
+     "inaccessible": false
+    },
+    {
+     "cite": "Kuparinen A., Klefoth T., Arlinghaus R. 2010. Abiotic and fishing-related correlates of angling catch rates in pike (Esox lucius). Fisheries Research 105(2): 111–117.",
+     "lien": "https://doi.org/10.1016/j.fishres.2010.03.011",
+     "inaccessible": false
+    },
+    {
+     "cite": "Kupren K., Mamcarz A., Kucharczyk D. 2011. Effect of variable and constant thermal conditions on embryonic and early larval development of fish from the genus Leuciscus (Cyprinidae, Teleostei). Czech Journal of Animal Science 56(2): 70–80.",
+     "lien": "https://doi.org/10.17221/312/2009-cjas",
+     "inaccessible": false
+    },
+    {
+     "cite": "Kyba C.C.M., Mohar A., Posch T. 2017. How bright is moonlight? Astronomy & Geophysics 58(1): 1.31–1.32.",
+     "lien": "https://doi.org/10.1093/astrogeo/atx025",
+     "inaccessible": false
+    },
+    {
+     "cite": "L'abée‐Lund J.H., Aspås H. 1999. Threshold values of river discharge and temperature for anglers' catch of Atlantic salmon, Salmo salar L. Fisheries Management and Ecology 6(4): 323–333.",
+     "lien": "https://doi.org/10.1111/j.1365-2400.1999.tb00083.x",
+     "inaccessible": false
+    },
+    {
+     "cite": "L'Abée-Lund J.H., Lo H., Vøllestad L.A. 2022. Diel activity and feeding of sympatric brown trout and Arctic char in a Norwegian lake. Boreal Environment Research 27: 117-130.",
+     "lien": "https://www.borenv.net/BER/archive/pdfs/ber27/ber27-117-130.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Larranaga N. 2016. Ecological correlates of diel activity in Arctic charr Salvelinus alpinus. Doctoral thesis. University of Iceland.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Larsson S. 2002. Thermal performance of Arctic charr: intraspecific variation and competitive ability. Doctoral thesis. Acta Universitatis Agriculturae Sueciae, Silvestria 251, Sveriges lantbruksuniversitet.",
+     "lien": "https://urn.kb.se/resolve?urn=urn:nbn:se:slu:epsilon-e-5433",
+     "inaccessible": false
+    },
+    {
+     "cite": "Lawler G.H. 1953. Preliminary report on the activity patterns of four species of fish from Heming Lake, Manitoba. Fisheries Research Board of Canada, Manuscript Reports of the Biological Stations 542.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Lee J.-W., Balasubramanian B. 2023. Impacts of Temperature on the Growth, Feed Utilization, Stress, and Hemato-Immune Responses of Cherry Salmon (Oncorhynchus masou). Animals 13(24): 3870.",
+     "lien": "https://doi.org/10.3390/ani13243870",
+     "inaccessible": false
+    },
+    {
+     "cite": "Lepic P., Blecha M., Kozak P. 2019. Intensive Winter Culture of Chondrostoma nasus (Linnaeus, 1758) and Vimba vimba (Linnaeus, 1758) for Spring Restocking. Turkish Journal of Fisheries and Aquatic Sciences 20(2).",
+     "lien": "https://doi.org/10.4194/1303-2712-v20_02_02",
+     "inaccessible": false
+    },
+    {
+     "cite": "Li M.H. et al. 2008. Growth and Feed Efficiency of Juvenile Channel Catfish Reared at Different Water Temperatures and Fed Diets Containing Various Levels of Fish Meal. North American Journal of Aquaculture 70(3): 347–352.",
+     "lien": "https://doi.org/10.1577/a07-078.1",
+     "inaccessible": false
+    },
+    {
+     "cite": "Liang J. et al. 2025. Transcriptomic Insights into Post-Spawning Death and Muscle Atrophy in Ayu (Plecoglossus altivelis). International Journal of Molecular Sciences 26(2): 434.",
+     "lien": "https://doi.org/10.3390/ijms26020434",
+     "inaccessible": false
+    },
+    {
+     "cite": "Lilyestrom C.G., Churchill T.N. 1996. Diet and movement of largemouth bass and butterfly peacocks in La Plata Reservoir, Puerto Rico. Proc. Annu. Conf. Southeast. Assoc. Fish Wildl. Agencies 50: 192-200.",
+     "lien": "https://seafwa.org/sites/default/files/journal-articles/LILYESTROM-192-200.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Logez M. et al. 2021. The Interannual Variability of the Fall Size of Young-of-The-Year Chub (Squalius cephalus): Influence of Phenology, Growth Patterns and Abiotic Factors. Frontiers in Environmental Science 9.",
+     "lien": "https://doi.org/10.3389/fenvs.2021.784751",
+     "inaccessible": false
+    },
+    {
+     "cite": "Lucas J. et al. 2023. Effects of behavioral strategies on catchability, bait selectivity, and hunting behavior in northern pike (Esox lucius). Canadian Journal of Fisheries and Aquatic Sciences 80(12): 1890–1905.",
+     "lien": "https://doi.org/10.1139/cjfas-2023-0004",
+     "inaccessible": false
+    },
+    {
+     "cite": "Lunt J., Smee D.L. 2015. Turbidity interferes with foraging success of visual but not chemosensory predators. PeerJ 3: e1212.",
+     "lien": "https://peerj.com/articles/1212/",
+     "inaccessible": false
+    },
+    {
+     "cite": "Malinovskyi O. et al. 2022. The effect of water temperature, prey availability and presence of conspecifics on prey consumption of pikeperch (Sander lucioperca). Czech Journal of Animal Science 67(11): 465–473.",
+     "lien": "https://doi.org/10.17221/162/2022-cjas",
+     "inaccessible": false
+    },
+    {
+     "cite": "Mallett M.C. et al. 2025. Freshwater fish condition responses to hydrological disturbance are species‐ and scale dependent. Journal of Fish Biology 107(2): 493–510.",
+     "lien": "https://doi.org/10.1111/jfb.70033",
+     "inaccessible": false
+    },
+    {
+     "cite": "Marto V.C.D.O., Akama A., Pelicice F.M. 2015. Feeding and reproductive ecology of Cichla piquiti Kullander & Ferreira, 2006 within its native range, Lajeado reservoir, rio Tocantins basin. Neotropical Ichthyology 13(3): 625–636.",
+     "lien": "https://doi.org/10.1590/1982-0224-20140165",
+     "inaccessible": false
+    },
+    {
+     "cite": "Matsuda K. 2017. Diel activity and reduced feeding with LED lighting in channel catfish. NIPPON SUISAN GAKKAISHI 83(4): 639–641.",
+     "lien": "https://doi.org/10.2331/suisan.16-00091",
+     "inaccessible": false
+    },
+    {
+     "cite": "McInerny M.C., Cross T.K., Staples D.F. 2020. Temporal variation in trap net catch per effort of Black Crappie in seven Minnesota lakes. Report. Minnesota Department of Natural Resources, Investigational Report 566.",
+     "lien": "https://files.dnr.state.mn.us/publications/fisheries/investigational_reports/566.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Šmejkal M. et al. 2018. Nocturnal spawning as a way to avoid egg exposure to diurnal predators. Scientific Reports 8(1).",
+     "lien": "https://doi.org/10.1038/s41598-018-33615-4",
+     "inaccessible": false
+    },
+    {
+     "cite": "Šmejkal M. et al. 2023. Diverse environmental cues drive the size of reproductive aggregation in a rheophilic fish. Movement Ecology 11(1).",
+     "lien": "https://doi.org/10.1186/s40462-023-00379-0",
+     "inaccessible": false
+    },
+    {
+     "cite": "Metcalfe 2006. Influence of light intensity on activity and habitat utilization of walleye. Thesis.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Metcalfe N.B., Steele G.I. 2001. Changing nutritional status causes a shift in the balance of nocturnal to diurnal activity in European Minnows. Functional Ecology 15(3): 304–309.",
+     "lien": "https://doi.org/10.1046/j.1365-2435.2001.00527.x",
+     "inaccessible": false
+    },
+    {
+     "cite": "Michalsen K., Johannesen E., Bogstad B. 2008. Feeding of mature cod (Gadus morhua) on the spawning grounds in Lofoten. ICES Journal of Marine Science 65(4): 571–580.",
+     "lien": "https://doi.org/10.1093/icesjms/fsn019",
+     "inaccessible": false
+    },
+    {
+     "cite": "Middleton E.K. et al. 2024. Environmental variation associated with overwintering elicits marked metabolic plasticity in a temperate salmonid, Salvelinus fontinalis. Journal of Experimental Biology 227(3).",
+     "lien": "https://doi.org/10.1242/jeb.246743",
+     "inaccessible": false
+    },
+    {
+     "cite": "Minh-Nyo M., Tabata M., Oguri M. 1991. Circadian Locomotor Activity in Ayu Plecoglossus altivelis. NIPPON SUISAN GAKKAISHI 57(5): 979–979.",
+     "lien": "https://doi.org/10.2331/suisan.57.979",
+     "inaccessible": false
+    },
+    {
+     "cite": "Miranda L.E., Muncy R.J. 1987. Spawning sequence of largemouth bass, bluegill, and gizzard shad. Proceedings of the Annual Conference of the Southeastern Association of Fish and Wildlife Agencies 41: 197-204.",
+     "lien": "https://seafwa.org/sites/default/files/journal-articles/MIRANDA-197-204.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Monk C.T., Arlinghaus R. 2017. Encountering a bait is necessary but insufficient to explain individual variability in vulnerability to angling in two freshwater benthivorous fish in the wild. PLoS ONE 12(3): e0173989.",
+     "lien": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0173989",
+     "inaccessible": false
+    },
+    {
+     "cite": "Mosindy 1980. The Ecology of Northern Pike, Esox lucius Linnaeus, in Savanne Lake, Ontario. Thesis.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Moslemi-Aqdam M., Imanpour Namin J., Sattari M., Abdolmalaki S., Bani A. 2016. Reproductive biology of northern pike (Esox lucius) in Anzali wetland, southwest Caspian Sea. Acta Ichthyologica et Piscatoria.",
+     "lien": "https://aiep.pensoft.net/article/26655/",
+     "inaccessible": false
+    },
+    {
+     "cite": "Mulder I.M. 2018. Spatial and temporal patterns of habitat use in anadromous Arctic charr Salvelinus alpinus in nearshore marine and overwintering lake environments. Doctoral thesis. University of Waterloo.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Muramatsu K. et al. 2025. Thermal constraints on the distribution of Japanese eel (Anguilla japonica) at its northern limit: Links to land use and geology. PNAS Nexus 4(12).",
+     "lien": "https://doi.org/10.1093/pnasnexus/pgaf384",
+     "inaccessible": false
+    },
+    {
+     "cite": "Myre E., Shaw R. 2006. The turbidity tube: simple and accurate measurement of turbidity in the field. Michigan Technological University.",
+     "lien": "https://manoa.hawaii.edu/exploringourfluidearth/sites/default/files/pd-forum-attachments/Turbidity%20Tube.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Nieman C.L. et al. 2020. You can’t just use gold: Elevated turbidity alters successful lure color for recreational Walleye fishing. Journal of Great Lakes Research 46(3): 589–596.",
+     "lien": "https://doi.org/10.1016/j.jglr.2020.03.002",
+     "inaccessible": false
+    },
+    {
+     "cite": "Nõges P., Järvet A. 2005. Climate driven changes in the spawning of roach (Rutilus rutilus (L.)) and bream (Abramis brama (L.)) in the Estonian part of the Narva River basin. Boreal Env. Res. 10: 45-55.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Nyqvist D. et al. 2022. Movement and Activity Patterns of Non-Native Wels Catfish (Silurus glanis Linnaeus, 1758) at the Confluence of a Large River and Its Colder Tributary. Fishes 7(6): 325.",
+     "lien": "https://doi.org/10.3390/fishes7060325",
+     "inaccessible": false
+    },
+    {
+     "cite": "Ofner M.M. 2025. Quantifying movement patterns in fish passage in a cascade of dams in the Rhine River. Master's thesis. BOKU, Vienna.",
+     "lien": "https://epub.boku.ac.at/obvbokhs/content/titleinfo/14701307/full.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Ohlberger J. 2008. Eco-physiological and evolutionary divergence of a sympatric pair of coregonid fish. Doctoral thesis. Humboldt-Universität zu Berlin.",
+     "lien": "https://edoc.hu-berlin.de/bitstreams/1efd8dd4-28ae-4ce0-b8af-d36b73c9ae0e/download",
+     "inaccessible": false
+    },
+    {
+     "cite": "Öhlund G. et al. 2015. Temperature dependence of predation depends on the relative performance of predators and prey. Proceedings of the Royal Society B: Biological Sciences 282(1799): 20142254.",
+     "lien": "https://doi.org/10.1098/rspb.2014.2254",
+     "inaccessible": false
+    },
+    {
+     "cite": "Ovidio M., Parkinson D., Philippart J.-C., Baras E. 2007. Multiyear homing and fidelity to residence areas by individual barbel (Barbus barbus). Belgian Journal of Zoology 137(2): 183-190.",
+     "lien": "https://biblio.naturalsciences.be/associated_publications/bjz/137-2/volume-137-2-pp-183-190.pdf/at_download/file",
+     "inaccessible": false
+    },
+    {
+     "cite": "Ovidio M., Philippart J.C. 2008. Movement patterns and spawning activity of individual nase Chondrostoma nasus (L.) in flow-regulated and weir-fragmented rivers. Journal of Applied Ichthyology 24(3): 256–262.",
+     "lien": "https://doi.org/10.1111/j.1439-0426.2008.01050.x",
+     "inaccessible": false
+    },
+    {
+     "cite": "Özyurt C.E., Mavruk S., Kiyağa V.B. 2012. Feeding habits of pikeperch (Sander lucioperca) in Seyhan Dam Lake. Turkish Journal of Fisheries and Aquatic Sciences 12: 315–322.",
+     "lien": "https://doi.org/10.4194/1303-2712-v12_2_17",
+     "inaccessible": false
+    },
+    {
+     "cite": "Pandakov P.G., Teofilova T.M., Kodzhabashev N.D. 2020. Status of the burbot (Lota lota L.) in the Lower Danube (Bulgaria) – a species threatened by climate change. ZooKeys 910: 143–161.",
+     "lien": "https://doi.org/10.3897/zookeys.910.47866",
+     "inaccessible": false
+    },
+    {
+     "cite": "Peck J.W. 1984. Lake Trout Reproduction on a Man-Made Spawning Reef. Michigan Department of Natural Resources, Fisheries Research Report 1919.",
+     "lien": "https://www.dnr.state.mi.us/PUBLICATIONS/PDFS/DNRFishLibrary/ResearchReports/RR1901-RR2000/RR1919.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Pekcan-Hekim Z. et al. 2011. Climate Warming and Pikeperch Year-Class Catches in the Baltic Sea. AMBIO 40(5): 447–456.",
+     "lien": "https://doi.org/10.1007/s13280-011-0143-7",
+     "inaccessible": false
+    },
+    {
+     "cite": "Pfauserová N. et al. 2019. Migration of Non-Native Predator Asp (Leuciscus aspius) from a Reservoir Poses a Potential Threat to Native Species in Tributaries. Water 11(6): 1306.",
+     "lien": "https://doi.org/10.3390/w11061306",
+     "inaccessible": false
+    },
+    {
+     "cite": "Pfauserová N. et al. 2022. Effects of physical parameters on fish migration between a reservoir and its tributaries. Scientific Reports 12(1).",
+     "lien": "https://doi.org/10.1038/s41598-022-12231-3",
+     "inaccessible": false
+    },
+    {
+     "cite": "Phillips A., Reichard M., Smith C. 2017. Sex differences in the responses to oviposition site cues by a fish revealed by tests with an artificial host. Animal Behaviour.",
+     "lien": "https://research-repository.st-andrews.ac.uk/handle/10023/12971",
+     "inaccessible": false
+    },
+    {
+     "cite": "Pieterek 2014. Determinanten der anglerischen Fangbarkeit von Hechten (Esox lucius) [Determinants of the angling catchability of pike (Esox lucius)]. Thesis.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Pilinkovskij A. et al. 2014. Ruffe (Gymnocephalus Cernuus L.) Growth and Diet in Lake Dusia (Southern Lithuania). Archives of Polish Fisheries 22(2): 110–119.",
+     "lien": "https://doi.org/10.2478/aopf-2014-0010",
+     "inaccessible": false
+    },
+    {
+     "cite": "Poulet N. et al. 2005. Diel activity of adult pikeperch Sander lucioperca (L.) in a drainage canal in the Mediterranean basin during spring. Hydrobiologia 543(1): 79–90.",
+     "lien": "https://doi.org/10.1007/s10750-004-6823-6",
+     "inaccessible": false
+    },
+    {
+     "cite": "Prenda J., Rossomanno S., Armitage P.D. 2000. Changes in depth distribution and activity in small benthic riverine fishes under gradually changing light intensities. Limnetica 18: 75-80.",
+     "lien": "https://www.limnetica.net/documentos/limnetica/limnetica-18-1-p-75.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Probst W.N. 2008. New insights into the ecology of perch (Perca fluviatilis L.) and burbot (Lota lota L.) with special emphasis on their pelagic life-history. Doctoral thesis. Universität Konstanz.",
+     "lien": "https://kops.uni-konstanz.de/server/api/core/bitstreams/b0235e8f-def5-4702-a3b7-656026f6bcad/content",
+     "inaccessible": false
+    },
+    {
+     "cite": "Quigley C.N., Gonzalez Murcia J.D., Kauwe J.S.K. 2023. Popular solunar tables fail to predict fishing success in North American recreational freshwater trout fisheries. SN Applied Sciences 5(6).",
+     "lien": "https://doi.org/10.1007/s42452-023-05379-8",
+     "inaccessible": false
+    },
+    {
+     "cite": "Røste A.S. 2020. How Northern pike's (Esox lucius) traits, environmental factors, and angler characteristics influence angling vulnerability explored through an angling experiment. Master's thesis. NMBU.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Raat 1988. Synopsis of biological data on the northern pike. FAO Fisheries Synopsis 30 Rev. 2.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Raat A.J.P. 1985. Analysis of angling vulnerability of common carp, Cyprinus carpio L., in catch-and-release angling in ponds. Aquaculture Research 16(2): 171–187.",
+     "lien": "https://doi.org/10.1111/j.1365-2109.1985.tb00305.x",
+     "inaccessible": false
+    },
+    {
+     "cite": "Rader R.B. et al. 2007. The scotopic visual sensitivity of four species of trout: A comparative study. Western North American Naturalist 67(4): 524–537.",
+     "lien": "https://doi.org/10.3398/1527-0904%282007%2967%5B524%3ATSVSOF%5D2.0.CO%3B2",
+     "inaccessible": false
+    },
+    {
+     "cite": "Radtke G. et al. 2022. Critical thermal maxima of three small-bodied fish species (Cypriniformes) of different origin and protection status. The European Zoological Journal 89(1): 1351–1361.",
+     "lien": "https://doi.org/10.1080/24750263.2022.2148763",
+     "inaccessible": false
+    },
+    {
+     "cite": "Raikova-Petrova G., Hamwi N., Petrov I. 2012. Spawning, sex ratio and relationship between fecundity, length, weight and age of chub (Squalius cephalus L.) in the middle stream of Iskar River (Bulgaria). Acta Zool. Bulg. 64(2): 191-197.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Ranåker L. et al. 2012. Effects of brown and turbid water on piscivore–prey fish interactions along a visibility gradient. Freshwater Biology 57(9): 1761–1768.",
+     "lien": "https://doi.org/10.1111/j.1365-2427.2012.02836.x",
+     "inaccessible": false
+    },
+    {
+     "cite": "Reed J.R. 2022. Potential influence of male nesting levels on Largemouth Bass Micropterus salmoides populations. Minnesota Department of Natural Resources, Investigational Report 577.",
+     "lien": "https://files.dnr.state.mn.us/publications/fisheries/investigational_reports/577.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Regal R. 1992. Diel activity and feeding of brown trout in the South Branch Au Sable River. Master's thesis. Michigan DNR Fisheries Research Report 1988.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Reiss P., Grothues T.M. 2015. Geometric morphometric analysis of cyclical body shape changes in color pattern variants of Cichla temensis Humboldt, 1821 (Perciformes: Cichlidae) demonstrates reproductive energy allocation. Neotropical Ichthyology 13(1): 103–112.",
+     "lien": "https://doi.org/10.1590/1982-0224-20140030",
+     "inaccessible": false
+    },
+    {
+     "cite": "Reynalte-Tataje D.A. et al. 2012. Spawning of migratory fish species between two reservoirs of the upper Uruguay River, Brazil. Neotropical Ichthyology 10(4): 829–835.",
+     "lien": "https://doi.org/10.1590/s1679-62252012000400016",
+     "inaccessible": false
+    },
+    {
+     "cite": "Rohtla M. et al. 2021. Review and Meta-Analysis of the Environmental Biology and Potential Invasiveness of a Poorly-Studied Cyprinid, the Ide Leuciscus idus. Reviews in Fisheries Science & Aquaculture 29(4): 512–548.",
+     "lien": "https://doi.org/10.1080/23308249.2020.1822280",
+     "inaccessible": false
+    },
+    {
+     "cite": "Roje S. et al. 2021. Comparison of Behavior and Space Use of the European Bullhead Cottus gobio and the Round Goby Neogobius melanostomus in a Simulated Natural Habitat. Biology 10(9): 821.",
+     "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8471795/",
+     "inaccessible": false
+    },
+    {
+     "cite": "Rosenau S. et al. 2025. Potential impact of climate change on the reproductive success of grayling (Thymallus thymallus). Journal of Fish Biology 107(5): 1778–1787.",
+     "lien": "https://doi.org/10.1111/jfb.70160",
+     "inaccessible": false
+    },
+    {
+     "cite": "Rowland S.J. 1998. Aspects of the reproductive biology of Murray cod, Maccullochella peelii peelii. Proceedings of the Linnean Society of New South Wales 120 : 147-162.",
+     "lien": "https://www.biodiversitylibrary.org/part/47421",
+     "inaccessible": false
+    },
+    {
+     "cite": "Royce W.F. 1951. Breeding habits of lake trout in New York. Fishery Bulletin of the Fish and Wildlife Service 52 (Fishery Bulletin 59).",
+     "lien": "https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/fish-bull/fb52.2.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Sandlund O.T. et al. 2017. Timing and pattern of annual silver eel migration in two European watersheds are determined by similar cues. Ecology and Evolution 7(15): 5956–5966.",
+     "lien": "https://doi.org/10.1002/ece3.3099",
+     "inaccessible": false
+    },
+    {
+     "cite": "Sarker A.L. 1977. Feeding Ecology of the Bluegill, Lepomis macrochirus, in Two Heated Reservoirs of Texas. III. Time of Day and Patterns of Feeding. Transactions of the American Fisheries Society 106(6): 596–601.",
+     "lien": "https://doi.org/10.1577/1548-8659(1977)106<596:feotbl>2.0.co;2",
+     "inaccessible": false
+    },
+    {
+     "cite": "Sato T., Harada Y. 2008. Synchronous Female Spawning and Male Mating Behavior in a Land-Locked Population of Japanese Charr, Salvelinus leucomaenis japonicus. Zoological Science 25(7): 766–772.",
+     "lien": "https://doi.org/10.2108/zsj.25.766",
+     "inaccessible": false
+    },
+    {
+     "cite": "Saulamo K., Lappalainen J. 2007. Effects of abiotic factors on movements of pikeperch during pre-spawning and spawning season in a Baltic archipelago. Hydrobiologia 579(1): 271–277.",
+     "lien": "https://doi.org/10.1007/s10750-006-0410-y",
+     "inaccessible": false
+    },
+    {
+     "cite": "Scheffer M. 2004. Ecology of Shallow Lakes. Springer Netherlands.",
+     "lien": "https://doi.org/10.1007/978-1-4020-3154-0",
+     "inaccessible": false
+    },
+    {
+     "cite": "Schleuter D. et al. 2007. Respiration Rates of Eurasian Perch Perca fluviatilis and Ruffe: Lower Energy Costs in Groups. Transactions of the American Fisheries Society 136(1): 43–55.",
+     "lien": "https://doi.org/10.1577/t06-123.1",
+     "inaccessible": false
+    },
+    {
+     "cite": "Schmidt B., Kornijów R. 2025. Diel patterns of fish activity in the Vistula Lagoon’s littoral zone: integrating acoustic and net fishing methods. OCEANOLOGIA.",
+     "lien": "https://doi.org/10.5697/fobg2231",
+     "inaccessible": false
+    },
+    {
+     "cite": "Schmitt J.D., Hilling C.D., Orth D.J. 2021. Estimates of Food Consumption Rates for Invasive Blue Catfish. Transactions of the American Fisheries Society 150(4): 465–476.",
+     "lien": "https://doi.org/10.1002/tafs.10300",
+     "inaccessible": false
+    },
+    {
+     "cite": "Selz O.M., Seehausen O. 2023. A taxonomic revision of ten whitefish species from the lakes Lucerne, Sarnen, Sempach and Zug, Switzerland, with descriptions of seven new species (Teleostei, Coregonidae). ZooKeys 1144: 95–169.",
+     "lien": "https://doi.org/10.3897/zookeys.1144.67747",
+     "inaccessible": false
+    },
+    {
+     "cite": "Shaw S.L., Renik K.M., Sass G.G. 2021. Angler and environmental influences on walleye Sander vitreus and muskellunge Esox masquinongy angler catch in Escanaba Lake, Wisconsin 2003–2015. PLOS ONE 16(9): e0257882.",
+     "lien": "https://doi.org/10.1371/journal.pone.0257882",
+     "inaccessible": false
+    },
+    {
+     "cite": "Shimeno S., Shikata T. 1993. Effects of acclimation temperature and feeding rate on carbohydrate-metabolizing enzyme activity and lipid content of common carp. Nippon Suisan Gakkaishi 59: 653-659.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Shirakihara K. et al. 2001. Acoustic evaluation of the vertical distribution of dwarf ayu Plecoglossus altivelis altivelis in Lake Biwa. Fisheries Science 67(3): 430–435.",
+     "lien": "https://doi.org/10.1046/j.1444-2906.2001.00278.x",
+     "inaccessible": false
+    },
+    {
+     "cite": "Shoup D.E., Carlson R.E., Heath R.T. 2004. Diel Activity Levels of Centrarchid Fishes in a Small Ohio Lake. Transactions of the American Fisheries Society 133(5): 1264–1269.",
+     "lien": "https://doi.org/10.1577/t03-037.1",
+     "inaccessible": false
+    },
+    {
+     "cite": "Shuter B.J., Ridgway M.S. 2002. Bass in time and space: operational definitions of risk. American Fisheries Society Symposium 31: 235-249.",
+     "lien": "https://www.harkness.ca/PDFs/Contributions%202000s/Shuter%20Ridgway%202002%20Bass%20in%20Time%20and%20Space.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Skoog K. 2013. Brown trout spawning in the Straight River, Minnesota. Thesis. Bemidji State University.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Smith C. 2017. Bayesian inference supports the host selection hypothesis in explaining adaptive host specificity by European bitterling. Oecologia 183(2): 379–389.",
+     "lien": "https://doi.org/10.1007/s00442-016-3780-5",
+     "inaccessible": false
+    },
+    {
+     "cite": "Smith R. et al. 2026. Return migration to fresh water and overwintering locations used by sympatric anadromous populations of Arctic char (Salvelinus alpinus) and Dolly Varden (Salvelinus malma malma). Journal of Fish Biology 108(4): 1259–1275.",
+     "lien": "https://doi.org/10.1111/jfb.70307",
+     "inaccessible": false
+    },
+    {
+     "cite": "Sobchak P., Colborne S.F., Robinson B.W. 2026. Effects of spawning habitat on the performance of age-0 pumpkinseed sunfish (Lepomis gibbosus) ecotypes in a Canadian shield lake. Environmental Biology of Fishes 109(2).",
+     "lien": "https://doi.org/10.1007/s10641-026-01836-6",
+     "inaccessible": false
+    },
+    {
+     "cite": "Sokołowska E., Kulczykowska E. 2009. Environmental influence on maturation and dominance relationships in the three-spined stickleback (Gasterosteus aculeatus L.): temperature competes with photoperiod for primacy. Oceanological and Hydrobiological Studies 38(4): 31–48.",
+     "lien": "https://doi.org/10.2478/v10009-009-0042-4",
+     "inaccessible": false
+    },
+    {
+     "cite": "Solomon D.J., Lightfoot G.W. 2008. The thermal biology of brown trout and Atlantic salmon. Environment Agency Science Report (United Kingdom).",
+     "lien": "https://www.gov.uk/government/publications/the-thermal-biology-of-brown-trout-and-atlantic-salmon",
+     "inaccessible": false
+    },
+    {
+     "cite": "Specziár A. 2001. Napszakos aktivitás a Balatonban [Diel activity in Lake Balaton]. Hidrológiai Közlöny 81: 459.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Speers J.D. 2006. Environmental effects on walleye and sauger catch rates in the commercial gill-net fishery of Lake Winnipeg. Master's thesis. University of Manitoba.",
+     "lien": "http://hdl.handle.net/1993/260",
+     "inaccessible": false
+    },
+    {
+     "cite": "Stahl A. et al. 2026. Behavioural tactics across thermal gradients align with partial morphological divergence in brook charr. Journal of Animal Ecology 95(2): 359–376.",
+     "lien": "https://doi.org/10.1111/1365-2656.70195",
+     "inaccessible": false
+    },
+    {
+     "cite": "Stegens E. et al. 2024. Mark–recapture surveys affect nest site fidelity but not reproductive timing of male Smallmouth Bass. North American Journal of Fisheries Management 44(1): 132–144.",
+     "lien": "https://doi.org/10.1002/nafm.10964",
+     "inaccessible": false
+    },
+    {
+     "cite": "Stewart, Cossette & Somers 2025. Ice angling for northern pike with tip ups.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Studden B.M., Fernandes T., McMeans B. 2025. Ovivorous opportunities: predation events during nest guarding in a freshwater fish species. Ecology and Evolution 15(3): e70951.",
+     "lien": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11904092/",
+     "inaccessible": false
+    },
+    {
+     "cite": "Sweka J.A., Hartman K.J. 2001. Fall and winter brook trout prey selection and daily ration. Proceedings of the Annual Conference of the Southeastern Association of Fish and Wildlife Agencies 55: 8-22.",
+     "lien": "https://seafwa.org/sites/default/files/journal-articles/Sweka-8-22.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Swingle H.A. Temperature tolerance of the peacock bass and a pond test of its value as a piscivorous species. Proceedings of the Annual Conference of the Southeastern Association of Game and Fish Commissioners, Auburn University.",
+     "lien": "https://seafwa.org/sites/default/files/journal-articles/SWINGLE-297.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Sylvia A., Maahs B., Weber M.J. 2020. Influence of Largemouth Bass Behaviors, Angler Behaviors, and Environmental Conditions on Fishing Tournament Capture Success. Transactions of the American Fisheries Society 149(1): 93–107.",
+     "lien": "https://doi.org/10.1002/tafs.10216",
+     "inaccessible": false
+    },
+    {
+     "cite": "Szczepkowski M., Szczepkowska B., Krzywosz T. 2006. The impact of water temperature on selected rearing indices of juvenile whitefish (Coregonus lavaretus (L.)) in a recirculating system. Archives of Polish Fisheries 14(1): 95–104.",
+     "lien": "https://fal.infish.com.pl/index.php/FisheriesAndAquaticLife/article/view/186",
+     "inaccessible": false
+    },
+    {
+     "cite": "Szczyglińska A. 1987. Diet composition and daily feeding patterns of Rutilus rutilus (L.) in Włocławek Dam Reservoir in 1982-1984. Acta Ichthyologica et Piscatoria 17(2): 55–68.",
+     "lien": "https://doi.org/10.3750/aip1987.17.2.05",
+     "inaccessible": false
+    },
+    {
+     "cite": "Takami T., Kitano F., Nakano S. 1997. High Water Temperature Influences on Foraging Responses and Thermal Deaths of Dolly Varden Salvelinus malma and White-spotted Charr S. leucomaenis in a Laboratory. Fisheries science 63(1): 6–8.",
+     "lien": "https://doi.org/10.2331/fishsci.63.6",
+     "inaccessible": false
+    },
+    {
+     "cite": "Takase T., Sawazaki M., Anzai T. 2023. 秋川上流部におけるイワナの生息状況（2016年10月時点） [White-spotted char in the upper Aki River (as of October 2016)]. 東京都水産海洋研究報告 7: 17–26.",
+     "lien": "https://www.ifarc.metro.tokyo.lg.jp/survey/uploads/f873d574a1ec5a7fc9cb7bfb9b49a436.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Taskinen S. 2020. Muikun munien hautoutumisenaikainen lämpötila Etelä-Konnevedellä [Temperature of vendace eggs during incubation in southern Lake Konnevesi]. Master's thesis. University of Jyväskylä.",
+     "lien": "https://urn.fi/URN:NBN:fi:jyu-202003052293",
+     "inaccessible": false
+    },
+    {
+     "cite": "Tétard S. et al. 2025. Multi-year movements of potamodromous cyprinid species within a highly anthropized river assessed using RFID-equipped fishways. Limnologica 112: 126236.",
+     "lien": "https://doi.org/10.1016/j.limno.2025.126236",
+     "inaccessible": false
+    },
+    {
+     "cite": "Thiem J.D. et al. 2018. Abiotic drivers of activity in a large, free-ranging, freshwater teleost, Murray cod (Maccullochella peelii). PLOS ONE 13(6): e0198972.",
+     "lien": "https://doi.org/10.1371/journal.pone.0198972",
+     "inaccessible": false
+    },
+    {
+     "cite": "Tinghitella R.M., Stehle C., Boughman J.W. 2015. Females sample more males at high nesting densities, but ultimately obtain less attractive mates. BMC Evolutionary Biology 15(1).",
+     "lien": "https://doi.org/10.1186/s12862-015-0481-3",
+     "inaccessible": false
+    },
+    {
+     "cite": "Torcu Koç H., Erdoğan Z., Bulgen K. 2014. Observations on biological properties of the chub, Leuciscus cephalus and environment conditions in the Çaparlıpatlak Pond (Balikesir), Southern Marmara Region, Turkey. Biologija 60(3).",
+     "lien": "https://doi.org/10.6001/biologija.v60i3.2976",
+     "inaccessible": false
+    },
+    {
+     "cite": "Turunen, Tiainen, Olin & Vainikka 2026. Does survey angling CPUE reflect population density of northern pike in small boreal lakes? Fisheries Management and Ecology.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Šubjak J. 2013. Observations of food and feeding of angler-caught huchen, Hucho hucho (L.), in Slovak rivers in winter. Archives of Polish Fisheries 21(3).",
+     "lien": "https://doi.org/10.2478/aopf-2013-0021",
+     "inaccessible": false
+    },
+    {
+     "cite": "Van Someren V.D. 1950. Notes on brown trout in Kenya.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "VanderWeyst D. 2014. The effect of barometric pressure on feeding activity of yellow perch. Student research report (Aquatic Biology). Bemidji State University.",
+     "lien": "https://faculty.bemidjistate.edu/ahafs/wp-content/uploads/sites/2/2024/10/2014-VanderWeyst-D.-The-effect-of-barometric-pressure-on-feeding-activity-of-yellow-perch.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Vasquez 2024. Evaluating walleye thermal and optical habitat occupancy in northern Wisconsin lakes. Thesis.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Vejříková I. et al. 2016. Distribution of Herbivorous Fish Is Frozen by Low Temperature. Scientific Reports 6(1).",
+     "lien": "https://doi.org/10.1038/srep39600",
+     "inaccessible": false
+    },
+    {
+     "cite": "Versteeg E.J. et al. 2021. Seasonal variation of behavior and brain size in a freshwater fish. Ecology and Evolution 11(21): 14950–14959.",
+     "lien": "https://doi.org/10.1002/ece3.8179",
+     "inaccessible": false
+    },
+    {
+     "cite": "Webb J.H., McLay H.A. 1996. Variation in the time of spawning of Atlantic salmon (Salmo salar) and its relationship to temperature in the Aberdeenshire Dee, Scotland. Canadian Journal of Fisheries and Aquatic Sciences 53(12): 2739–2744.",
+     "lien": "https://doi.org/10.1139/f96-240",
+     "inaccessible": false
+    },
+    {
+     "cite": "Wedekind C., Küng C. 2010. Shift of Spawning Season and Effects of Climate Warming on Developmental Stages of a Grayling (Salmonidae). Conservation Biology 24(5): 1418–1423.",
+     "lien": "https://doi.org/10.1111/j.1523-1739.2010.01534.x",
+     "inaccessible": false
+    },
+    {
+     "cite": "Weidenborner H., Janecek J. 2018. Burbot activity in relation to light penetration on Lake Bemidji, MN. Student report. Aquatic Biology Program, Bemidji State University.",
+     "lien": "https://faculty.bemidjistate.edu/ahafs/wp-content/uploads/sites/2/2024/10/2018-Weidenborner-H.-and-J.-Janecek.-Burbot-activity-in-relation-to-light-penetration-on-Lake-Bemidji-MN.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Weithman A.S., Anderson R.O. 1976. Angling vulnerability of Esocidae. Proceedings of the Annual Conference SEAFWA 30: 99-102.",
+     "lien": "https://seafwa.org/sites/default/files/journal-articles/WEITHMAN-99.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Westrelin S. et al. 2022. Habitat partitioning among three predatory fish in a temperate reservoir. Ecology of Freshwater Fish 31(1): 129–142.",
+     "lien": "https://doi.org/10.1111/eff.12619",
+     "inaccessible": false
+    },
+    {
+     "cite": "Whitesel T.A., Sankovich P.M. 2025. Climate Projections and Pacific Lamprey Conservation: Evidence That Larvae in Natural Conditions May Be Resilient to Climate Warming. Biology 14(1): 74.",
+     "lien": "https://doi.org/10.3390/biology14010074",
+     "inaccessible": false
+    },
+    {
+     "cite": "Wilson T.M. et al. 2025. Reproductive biology of invasive grass carp (Ctenopharyngodon idella) in two North American systems. Journal of Fish Biology 107(1): 101–115.",
+     "lien": "https://doi.org/10.1111/jfb.70003",
+     "inaccessible": false
+    },
+    {
+     "cite": "Winemiller K.O. 2001. Ecology of peacock cichlids (Cichla spp.) in Venezuela. Journal of Aquariculture and Aquatic Sciences 9: 93-112.",
+     "lien": "https://aquaticecology.tamu.edu/wp-content/uploads/sites/3/2012/07/Ecology-peacockJAAS-01.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Wiśniewolski W. 1988. Fecundity of catfish (Silurus glanis L.) from the rivers Vistula and Bug. Acta Ichthyologica et Piscatoria 18(1): 25–34.",
+     "lien": "https://doi.org/10.3750/aip1988.18.1.03",
+     "inaccessible": false
+    },
+    {
+     "cite": "Witkowski A. 1988. The spawning run of the huchen Hucho hucho (L.) and its analysis. Acta Ichthyologica et Piscatoria 18(2): 23–31.",
+     "lien": "https://doi.org/10.3750/aip1988.18.2.03",
+     "inaccessible": false
+    },
+    {
+     "cite": "Wolf P.H. et al. 2026. Activity and metabolic rate of free-swimming smallmouth bass (Micropterus dolomieu) in large, interconnected ecosystems. Animal Biotelemetry 14(1).",
+     "lien": "https://doi.org/10.1186/s40317-026-00455-3",
+     "inaccessible": false
+    },
+    {
+     "cite": "Wurtz-Arlet J. 1950. Quelques observations sur la biologie de la vandoise (Leuciscus leuciscus, L.). Bulletin Français de Pisciculture: 14–18.",
+     "lien": "https://doi.org/10.1051/kmae:1950006",
+     "inaccessible": false
+    },
+    {
+     "cite": "Xu M. et al. 2019. Regional analysis of lake and reservoir water quality with multispectral satellite remote sensing images. Engineer Research and Development Center (U.S.).",
+     "lien": "https://doi.org/10.21079/11681/34933",
+     "inaccessible": false
+    },
+    {
+     "cite": "Yamamoto S., Fujii Y., Murata M. 2003. Developmental changes in diurnal feeding activity and daily food consumption in ayu, Plecoglossus altivelis larvae. Suisanzoshoku 51(1): 73-80.",
+     "lien": "https://doi.org/10.11233/aquaculturesci1953.51.73",
+     "inaccessible": false
+    },
+    {
+     "cite": "Yeates‐Burghart Q.S. et al. 2009. Latitudinal variation in photoperiodic response of the three‐spined sticklebackGasterosteus aculeatusin western North America. Journal of Fish Biology 75(8): 2075–2081.",
+     "lien": "https://doi.org/10.1111/j.1095-8649.2009.02418.x",
+     "inaccessible": false
+    },
+    {
+     "cite": "Yonago T., Kawakami T., Kasai A. 2024. Linkage between spatiotemporal distribution of environmental DNA and phenological activity in an amphidromous fish, ayu Plecoglossus altivelis altivelis, in a river located in its northernmost distributional area. Journal of Fish Biology 104(5): 1468–1482.",
+     "lien": "https://doi.org/10.1111/jfb.15687",
+     "inaccessible": false
+    },
+    {
+     "cite": "Young M.K. 1999. Summer diel activity and movement of adult brown trout in high‐elevation streams in Wyoming, U.S.A. Journal of Fish Biology 54(1): 181–189.",
+     "lien": "https://doi.org/10.1111/j.1095-8649.1999.tb00621.x",
+     "inaccessible": false
+    },
+    {
+     "cite": "Zapletal T. et al. 2014. The food of roach, Rutilus rutilus (Actinopterygii: Cypriniformes: Cyprinidae), in a biomanipulated water supply reservoir. Acta Ichthyologica et Piscatoria 44(1): 15–22.",
+     "lien": "https://doi.org/10.3750/aip2014.44.1.03",
+     "inaccessible": false
+    },
+    {
+     "cite": "Zerunian S., Valentini L., Gibertini G. 1986. Growth and reproduction of rudd and red‐eye roach (Pisces, Cyprinidae) in Lake Bracciano. Bollettino di zoologia 53(1): 91–95.",
+     "lien": "https://doi.org/10.1080/11250008609355489",
+     "inaccessible": false
+    },
+    {
+     "cite": "Zhai C. et al. 2025. Combined Impacts of Acute Heat Stress on the Histology, Antioxidant Activity, Immunity, and Intestinal Microbiota of Wild Female Burbot (Lota Lota) in Winter: New Insights into Heat Sensitivity in Extremely Hardy Fish. Antioxidants 14(8): 947.",
+     "lien": "https://doi.org/10.3390/antiox14080947",
+     "inaccessible": false
+    },
+    {
+     "cite": "Zięba G. et al. 2018. Parental care compromises feeding in the pumpkinseed (Lepomis gibbosus). The Science of Nature 105(3-4).",
+     "lien": "https://doi.org/10.1007/s00114-018-1554-0",
+     "inaccessible": false
+    },
+    {
+     "cite": "Zolderdo A.J. et al. 2016. Stress, nutrition and parental care in a teleost fish: Exploring mechanisms with supplemental feeding and cortisol manipulation. Journal of Experimental Biology.",
+     "lien": "https://doi.org/10.1242/jeb.135798",
+     "inaccessible": false
+    },
+    {
+     "cite": "Zweiacker P.L., Summerfelt R.C. 1973. Seasonal variation in food and diel periodicity in feeding of northern largemouth bass, Micropterus salmoides (Lacépède), in an Oklahoma reservoir. Proceedings of the Annual Conference of the Southeastern Association of Game and Fish Commissioners 27: 579-591.",
+     "lien": "https://seafwa.org/sites/default/files/journal-articles/ZWEIACKER-579.pdf",
+     "inaccessible": false
+    }
+   ]
+  },
+  {
+   "titre": "Reference books and fact sheets",
+   "items": [
+    {
+     "cite": "Alaska Department of Fish and Game. Arctic char (Salvelinus alpinus). Species fact sheet.",
+     "lien": "https://www.adfg.alaska.gov/index.cfm?adfg=arcticchar.main",
+     "inaccessible": false
+    },
+    {
+     "cite": "American Meteorological Society. Glossary of Meteorology.",
+     "lien": "https://glossary.ametsoc.org/wiki/civil-twilight/",
+     "inaccessible": false
+    },
+    {
+     "cite": "Animal Diversity Web. Lepomis gibbosus. Species fact sheet.",
+     "lien": "https://animaldiversity.org/accounts/Lepomis_gibbosus/",
+     "inaccessible": false
+    },
+    {
+     "cite": "Animal Diversity Web, Lepomis macrochirus. Database. Animal Diversity Web.",
+     "lien": "https://animaldiversity.org/accounts/Lepomis_macrochirus/",
+     "inaccessible": false
+    },
+    {
+     "cite": "Animal Diversity Web, Pomoxis nigromaculatus. Animal Diversity Web.",
+     "lien": "https://animaldiversity.org/accounts/Pomoxis_nigromaculatus/",
+     "inaccessible": false
+    },
+    {
+     "cite": "Backiel T., Zawisza J. 1968. Synopsis of biological data on the bream Abramis brama (Linnaeus, 1758). FAO Fisheries Synopsis No. 36, Rome, FAO.",
+     "lien": "https://www.fao.org/3/a-69608e.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Bash J., Berman C., Bolton S. 2001. Effects of turbidity and suspended solids on salmonids. WSDOT 526.1.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Bradbury C., Roberge M.M., Minns C.K. 1999. Life history characteristics of freshwater fishes occurring in Newfoundland and Labrador, with major emphasis on lake habitat requirements. Canadian Manuscript Report of Fisheries and Aquatic Sciences 2485.",
+     "lien": "https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/235358.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Breitenstein M., et al. 2017. Inventar Laichgebiete Äsche, Nase, Barbe, Forelle, Kanton Aargau [Inventory of grayling, nase, barbel and trout spawning grounds, canton of Aargau]. WFN – Wasser Fisch Natur AG, for the BVU Department of the Canton of Aargau, October 2017.",
+     "lien": "https://www.ag.ch/media/kanton-aargau/bvu/umwelt-natur/fischerei/bewirtschaftung-aufsicht/wfn-inventar-laichgebiete-aenabafo-kanton-ag-171018-klein.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Bruijs M.C.M., Durif C.M.F. 2009. Silver Eel Migration and Behaviour. In: Spawning Migration of the European Eel, Springer Netherlands, pp. 65–95.",
+     "lien": "https://doi.org/10.1007/978-1-4020-9095-0_4",
+     "inaccessible": false
+    },
+    {
+     "cite": "Caffrey J.M., Hayden B., Walsh T. 2007. Dace (Leuciscus leuciscus L.): an invasive fish species in Ireland. Irish Freshwater Fisheries Ecology and Management Series No. 5, Central Fisheries Board, Dublin.",
+     "lien": "https://www.fisheriesireland.ie/sites/default/files/migrated/docman/iffemdace.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Cooke S.J. et al. 2022. The movement ecology of fishes. Journal of Fish Biology 101(4): 756–779.",
+     "lien": "https://doi.org/10.1111/jfb.15153",
+     "inaccessible": false
+    },
+    {
+     "cite": "Cucherousset J. et al. 2018. Ecology, behaviour and management of the European catfish. Reviews in Fish Biology and Fisheries 28(1): 177–190.",
+     "lien": "https://doi.org/10.1007/s11160-017-9507-9",
+     "inaccessible": false
+    },
+    {
+     "cite": "Davis J.T., Lock J.T. 1997. Largemouth Bass: Biology and Life History. Southern Regional Aquaculture Center, publication n° 200.",
+     "lien": "https://www.srac.msstate.edu/pdfs/Fact%20Sheets/200%20Largemouth%20Bass-%20Biology%20and%20Life%20History.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Diana J.S., Höök T.O. 2023. Biology and Ecology of Fishes, 3e éd.",
+     "lien": "https://www.wiley-vch.de/en/areas-interest/natural-sciences/biology-and-ecology-of-fishes-978-1-119-50577-8",
+     "inaccessible": false
+    },
+    {
+     "cite": "Diana J.S., Höök T.O. 2023. Biology and Ecology of Fishes, 3e édition. Wiley-Blackwell.",
+     "lien": "https://www.wiley-vch.de/en/areas-interest/natural-sciences/biology-and-ecology-of-fishes-978-1-119-50577-8",
+     "inaccessible": false
+    },
+    {
+     "cite": "Ecogea. Fiche frayère, espèce de la liste 1 : Ombre commun, Thymallus thymallus L., 1758 [Spawning-ground sheet, list 1 species: grayling, Thymallus thymallus L., 1758].",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Edwards E.A., Twomey K.A. 1982. Habitat suitability index models: common carp. US Fish and Wildlife Service FWS/OBS-82/10.12.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Environment Agency (Angleterre) 2018. Coarse fishing close season on English rivers, Appendix 3d: Grayling (Thymallus thymallus), feeding and spawning behaviour in the context of the close season debate. Literature review. Environment Agency (England).",
+     "lien": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/770798/Appendix_3d_Review_of_available_literature_-_grayling.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Environment Agency (Angleterre) 2019. Coarse fish close season on rivers. Public consultation report.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Environment Agency (UK) 2018. Coarse fishing close season on English rivers, Appendix 3b: Dace (Leuciscus leuciscus) feeding and spawning behaviour, a literature review. Literature review.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "État de Fribourg, Service des forêts et de la nature. Corégone. Species fact sheet, aquatic fauna.",
+     "lien": "https://www.fr.ch/energie-agriculture-et-environnement/faune-aquatique-et-faune-terrestre/coregone",
+     "inaccessible": false
+    },
+    {
+     "cite": "Evans D.H., Claiborne J.B., Currie S. (eds) 2013. The Physiology of Fishes. CRC Press.",
+     "lien": "https://doi.org/10.1201/b16110",
+     "inaccessible": false
+    },
+    {
+     "cite": "FAO 1966. Synopsis of biological data on Hucho hucho (Linnaeus, 1758). FAO Fisheries Synopsis (FRm/S22).",
+     "lien": "https://www.fao.org/4/05335e/05335e.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "FAO. Feeding table for common carp.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "FAO. Guidelines for stocking coregonids.",
+     "lien": "https://www.fao.org/4/v5344e/V5344E03.htm",
+     "inaccessible": false
+    },
+    {
+     "cite": "FishBase. Barbus barbus, Barbel.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "FishBase. Barbus meridionalis, Mediterranean barbel.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "FishBase, Silurus glanis, Wels catfish. FishBase.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "FRDC 2020. Status of Australian Fish Stocks 2020. Golden Perch (Macquaria ambigua). Stock report. fish.gov.au, report 334.",
+     "lien": "https://fish.gov.au/report/334-Golden-Perch-2020?jurisdictionId=5",
+     "inaccessible": false
+    },
+    {
+     "cite": "Freyhof J., Yoğurtçuoğlu B., Jouladeh-Roudbar A., Kaya C. 2025. Leucaspius delineatus. Species fact sheet. Freshwater Fishes of Europe / Zenodo.",
+     "lien": "https://doi.org/10.5281/zenodo.17820397",
+     "inaccessible": false
+    },
+    {
+     "cite": "Freyhof J., Yoğurtçuoğlu B., Jouladeh-Roudbar A., Kaya C. 2025. Leuciscus aspius. In: Handbook of Freshwater Fishes of West Asia, pp. 348–349.",
+     "lien": "https://doi.org/10.5281/zenodo.17820402",
+     "inaccessible": false
+    },
+    {
+     "cite": "Froese R., Pauly D. (eds). FishBase: Anguilla anguilla, European eel. FishBase.",
+     "lien": "https://fishbase.se/summary/35",
+     "inaccessible": false
+    },
+    {
+     "cite": "Froese R., Pauly D. (eds). FishBase, Blicca bjoerkna (Linnaeus, 1758), White bream. Database. FishBase.",
+     "lien": "https://www.fishbase.se/summary/Blicca-bjoerkna.html",
+     "inaccessible": false
+    },
+    {
+     "cite": "Froese R., Pauly D. (eds). FishBase: Cichla ocellaris, peacock cichlid. FishBase.",
+     "lien": "https://fishbase.se/summary/457",
+     "inaccessible": false
+    },
+    {
+     "cite": "Froese R., Pauly D. (eds). FishBase: Ctenopharyngodon idella (Valenciennes, 1844). Summary fact sheet. FishBase.",
+     "lien": "https://www.fishbase.se/summary/Ctenopharyngodon-idella.html",
+     "inaccessible": false
+    },
+    {
+     "cite": "Froese R., Pauly D. (eds). FishBase: Lampetra fluviatilis, European river lamprey. FishBase.",
+     "lien": "https://fishbase.se/summary/Lampetra-fluviatilis.html",
+     "inaccessible": false
+    },
+    {
+     "cite": "Froese R., Pauly D. (eds). FishBase, Lepomis macrochirus. Database. FishBase.",
+     "lien": "https://www.fishbase.se/summary/Lepomis-macrochirus.html",
+     "inaccessible": false
+    },
+    {
+     "cite": "Froese R., Pauly D. (eds). FishBase, Phoxinus phoxinus (Linnaeus, 1758). FishBase.",
+     "lien": "https://fishbase.se/summary/4661",
+     "inaccessible": false
+    },
+    {
+     "cite": "Froese R., Pauly D. (eds). FishBase, Pomoxis nigromaculatus. FishBase.",
+     "lien": "https://www.fishbase.se/summary/Pomoxis-nigromaculatus.html",
+     "inaccessible": false
+    },
+    {
+     "cite": "Froese R., Pauly D. (eds). FishBase, Rhodeus amarus (Bloch, 1782). Database. FishBase.",
+     "lien": "https://www.fishbase.se/summary/Rhodeus-amarus.html",
+     "inaccessible": false
+    },
+    {
+     "cite": "GIOŚ. Bitterling, Rhodeus amarus. Monitoring fact sheet. GIOŚ (Chief Inspectorate for Environmental Protection, Poland).",
+     "lien": "https://morskiesiedliska.gios.gov.pl/en/program/fish-species-monitoring/surface-monitoring/96-bitterling?format=pdf&tmpl=component",
+     "inaccessible": false
+    },
+    {
+     "cite": "Giri K. 2017. Survival and life history differentiation in sympatric European grayling populations in Lesjaskogsvatnet. Master's thesis. Norwegian University of Life Sciences (NMBU).",
+     "lien": "https://static02.nmbu.no/mina/studier/moppgaver/2017-Giri.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Gobio gobio, Gudgeon. FishBase.",
+     "lien": "https://www.fishbase.se/summary/Gobio-gobio.html",
+     "inaccessible": false
+    },
+    {
+     "cite": "Hasnain S.S., Minns C.K., Shuter B.J. 2010. Key ecological temperature metrics for Canadian freshwater fishes. Climate Change Research Report CCRR-17, Ontario MNR.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Hölker F., Thiel R. 1998. Biology of ruffe (Gymnocephalus cernuus (L.)) — a review of selected aspects from European literature. J. Great Lakes Res. 24(2): 186–204.",
+     "lien": "https://www.reabic.net/publ/Holker_Thiel_1998.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Holopainen I.J., Tonn W.M., Paszkowski C.A. 1997. Tales of two fish: the dichotomous biology of crucian carp (Carassius carassius (L.)) in northern Europe. Ann. Zool. Fennici 34: 1-22.",
+     "lien": "https://era.library.ualberta.ca/items/90a9d71c-1aeb-4fa9-887a-effd3ca1f605",
+     "inaccessible": false
+    },
+    {
+     "cite": "Iowa Department of Natural Resources. Catfish Fishing Tips. Information page.",
+     "lien": "https://www.iowadnr.gov/Fishing/Catfish-Fishing-Tips",
+     "inaccessible": false
+    },
+    {
+     "cite": "Jones L.A., Mandrak N.E., Cudmore B. 2016. Updated (2003-2015) biological synopsis of Grass Carp (Ctenopharyngodon idella). DFO Can. Sci. Advis. Sec. Res. Doc. 2016/101.",
+     "lien": "https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/40599590.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Jordan C., Backe N., Wright M.C., Tovey C.P. 2009. Biological synopsis of pumpkinseed (Lepomis gibbosus). Canadian Manuscript Report of Fisheries and Aquatic Sciences 2886.",
+     "lien": "https://waves-vagues.dfo-mpo.gc.ca/Library/337845.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Kell G.S. 1975. Density, thermal expansivity, and compressibility of liquid water from 0° to 150 °C: correlations and tables for atmospheric pressure and saturation reviewed and expressed on 1968 temperature scale. Journal of Chemical & Engineering Data 20(1): 97–105.",
+     "lien": "https://doi.org/10.1021/je60064a005",
+     "inaccessible": false
+    },
+    {
+     "cite": "Knipovich N.M. 1897. Налим [Burbot]. Энциклопедический словарь Брокгауза и Ефрона, t. XXa.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Kováč V. 1998. Biology of Eurasian Ruffe from Slovakia and Adjacent Central European Countries. Journal of Great Lakes Research 24(2): 205–216.",
+     "lien": "https://doi.org/10.1016/s0380-1330(98)70813-5",
+     "inaccessible": false
+    },
+    {
+     "cite": "Küttel S., Peter A., Wüest A. 2002. Temperaturpräferenzen und -limiten von Fischarten Schweizerischer Fliessgewässer [Temperature preferences and limits of fish species in Swiss rivers and streams]. Rhône-Revitalisierung, Publikation 1, Eawag, Kastanienbaum.",
+     "lien": "http://www.dora.lib4ri.ch/eawag/dload/eawag:14743/PDF/view",
+     "inaccessible": false
+    },
+    {
+     "cite": "Leucaspius delineatus. Species fact sheet. FishBase.",
+     "lien": "https://www.fishbase.se/summary/Leucaspius-delineatus",
+     "inaccessible": false
+    },
+    {
+     "cite": "Mackey T., Hasler C.T., Enders E.C. 2019. Summary of Temperature Metrics for Aquatic Invasive Fish Species in the Prairie Region. Can. Tech. Rep. Fish. Aquat. Sci. 3308.",
+     "lien": "https://waves-vagues.dfo-mpo.gc.ca/Library/40789214.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Macquaria ambigua, Golden perch. FishBase.",
+     "lien": "https://www.fishbase.se/summary/Macquaria-ambigua.html",
+     "inaccessible": false
+    },
+    {
+     "cite": "Maitland P.S. 2003. Ecology of the River, Brook and Sea Lamprey. Conserving Natura 2000 Rivers Ecology Series No. 5. English Nature, Peterborough.",
+     "lien": "https://publications.naturalengland.org.uk/file/118013",
+     "inaccessible": false
+    },
+    {
+     "cite": "Mehner T. 2012. Diel vertical migration of freshwater fishes – proximate triggers, ultimate causes and research perspectives. Freshwater Biology 57(7): 1342–1359.",
+     "lien": "https://doi.org/10.1111/j.1365-2427.2012.02811.x",
+     "inaccessible": false
+    },
+    {
+     "cite": "Micropterus dolomieu. Animal Diversity Web, University of Michigan Museum of Zoology.",
+     "lien": "https://animaldiversity.org/accounts/Micropterus_dolomieu/",
+     "inaccessible": false
+    },
+    {
+     "cite": "Ministry of the Environment, Japan 2005. 資料3 主な魚介類の淡水域における水域区分の分類及び生息に関する情報について（案） [Document 3: classification of freshwater zones and habitats of the main fish and shellfish (draft)].",
+     "lien": "https://www.env.go.jp/council/content/i_07/900428219.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Missouri Department of Conservation. Channel Catfish (Ictalurus punctatus), Field Guide. Field guide.",
+     "lien": "https://mdc.mo.gov/discover-nature/field-guide/channel-catfish",
+     "inaccessible": false
+    },
+    {
+     "cite": "Missouri Department of Conservation. Field Guide, Black crappie.",
+     "lien": "https://mdc.mo.gov/discover-nature/field-guide/black-crappie",
+     "inaccessible": false
+    },
+    {
+     "cite": "Missouri Department of Conservation. Smallmouth bass (Micropterus dolomieu). Species fact sheet.",
+     "lien": "https://mdc.mo.gov/species/smallmouth-bass",
+     "inaccessible": false
+    },
+    {
+     "cite": "MNHN, INPN. Fiche d’information sur les espèces aquatiques protégées : Lamproie de rivière, Lampetra fluviatilis [Information sheet on protected aquatic species: river lamprey, Lampetra fluviatilis].",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Monitoring of ecosystem responses to the delivery of environmental water in the lower Goulburn River and Broken Creek in 2012-13.",
+     "lien": "https://www.dcceew.gov.au/sites/default/files/documents/ecosystem-response-monitoring-goulburn-broken-2012-13.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Murray–Darling Basin Authority. Fish fact sheet: Golden perch (Macquaria ambigua ambigua). Species fact sheet.",
+     "lien": "https://mdb.fish/fish-fact-sheets/golden-perch",
+     "inaccessible": false
+    },
+    {
+     "cite": "Murray–Darling Basin Authority. Fish fact sheet: Murray cod (Maccullochella peelii). Species fact sheet.",
+     "lien": "https://mdb.fish/fish-fact-sheets/murray-cod",
+     "inaccessible": false
+    },
+    {
+     "cite": "Native Fish Australia. Golden perch (Macquaria ambigua). Species fact sheet.",
+     "lien": "https://www.nativefish.asn.au/home/page/Golden-Perch",
+     "inaccessible": false
+    },
+    {
+     "cite": "Native Fish Australia. Murray cod (Maccullochella peelii). Species fact sheet.",
+     "lien": "https://www.nativefish.asn.au/home/page/Murray-Cod",
+     "inaccessible": false
+    },
+    {
+     "cite": "Neuswanger D.J., Wolter M., Griffin J., Hansen J. et al. 2015. A Synoptic Review of the Ecology and Management of Bluegill Sunfish (Lepomis macrochirus) with Implications for Fishery Management in Wisconsin. Wisconsin DNR.",
+     "lien": "https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/Pubs_BluegillLiteratureReviewFinal.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Nevada Division of Environmental Protection 2015. DRAFT Rainbow Trout (Oncorhynchus mykiss) Thermal Tolerance Analyses, Juvenile and Adult, Summer. Nevada Division of Environmental Protection, December 2015.",
+     "lien": "https://www.ndep.nv.gov/uploads/water-wqs-docs/RainbowTTA.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "NLWKN (Niedersächsischer Landesbetrieb für Wasserwirtschaft, Küsten- und Naturschutz) 2011. Vollzugshinweise zum Schutz von Fischarten in Niedersachsen: Quappe, Aalrutte (Lota lota) [Implementation guidance for the protection of fish species in Lower Saxony: burbot (Lota lota)]. NLWKN, Hannover.",
+     "lien": "https://nlwkn.niedersachsen.de/download/50799",
+     "inaccessible": false
+    },
+    {
+     "cite": "NMFS/USFWS 2006. Status Review for Anadromous Atlantic Salmon (Salmo salar) in the United States.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "NOAA Fisheries / USFWS 2006. Status Review for Anadromous Atlantic Salmon (Salmo salar) in the United States.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Observatoire des Poissons du Seine-Normandie (OPSN / UFBSN). Barbeau fluviatile. Species fact sheet.",
+     "lien": "https://www.observatoire-poissons-seine-normandie.fr/poissons/barbeau/",
+     "inaccessible": false
+    },
+    {
+     "cite": "Observatoire des Poissons du Seine-Normandie (OPSN / UFBSN). Goujon. Species fact sheet.",
+     "lien": "https://www.observatoire-poissons-seine-normandie.fr/poissons/goujon/",
+     "inaccessible": false
+    },
+    {
+     "cite": "Observatoire des poissons migrateurs de Bretagne. Biologie du saumon atlantique.",
+     "lien": "https://observatoire-poissons-migrateurs-bretagne.fr/content_page/item/596-biologie-du-saumon-atlantique",
+     "inaccessible": false
+    },
+    {
+     "cite": "Ogle D.H. 1998. A Synopsis of the Biology and Life History of Ruffe. Journal of Great Lakes Research 24(2): 170–185.",
+     "lien": "https://doi.org/10.1016/s0380-1330(98)70811-1",
+     "inaccessible": false
+    },
+    {
+     "cite": "Open-Meteo. [Forecast API documentation].",
+     "lien": "https://open-meteo.com/en/docs",
+     "inaccessible": false
+    },
+    {
+     "cite": "Ovidio M. et al. 2026. Ecology, threats, and conservation of the spirlin Alburnoides bipunctatus (Bloch, 1782). Knowledge & Management of Aquatic Ecosystems: 7.",
+     "lien": "https://doi.org/10.1051/kmae/2025033",
+     "inaccessible": false
+    },
+    {
+     "cite": "Reebs S.G. 2002. Plasticity of diel and circadian activity rhythms in fishes. Reviews in Fish Biology and Fisheries 12(4): 349–371.",
+     "lien": "https://doi.org/10.1023/a:1025371804611",
+     "inaccessible": false
+    },
+    {
+     "cite": "Sabaneev L.P. 1875. Жизнь и ловля пресноводных рыб [Life and fishing of freshwater fishes].",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Save the Blue Heart of Europe / EuroNatur / Riverwatch 2015. The Huchen Hucho hucho in the Balkan region. Study.",
+     "lien": "https://balkanrivers.net/sites/default/files/Huchen_Study_2015.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Smith B.B. 2005. The state of the art: a synopsis of information on common carp in Australia. SARDI Aquatic Sciences.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Souchon Y., Tissot L. 2012. Synthesis of thermal tolerances of the common freshwater fish species in large Western Europe rivers. Knowledge and Management of Aquatic Ecosystems: 03.",
+     "lien": "https://doi.org/10.1051/kmae/2012008",
+     "inaccessible": false
+    },
+    {
+     "cite": "South Carolina Department of Natural Resources. Black crappie (Pomoxis nigromaculatus). Species fact sheet.",
+     "lien": "https://dnr.sc.gov/fish/species/blackcrappie.html",
+     "inaccessible": false
+    },
+    {
+     "cite": "Ståhlberg S., Svanberg I. 2012. Catching Basking Ide, Leuciscus idus (L.), in the Baltic Sea: Fishing and Local Knowledge in the Finnish and Swedish Archipelagos. Journal of Northern Studies 5(2): 87–104.",
+     "lien": "https://doi.org/10.36368/jns.v5i2.677",
+     "inaccessible": false
+    },
+    {
+     "cite": "Stepien C.A., Haponski A.E. 2015. Taxonomy, Distribution, and Evolution of the Percidae. In: Biology and Culture of Percid Fishes, Springer Netherlands, pp. 3–60.",
+     "lien": "https://doi.org/10.1007/978-94-017-7227-3_1",
+     "inaccessible": false
+    },
+    {
+     "cite": "Texas Parks and Wildlife Department. Largemouth Bass (Micropterus salmoides). Species page.",
+     "lien": "https://tpwd.texas.gov/huntwild/wild/species/lmb/",
+     "inaccessible": false
+    },
+    {
+     "cite": "Thorpe J. 1977. Synopsis of biological data on the perch Perca fluviatilis Linnaeus 1758 and Perca flavescens Mitchill 1814. FAO Fisheries Synopsis 113.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "U.S. Fish and Wildlife Service 2018. Crucian Carp (Carassius carassius) Ecological Risk Screening Summary.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "U.S. Fish and Wildlife Service 2020. Grass Carp (Ctenopharyngodon idella), diploid. Ecological Risk Screening Summary.",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "U.S. Fish and Wildlife Service. Ecological Risk Screening Summary: Asp (Leuciscus aspius).",
+     "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "U.S. Fish & Wildlife Service 2014. Bleak (Alburnus alburnus) Ecological Risk Screening Summary. U.S. Fish & Wildlife Service, July 2014, revised May 2019.",
+     "lien": "https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Bleak.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "U.S. Fish & Wildlife Service. Ecological Risk Screening Summary, Eurasian Minnow (Phoxinus phoxinus).",
+     "lien": "https://www.fws.gov/sites/default/files/documents/Ecological-Risk-Screening-Summary-Eurasian-Minnow.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Urabe K. 2020. 令和２年度：高温耐性サクラマス創出の試み～高水温で生きられるスモルト幼魚の作出を目指して～ [Fiscal year 2020: an attempt to breed heat-tolerant masu salmon, aiming at smolts able to live in warm water]. Toyama Prefectural Fisheries Research Institute.",
+     "lien": "https://taffrc.pref.toyama.jp/nsgc/suisan/blog/kankoubutu/%e4%bb%a4%e5%92%8c%ef%bc%92%e5%b9%b4%e5%ba%a6%ef%bc%9a%e9%ab%98%e6%b8%a9%e8%80%90%e6%80%a7%e3%82%b5%e3%82%af%e3%83%a9%e3%83%9e%e3%82%b9%e5%89%b5%e5%87%ba%e3%81%ae%e8%a9%a6%e3%81%bf%ef%bd%9e%e9%ab%98/",
+     "inaccessible": false
+    },
+    {
+     "cite": "US EPA Region 10 2001. Salmonid Behavior and Water Temperature (Issue Paper 1).",
+     "lien": "https://www.epa.gov/sites/default/files/2018-01/documents/r10-water-quality-temperature-issue-paper1-2001.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "USGS Nonindigenous Aquatic Species. Channa argus fact sheet. Fact sheet.",
+     "lien": "https://nas.er.usgs.gov/queries/factsheet.aspx?speciesid=2265",
+     "inaccessible": false
+    },
+    {
+     "cite": "USGS Nonindigenous Aquatic Species. Cichla ocellaris fact sheet. Species fact sheet. USGS Nonindigenous Aquatic Species database.",
+     "lien": "https://nas.er.usgs.gov/queries/factsheet.aspx?speciesid=437",
+     "inaccessible": false
+    },
+    {
+     "cite": "Warren M. 2020. Freshwater Fishes of North America. Johns Hopkins University Press.",
+     "lien": "https://doi.org/10.1353/book.74111",
+     "inaccessible": false
+    },
+    {
+     "cite": "Wetzel R.G. 2001. Limnology. 3rd ed.",
+     "lien": "https://www.sciencedirect.com/book/monograph/9780127447605/limnology",
+     "inaccessible": false
+    },
+    {
+     "cite": "Wisconsin Department of Natural Resources. Smallmouth bass. Species page. Fishes of Wisconsin.",
+     "lien": "https://dnr.wisconsin.gov/topic/fishing/species/smbass.html",
+     "inaccessible": false
+    },
+    {
+     "cite": "Wismer D.A., Christie A.E. 1987. Temperature relationships of Great Lakes fishes: a data compilation. Great Lakes Fishery Commission Special Publication 87-3.",
+     "lien": "https://www.glfc.org/pubs/SpecialPubs/Sp87_3.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Wootton R.J., Smith C. 2014. Reproductive Biology of Teleost Fishes. Wiley.",
+     "lien": "https://doi.org/10.1002/9781118891360",
+     "inaccessible": false
+    },
+    {
+     "cite": "Yamaguchi Prefecture 2012. 栽培てびき（改訂版） [Fish rearing handbook (revised edition)].",
+     "lien": "https://www.pref.yamaguchi.lg.jp/uploaded/attachment/59679.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "ヤマメ [Yamame (cherry salmon)]. Species fact sheet. Shimane Prefecture Fisheries Technology Center.",
+     "lien": "https://www.pref.shimane.lg.jp/industry/suisan/shinkou/kawa_mizuumi/seibutu/yamame.html",
+     "inaccessible": false
+    },
+    {
+     "cite": "Yamamoto S., Kawanobe M. 2006. 千曲川上流域における河畔植生別の水温実態 [Water temperatures by riverside vegetation in the upper Chikuma River]. 長野県水産試験場研究報告 8: 8–10.",
+     "lien": "https://www.pref.nagano.lg.jp/suisan/jigyokenkyu/documents/08b.pdf",
+     "inaccessible": false
+    }
+   ]
+  },
+  {
+   "titre": "Measurement series",
+   "items": [
+    {
+     "cite": "Agence de l’eau Rhône Méditerranée Corse 2013. Étude thermique du Rhône, phase 4, lot 3d. Analyse du rôle du débit et de la température sur le succès de reproduction des espèces de Cyprinidés [Thermal study of the Rhône, phase 4, lot 3d. Role of flow and temperature in the spawning success of cyprinid species]. Report.",
+     "lien": "https://rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/migrate_documents/ETR-P4-Lot3d-Rapport.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "British Columbia Ministry of Environment. Gerrard Rainbow Trout (Oncorhynchus mykiss) Spawner Migration and Residence Time as Estimated by Radio and Sonic Telemetry, 2004-2009. EcoCat, report 59233.",
+     "lien": "https://a100.gov.bc.ca/pub/acat/public/viewReport.do?reportId=59233",
+     "inaccessible": false
+    },
+    {
+     "cite": "Deslauriers D., Chipps S.R., Breck J.E. et al. 2017. Fish Bioenergetics 4.0: an R-based modeling application. Model and parameter table. Fisheries 42(11): 586–596.",
+     "lien": "https://doi.org/10.1080/03632415.2017.1377558",
+     "inaccessible": false
+    },
+    {
+     "cite": "Eakins R.J. (ed.). Ontario Freshwater Fishes Life History Database, Black Crappie. Fact sheet FID 132. Ontario Freshwater Fishes Life History Database.",
+     "lien": "https://www.ontariofishes.ca/fish_detail.php?FID=132",
+     "inaccessible": false
+    },
+    {
+     "cite": "Fédération de Saône-et-Loire pour la pêche et la protection du milieu aquatique 2026. Mise en place de réserves temporaires pour le sandre [Setting up temporary reserves for pikeperch]. Saône-et-Loire Federation for Fishing and Aquatic Environment Protection.",
+     "lien": "https://www.peche-saone-et-loire.fr/mise-en-place-de-reserves-temporaires-pour-le-sandre/",
+     "inaccessible": false
+    },
+    {
+     "cite": "Grayling Research Trust 2018. European Grayling Conservation, Ecology & Management: A Practical Conservation Guide for the United Kingdom.",
+     "lien": "",
+     "inaccessible": false
+    },
+    {
+     "cite": "INRAE. Suivi du stock de saumon sur la Nivelle, synthèse 1984-2023 [Monitoring of the salmon stock on the Nivelle, synthesis 1984-2023]. Report. DiaPFC observatory.",
+     "lien": "https://diapfc.hub.inrae.fr/Media/rapport_nivelle_2024.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "NYSDEC, PFBC 2018. Delaware Tailwaters creel survey.",
+     "lien": "https://extapps.dec.ny.gov/docs/fish_marine_pdf/dtcreelsurvey2018.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Sakamoto K. ヤマメ、イワナ稚魚における高水温耐性の指標 [Indicators of warm-water tolerance in yamame and iwana fry]. Fukushima Prefecture Inland Water Fisheries Experimental Station.",
+     "lien": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745374.pdf",
+     "inaccessible": false
+    },
+    {
+     "cite": "Vigier L., Gil J., Grimardias D., Cattanéo F., Caudron A. 2012. Suivi de la migration de reproduction des ombres communs (Thymallus thymallus) de l’Arve dans un petit affluent temporaire : le nant de Sion [Monitoring the spawning migration of grayling (Thymallus thymallus) from the Arve into a small temporary tributary: the Nant de Sion]. Report. Haute-Savoie Federation for Angling and the Protection of the Aquatic Environment.",
+     "lien": "https://www.pechehautesavoie.com/wp-content/uploads/2016/04/migration-OBR-Nant-de-Sion.pdf",
+     "inaccessible": false
+    }
+   ]
+  }
+ ]
+}
