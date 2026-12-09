@@ -559,10 +559,6 @@ img:not([src]) { visibility: hidden; }
 }
 
 /* Comment ça marche (layouts/how-it-works/list.html) */
-.hiw-chiffres { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 18px; }
-.hiw-chiffre { padding: 28px 22px 26px; text-align: center; }
-.hiw-chiffre b { display: block; font-family: var(--serif); font-weight: 400; font-size: 66px; line-height: 1; }
-.hiw-chiffre span { display: block; margin-top: 10px; color: var(--text-2); font-size: 15px; line-height: 1.35; }
 .hiw-regle { max-width: 860px; margin: 0 auto; padding: 42px 46px 36px; }
 .hiw-regle .h2 { font-size: clamp(34px, 3.6vw, 48px); }
 .hiw-regle .ticks { margin-top: 18px; }
@@ -586,12 +582,8 @@ img:not([src]) { visibility: hidden; }
 .hiw-biblio li { padding: 5px 0; }
 .hiw-biblio a { color: var(--accent); white-space: nowrap; }
 .hiw-biblio .hors-ligne { color: var(--text-3); font-style: italic; }
-@media (max-width: 1060px) { .hiw-sujets, .hiw-chiffres { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 1060px) { .hiw-sujets { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 760px) {
   .hiw-sujets, .hiw-terrain { grid-template-columns: 1fr; }
-  .hiw-chiffres { gap: 12px; }
-  .hiw-chiffre { padding: 20px 12px; }
-  .hiw-chiffre b { font-size: 46px; }
-  .hiw-chiffre span { font-size: 13.5px; }
   .hiw-regle { padding: 28px 22px; }
 }

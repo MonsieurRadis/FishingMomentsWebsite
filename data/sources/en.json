@@ -1,9 +1,7 @@
 {
  "chiffres": {
-  "fiches": 58,
   "etudes": 276,
-  "ouvrages": 108,
-  "mesures": 10,
+  "ouvrages": 118,
   "total": 394
  },
  "themes": [
@@ -1702,8 +1700,13 @@
    ]
   },
   {
-   "titre": "Reference books and fact sheets",
+   "titre": "Reference books, fact sheets and data",
    "items": [
+    {
+     "cite": "Agence de l’eau Rhône Méditerranée Corse 2013. Étude thermique du Rhône, phase 4, lot 3d. Analyse du rôle du débit et de la température sur le succès de reproduction des espèces de Cyprinidés [Thermal study of the Rhône, phase 4, lot 3d. Role of flow and temperature in the spawning success of cyprinid species]. Report.",
+     "lien": "https://rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/migrate_documents/ETR-P4-Lot3d-Rapport.pdf",
+     "inaccessible": false
+    },
     {
      "cite": "Alaska Department of Fish and Game. Arctic char (Salvelinus alpinus). Species fact sheet.",
      "lien": "https://www.adfg.alaska.gov/index.cfm?adfg=arcticchar.main",
@@ -1750,6 +1753,11 @@
      "inaccessible": false
     },
     {
+     "cite": "British Columbia Ministry of Environment. Gerrard Rainbow Trout (Oncorhynchus mykiss) Spawner Migration and Residence Time as Estimated by Radio and Sonic Telemetry, 2004-2009. EcoCat, report 59233.",
+     "lien": "https://a100.gov.bc.ca/pub/acat/public/viewReport.do?reportId=59233",
+     "inaccessible": false
+    },
+    {
      "cite": "Bruijs M.C.M., Durif C.M.F. 2009. Silver Eel Migration and Behaviour. In: Spawning Migration of the European Eel, Springer Netherlands, pp. 65–95.",
      "lien": "https://doi.org/10.1007/978-1-4020-9095-0_4",
      "inaccessible": false
@@ -1775,6 +1783,11 @@
      "inaccessible": false
     },
     {
+     "cite": "Deslauriers D., Chipps S.R., Breck J.E. et al. 2017. Fish Bioenergetics 4.0: an R-based modeling application. Model and parameter table. Fisheries 42(11): 586–596.",
+     "lien": "https://doi.org/10.1080/03632415.2017.1377558",
+     "inaccessible": false
+    },
+    {
      "cite": "Diana J.S., Höök T.O. 2023. Biology and Ecology of Fishes, 3e éd.",
      "lien": "https://www.wiley-vch.de/en/areas-interest/natural-sciences/biology-and-ecology-of-fishes-978-1-119-50577-8",
      "inaccessible": false
@@ -1782,6 +1795,11 @@
     {
      "cite": "Diana J.S., Höök T.O. 2023. Biology and Ecology of Fishes, 3e édition. Wiley-Blackwell.",
      "lien": "https://www.wiley-vch.de/en/areas-interest/natural-sciences/biology-and-ecology-of-fishes-978-1-119-50577-8",
+     "inaccessible": false
+    },
+    {
+     "cite": "Eakins R.J. (ed.). Ontario Freshwater Fishes Life History Database, Black Crappie. Fact sheet FID 132. Ontario Freshwater Fishes Life History Database.",
+     "lien": "https://www.ontariofishes.ca/fish_detail.php?FID=132",
      "inaccessible": false
     },
     {
@@ -1832,6 +1850,11 @@
     {
      "cite": "FAO. Guidelines for stocking coregonids.",
      "lien": "https://www.fao.org/4/v5344e/V5344E03.htm",
+     "inaccessible": false
+    },
+    {
+     "cite": "Fédération de Saône-et-Loire pour la pêche et la protection du milieu aquatique 2026. Mise en place de réserves temporaires pour le sandre [Setting up temporary reserves for pikeperch]. Saône-et-Loire Federation for Fishing and Aquatic Environment Protection.",
+     "lien": "https://www.peche-saone-et-loire.fr/mise-en-place-de-reserves-temporaires-pour-le-sandre/",
      "inaccessible": false
     },
     {
@@ -1925,6 +1948,11 @@
      "inaccessible": false
     },
     {
+     "cite": "Grayling Research Trust 2018. European Grayling Conservation, Ecology & Management: A Practical Conservation Guide for the United Kingdom.",
+     "lien": "",
+     "inaccessible": false
+    },
+    {
      "cite": "Hasnain S.S., Minns C.K., Shuter B.J. 2010. Key ecological temperature metrics for Canadian freshwater fishes. Climate Change Research Report CCRR-17, Ontario MNR.",
      "lien": null,
      "inaccessible": false
@@ -1937,6 +1965,11 @@
     {
      "cite": "Holopainen I.J., Tonn W.M., Paszkowski C.A. 1997. Tales of two fish: the dichotomous biology of crucian carp (Carassius carassius (L.)) in northern Europe. Ann. Zool. Fennici 34: 1-22.",
      "lien": "https://era.library.ualberta.ca/items/90a9d71c-1aeb-4fa9-887a-effd3ca1f605",
+     "inaccessible": false
+    },
+    {
+     "cite": "INRAE. Suivi du stock de saumon sur la Nivelle, synthèse 1984-2023 [Monitoring of the salmon stock on the Nivelle, synthesis 1984-2023]. Report. DiaPFC observatory.",
+     "lien": "https://diapfc.hub.inrae.fr/Media/rapport_nivelle_2024.pdf",
      "inaccessible": false
     },
     {
@@ -2080,6 +2113,11 @@
      "inaccessible": false
     },
     {
+     "cite": "NYSDEC, PFBC 2018. Delaware Tailwaters creel survey.",
+     "lien": "https://extapps.dec.ny.gov/docs/fish_marine_pdf/dtcreelsurvey2018.pdf",
+     "inaccessible": false
+    },
+    {
      "cite": "Observatoire des Poissons du Seine-Normandie (OPSN / UFBSN). Barbeau fluviatile. Species fact sheet.",
      "lien": "https://www.observatoire-poissons-seine-normandie.fr/poissons/barbeau/",
      "inaccessible": false
@@ -2117,6 +2155,11 @@
     {
      "cite": "Sabaneev L.P. 1875. Жизнь и ловля пресноводных рыб [Life and fishing of freshwater fishes].",
      "lien": null,
+     "inaccessible": false
+    },
+    {
+     "cite": "Sakamoto K. ヤマメ、イワナ稚魚における高水温耐性の指標 [Indicators of warm-water tolerance in yamame and iwana fry]. Fukushima Prefecture Inland Water Fisheries Experimental Station.",
+     "lien": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745374.pdf",
      "inaccessible": false
     },
     {
@@ -2205,6 +2248,11 @@
      "inaccessible": false
     },
     {
+     "cite": "Vigier L., Gil J., Grimardias D., Cattanéo F., Caudron A. 2012. Suivi de la migration de reproduction des ombres communs (Thymallus thymallus) de l’Arve dans un petit affluent temporaire : le nant de Sion [Monitoring the spawning migration of grayling (Thymallus thymallus) from the Arve into a small temporary tributary: the Nant de Sion]. Report. Haute-Savoie Federation for Angling and the Protection of the Aquatic Environment.",
+     "lien": "https://www.pechehautesavoie.com/wp-content/uploads/2016/04/migration-OBR-Nant-de-Sion.pdf",
+     "inaccessible": false
+    },
+    {
      "cite": "Warren M. 2020. Freshwater Fishes of North America. Johns Hopkins University Press.",
      "lien": "https://doi.org/10.1353/book.74111",
      "inaccessible": false
@@ -2242,61 +2290,6 @@
     {
      "cite": "Yamamoto S., Kawanobe M. 2006. 千曲川上流域における河畔植生別の水温実態 [Water temperatures by riverside vegetation in the upper Chikuma River]. 長野県水産試験場研究報告 8: 8–10.",
      "lien": "https://www.pref.nagano.lg.jp/suisan/jigyokenkyu/documents/08b.pdf",
-     "inaccessible": false
-    }
-   ]
-  },
-  {
-   "titre": "Measurement series",
-   "items": [
-    {
-     "cite": "Agence de l’eau Rhône Méditerranée Corse 2013. Étude thermique du Rhône, phase 4, lot 3d. Analyse du rôle du débit et de la température sur le succès de reproduction des espèces de Cyprinidés [Thermal study of the Rhône, phase 4, lot 3d. Role of flow and temperature in the spawning success of cyprinid species]. Report.",
-     "lien": "https://rhone-mediterranee.eaufrance.fr/sites/sierm/files/content/migrate_documents/ETR-P4-Lot3d-Rapport.pdf",
-     "inaccessible": false
-    },
-    {
-     "cite": "British Columbia Ministry of Environment. Gerrard Rainbow Trout (Oncorhynchus mykiss) Spawner Migration and Residence Time as Estimated by Radio and Sonic Telemetry, 2004-2009. EcoCat, report 59233.",
-     "lien": "https://a100.gov.bc.ca/pub/acat/public/viewReport.do?reportId=59233",
-     "inaccessible": false
-    },
-    {
-     "cite": "Deslauriers D., Chipps S.R., Breck J.E. et al. 2017. Fish Bioenergetics 4.0: an R-based modeling application. Model and parameter table. Fisheries 42(11): 586–596.",
-     "lien": "https://doi.org/10.1080/03632415.2017.1377558",
-     "inaccessible": false
-    },
-    {
-     "cite": "Eakins R.J. (ed.). Ontario Freshwater Fishes Life History Database, Black Crappie. Fact sheet FID 132. Ontario Freshwater Fishes Life History Database.",
-     "lien": "https://www.ontariofishes.ca/fish_detail.php?FID=132",
-     "inaccessible": false
-    },
-    {
-     "cite": "Fédération de Saône-et-Loire pour la pêche et la protection du milieu aquatique 2026. Mise en place de réserves temporaires pour le sandre [Setting up temporary reserves for pikeperch]. Saône-et-Loire Federation for Fishing and Aquatic Environment Protection.",
-     "lien": "https://www.peche-saone-et-loire.fr/mise-en-place-de-reserves-temporaires-pour-le-sandre/",
-     "inaccessible": false
-    },
-    {
-     "cite": "Grayling Research Trust 2018. European Grayling Conservation, Ecology & Management: A Practical Conservation Guide for the United Kingdom.",
-     "lien": "",
-     "inaccessible": false
-    },
-    {
-     "cite": "INRAE. Suivi du stock de saumon sur la Nivelle, synthèse 1984-2023 [Monitoring of the salmon stock on the Nivelle, synthesis 1984-2023]. Report. DiaPFC observatory.",
-     "lien": "https://diapfc.hub.inrae.fr/Media/rapport_nivelle_2024.pdf",
-     "inaccessible": false
-    },
-    {
-     "cite": "NYSDEC, PFBC 2018. Delaware Tailwaters creel survey.",
-     "lien": "https://extapps.dec.ny.gov/docs/fish_marine_pdf/dtcreelsurvey2018.pdf",
-     "inaccessible": false
-    },
-    {
-     "cite": "Sakamoto K. ヤマメ、イワナ稚魚における高水温耐性の指標 [Indicators of warm-water tolerance in yamame and iwana fry]. Fukushima Prefecture Inland Water Fisheries Experimental Station.",
-     "lien": "https://www.pref.fukushima.lg.jp/uploaded/attachment/745374.pdf",
-     "inaccessible": false
-    },
-    {
-     "cite": "Vigier L., Gil J., Grimardias D., Cattanéo F., Caudron A. 2012. Suivi de la migration de reproduction des ombres communs (Thymallus thymallus) de l’Arve dans un petit affluent temporaire : le nant de Sion [Monitoring the spawning migration of grayling (Thymallus thymallus) from the Arve into a small temporary tributary: the Nant de Sion]. Report. Haute-Savoie Federation for Angling and the Protection of the Aquatic Environment.",
-     "lien": "https://www.pechehautesavoie.com/wp-content/uploads/2016/04/migration-OBR-Nant-de-Sion.pdf",
      "inaccessible": false
     }
    ]
