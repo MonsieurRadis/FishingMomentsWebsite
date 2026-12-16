@@ -587,3 +587,107 @@ img:not([src]) { visibility: hidden; }
   .hiw-sujets, .hiw-terrain { grid-template-columns: 1fr; }
   .hiw-regle { padding: 28px 22px; }
 }
+
+/* ================= Aide (layouts/help/) ================= */
+.aide { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 44px; align-items: start; max-width: 1080px; margin: 40px auto 0; }
+.aide__texte { margin: 0; }
+.aide__media { position: sticky; top: 110px; display: flex; justify-content: center; }
+.aide__media .phone { --pw: 290px; }
+.aide-titre { text-wrap: balance; }
+.aide-acces { display: flex; gap: 8px; justify-content: center; margin: 18px 0 0; }
+.aide-acces .badge-gold, .aide-carte .badge-gold { position: static; }
+.aide-fig { margin: 30px 0; display: flex; flex-direction: column; align-items: center; }
+.aide-fig .phone { --pw: 250px; }
+.aide-fig figcaption { margin-top: 14px; font-size: 14px; color: var(--text-2); text-align: center; max-width: 30em; }
+.reading .aide-fig img { margin: 0; border-radius: calc(var(--pw, 300px) * .13); }
+/* Tutos (help/single.html) : capture de tête dans le haut de page, puis une colonne ; chaque étape a son téléphone
+   (shortcode capture en fin d'élément de liste) : à côté du texte sur grand écran, dessous et centré ailleurs. */
+.aide-tete { --pw: 270px; }
+.aide--tuto { grid-template-columns: minmax(0, 1fr); max-width: 940px; }
+.aide__texte li > p { margin: 0 0 10px; }
+.aide__texte li > .aide-fig { margin: 18px 0 30px; }
+.aide__texte .aide-fig .phone { --pw: min(250px, 64vw); }
+@supports selector(li:has(> figure)) {
+  @media (min-width: 901px) {
+    .aide__texte li:has(> .aide-fig) { --tel: 250px; position: relative; padding-right: calc(var(--tel) + 40px); min-height: calc(var(--tel) * 2868 / 1320 + 36px); margin: 0 0 34px; }
+    .aide__texte li:has(> .aide-fig) > .aide-fig { position: absolute; top: 4px; right: 0; margin: 0; }
+    .aide__texte li:has(> .aide-fig) > .aide-fig .phone { --pw: var(--tel); }
+  }
+}
+.reading .note { padding: 18px 22px; border-radius: 16px; background: rgb(255 255 255 / .07); border: 1px solid rgb(255 255 255 / .12); font-size: 16.5px; }
+.reading .note--premium { border-color: rgb(233 198 106 / .55); }
+.aide-cartes { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 18px; max-width: 1080px; margin: 0 auto; }
+.aide-carte { display: flex; flex-direction: column; gap: 10px; padding: 22px 24px 24px; color: inherit; text-decoration: none; transition: transform .2s; }
+.aide-carte:hover { transform: translateY(-2px); }
+.aide-carte__acces { display: flex; gap: 6px; flex-wrap: wrap; }
+.aide-carte__q { font-family: var(--serif); font-size: 25px; line-height: 1.12; }
+.aide-carte__gain { color: var(--text-2); font-size: 15px; line-height: 1.45; }
+.aide-note { max-width: 640px; margin: 26px auto 0; }
+.aide-note a { color: var(--accent); }
+@media (max-width: 900px) {
+  .aide { grid-template-columns: 1fr; gap: 34px; }
+  .aide__media { position: static; order: 2; }
+  .aide__media .phone { --pw: 250px; }
+}
+@media (max-width: 760px) { .aide-tete { --pw: min(236px, 60vw); } .prem-tag { font-size: 10px; padding: 4px 9px; letter-spacing: .06em; } }
+.aide-support { max-width: 860px; margin: 40px auto 0; padding: 26px 30px 28px; text-align: center; }
+.aide-support .h3 a { color: inherit; text-decoration: none; }
+.aide-support .topics { margin-top: 16px; }
+@media (max-width: 760px) { .aide-support { padding: 22px 18px; } .aide-support .topics { flex-wrap: wrap; justify-content: center; overflow: visible; } }
+/* Premium (layouts/premium/) : un grand bloc par atout, captures (0 à 3) à côté, puis tableau, prix, essai. */
+.dot--or { background: var(--gold); }
+.feature--seul { grid-template-columns: 1fr; max-width: 820px; margin-inline: auto; }
+.prem-essai { margin: 16px auto 0; font-size: 15px; font-weight: 600; color: var(--gold-light); }
+.on-sky .prem-essai { text-shadow: 0 1px 2px rgba(0,16,30,.75), 0 0 24px rgba(0,16,30,.6); }
+.prem-atout { gap: 64px; padding-top: 140px; }
+.prem-atout .feature__text { padding: 46px 48px 40px; }
+.prem-atout .feature__text .h2 { font-size: clamp(44px, 4.8vw, 64px); }
+.prem-atout .prem-gain { font-size: 20px; line-height: 1.55; margin-top: 20px; }
+.prem-atout .ticks li { font-size: 16.5px; }
+.feature__text .prem-franchise { margin: 22px 0 0; padding: 16px 20px; border-radius: 16px; background: rgb(255 255 255 / .07); border: 1px solid rgb(233 198 106 / .45); font-size: 15.5px; line-height: 1.5; color: var(--text); }
+.prem-franchise b { color: var(--gold-light); font-weight: 650; }
+.feature__text .link { color: var(--accent); font-weight: 600; }
+/* --pw doit rester une longueur (coins du cadre) : 100cqi = largeur de la colonne des captures. */
+.prem-media { container-type: inline-size; gap: 18px; align-items: flex-start; }
+.prem-media .phone { --pw: min(350px, 100cqi); flex: none; }
+.prem-media--2 .phone { --pw: min(290px, calc(50cqi - 9px)); }
+.prem-media--2 .phone:nth-child(2) { margin-top: 60px; }
+.prem-media--3 .phone { --pw: min(240px, calc(33.3cqi - 12px)); }
+.prem-media--3 .phone:nth-child(2) { margin-top: 50px; }
+.prem-media .phone { position: relative; }
+.prem-tag { position: absolute; left: 50%; top: 0; transform: translate(-50%, -50%); white-space: nowrap; }
+.prem-tableau { max-width: 900px; margin: 0 auto; padding: 18px 26px 26px; overflow-x: auto; }
+.prem-tableau table { width: 100%; border-collapse: collapse; font-size: 16px; }
+.prem-tableau th, .prem-tableau td { padding: 14px 10px; text-align: left; border-top: 1px solid rgb(255 255 255 / .12); vertical-align: top; }
+.prem-tableau thead th { border-top: 0; font-size: 13px; font-weight: 650; letter-spacing: .1em; text-transform: uppercase; color: var(--text-2); }
+.prem-tableau tbody th { font-weight: 500; width: 42%; }
+.prem-tableau td:last-child { color: #fff; font-weight: 600; }
+.prem-tableau .badge-gold { position: static; }
+.prem-offres { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; max-width: 760px; margin: 0 auto; }
+.prem-offre { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 30px 24px 28px; }
+.prem-offre__nom { font-size: 13px; font-weight: 650; letter-spacing: .12em; text-transform: uppercase; color: var(--text-2); }
+.prem-offre__montant { font-family: var(--serif); font-size: 64px; line-height: 1.05; margin-top: 8px; }
+.prem-offre__par { font-size: 16px; color: var(--text-2); }
+.prem-offre__soit { margin-top: 12px; font-size: 14.5px; font-weight: 600; color: var(--gold-light); }
+.prem-offre:last-child { box-shadow: 0 13px 30px var(--shadow-glass), 0 0 0 1px rgb(233 198 106 / .55), inset 0 1px 0 rgb(255 241 191 / .4); }
+.prem-prix { max-width: 760px; margin: 22px auto 0; color: var(--text-2); font-size: 15.5px; line-height: 1.55; text-align: center; }
+@media (max-width: 760px) {
+  .prem-atout { gap: 30px; padding-top: 90px; }
+  .prem-atout .feature__text { padding: 28px 22px 24px; }
+  .prem-atout .feature__text .h2 { font-size: 42px; }
+  .prem-atout .prem-gain { font-size: 18px; }
+  .feature__text .prem-franchise { padding: 14px 16px; }
+  .prem-media .phone { --pw: min(280px, 100cqi); }
+  .prem-media--2 .phone { --pw: calc(50cqi - 7px); }
+  .prem-media { gap: 12px; }
+  /* trois captures : la première seule, en grand, puis la comparaison Premium / gratuit côte à côte, lisible */
+  .prem-media--3 { flex-wrap: wrap; justify-content: center; row-gap: 30px; }
+  .prem-media--3 .phone { --pw: calc(50cqi - 7px); }
+  .prem-media--3 .phone:nth-child(1) { --pw: min(260px, 100cqi); }
+  .prem-media--3 .phone:nth-child(2) { margin-top: 0; }
+  .prem-tableau { padding: 10px 14px 18px; } .prem-tableau table { font-size: 14.5px; }
+  .prem-offres { gap: 12px; }
+  .prem-offre { padding: 22px 12px 20px; }
+  .prem-offre__montant { font-size: 46px; }
+  .prem-prix { text-align: left; }
+}

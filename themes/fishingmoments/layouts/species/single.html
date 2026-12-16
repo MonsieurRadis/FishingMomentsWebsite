@@ -136,7 +136,13 @@
       <p class="fine">{{ i18n "sourcesLead" }}</p>
       <ol>
         {{- range . }}
-        <li><a href="{{ .url }}" rel="noopener">{{ .titre }}</a>{{ with .editeur }} <span>· {{ . }}</span>{{ end }}</li>
+        {{- /* Filtre d'attente : une source du barbeau méridional a pour titre l'en-tête XML de l'article et pour lien
+               le XML brut d'Europe PMC (défaut de la fiche de l'app). Même nettoyage que source() dans
+               outils/fiches/generer.mjs ; sans effet une fois les données régénérées. */ -}}
+        {{- $titre := .titre }}{{ $url := .url }}
+        {{- with findRESubmatch `<article-title[^>]*>([\s\S]*?)</article-title>` $titre 1 }}{{ $titre = index (index . 0) 1 | plainify | replaceRE `\s+` " " | strings.TrimSpace }}{{ end }}
+        {{- with findRESubmatch `^https://www\.ebi\.ac\.uk/europepmc/webservices/rest/(PMC\d+)/fullTextXML$` $url 1 }}{{ $url = printf "https://europepmc.org/article/PMC/%s" (index (index . 0) 1) }}{{ end }}
+        <li><a href="{{ $url }}" rel="noopener">{{ $titre }}</a>{{ with .editeur }} <span>· {{ . }}</span>{{ end }}</li>
         {{- end }}
       </ol>
     </div>

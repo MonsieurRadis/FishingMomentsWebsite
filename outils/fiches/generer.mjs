@@ -107,6 +107,13 @@ function aOutil(nom) {
 /** Une source affichable : titre nettoyé (sans « | éditeur » final), éditeur, lien. */
 function source(s) {
   let titre = String(s.titre ?? '').trim();
+  // Une source de l'app (barbeau-meridional, PLOS ONE) a pour titre l'en-tête XML de l'article (licence, balises
+  // <?cloudpmc…?>) et pour lien le XML brut d'Europe PMC : on garde le seul <article-title>, sans balise, et la page
+  // de l'article. À corriger dans l'app (tools/fiches-especes/sources/) ; ce nettoyage ne touche alors plus rien.
+  const titreArticle = titre.match(/<article-title[^>]*>([\s\S]*?)<\/article-title>/);
+  if (titreArticle) titre = titreArticle[1].replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+  const pmc = String(s.url ?? '').match(/^https:\/\/www\.ebi\.ac\.uk\/europepmc\/webservices\/rest\/(PMC\d+)\/fullTextXML$/);
+  if (pmc) s = { ...s, url: `https://europepmc.org/article/PMC/${pmc[1]}` };
   const editeur = String(s.editeur ?? '').trim();
   if (editeur) titre = titre.replace(new RegExp(`\\s*[|–—-]\\s*${editeur.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*$`, 'i'), '').trim();
   let hote = '';

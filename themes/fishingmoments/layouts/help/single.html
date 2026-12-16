@@ -1,0 +1,34 @@
+{{ define "main" }}
+{{- /* Une page d'aide : la question du pêcheur, ce qu'il y gagne et la capture de tête (ce qu'il obtient), puis le
+       pas à pas (Markdown, une capture par étape avec le shortcode capture), puis les autres pages d'aide.
+       Paramètres : acces (free, premium, both), gain, carte, capture, captureAlt. */ -}}
+{{- $aide := .Parent -}}
+<section class="hero hero--page">
+  <div class="wrap hero__text center on-sky">
+    <nav class="crumbs" aria-label="{{ i18n "breadcrumbLabel" }}"><a href="{{ $aide.RelPermalink }}">{{ i18n "helpKicker" }}</a><span aria-hidden="true">›</span><span>{{ .Params.court | default .Title }}</span></nav>
+    <h1 class="display aide-titre">{{ .Title }}</h1>
+    <p class="lead" style="margin-inline:auto">{{ .Params.gain }}</p>
+    <p class="aide-acces">{{ partial "aide/acces.html" . }}</p>
+    {{- with .Params.capture }}
+    <div class="phone hero__phone aide-tete">{{ partial "cap.html" (dict "page" $ "name" . "alt" $.Params.captureAlt "eager" true "dims" true) }}</div>
+    {{- end }}
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="aide aide--tuto">
+    <article class="reading glass glass--vif aide__texte">{{ .Content }}</article>
+  </div>
+
+  <section class="section">
+    <div class="section__head">
+      <div class="kicker">{{ i18n "helpOthersKicker" }}</div>
+      <h2 class="h2">{{ i18n "helpOthersTitle" }} <em>{{ i18n "helpOthersTitleEm" }}</em></h2>
+    </div>
+    {{ partial "aide/cartes.html" (dict "pages" $aide.Pages.ByWeight "sauf" .) }}
+    <p class="fine center aide-note"><a href="{{ $aide.RelPermalink }}">{{ $aide.Title }}</a> · <a href="{{ relLangURL "support/" }}">Support</a></p>
+  </section>
+</div>
+
+{{ partial "cta.html" (dict "text" (i18n "appCtaText")) }}
+{{ end }}

@@ -1,0 +1,40 @@
+{{- /* Page de Noël (content/fr/noel-2026/) : un en-tête réduit au nom, le visuel de la pub en fond et de la neige. Le style propre à la page (assets/css/noel.css) n'est chargé qu'ici. */ -}}
+{{- $milieu := partial "milieu.html" . -}}
+<!DOCTYPE html>
+<html lang="{{ .Language.Lang }}" data-milieu="{{ $milieu }}" data-moment="jour">
+<head>
+{{ partial "head.html" . }}
+{{ partial "scene-style.html" (dict "milieu" $milieu) }}
+{{- $noel := resources.Get "css/noel.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $noel.RelPermalink }}" integrity="{{ $noel.Data.Integrity }}">
+</head>
+<body class="noel-body">
+<a class="skip" href="#contenu">{{ i18n "skip" }}</a>
+<div class="scene scene--page scene--noel">
+  {{- /* Fond : le visuel de la pub (branche de sapin, guirlande, leurres, lac sous la neige), à la place du ciel et de
+         l'eau du site. Décoratif : alt vide. */}}
+  <div class="noel-fond" aria-hidden="true"><img src="/images/noel/noel-leurres-sapin-750.webp" srcset="/images/noel/noel-leurres-sapin-750.webp 750w, /images/noel/noel-leurres-sapin-1122.webp 1122w" sizes="(min-width: 900px) 900px, 100vw" width="1122" height="1402" alt="" fetchpriority="high"></div>
+  {{- /* Neige : flocons ronds et nets, sous tout le contenu (z-index), réglés une fois pour toutes ici (mêmes flocons
+         à chaque construction). Les délais négatifs les répartissent dès l'ouverture ; sans mouvement, ils restent
+         figés à cette place (noel.css). */}}
+  <div class="snow" aria-hidden="true">
+    {{- range $i := seq 0 55 }}
+    {{- $x := mod (add (mul $i 61) 17) 101 }}
+    {{- $s := add 2 (mod (mul $i 7) 5) }}
+    {{- $d := add 10 (mod (mul $i 13) 11) }}
+    {{- $t := div (mul (mod (add (mul $i 37) 11) 100) $d) 100.0 }}
+    {{- $dx := sub (mod (mul $i 23) 41) 20 }}
+    {{- $o := div (add 55 (mod (mul $i 17) 41)) 100.0 }}
+    <i style="{{ printf "--x:%d%%;--s:%dpx;--d:%ds;--t:-%.2fs;--dx:%dpx;--o:%.2f" $x $s $d $t $dx $o | safeCSS }}"></i>
+    {{- end }}
+  </div>
+  <header class="noel-top">
+    <a class="noel-brand" href="{{ site.Home.RelPermalink }}"><img src="/images/branding/logo.svg" alt="" width="26" height="26"><span>Fishing Moments</span></a>
+  </header>
+  <main id="contenu">
+{{ block "main" . }}{{ end }}
+  </main>
+{{ partial "footer.html" . }}
+</div>
+</body>
+</html>

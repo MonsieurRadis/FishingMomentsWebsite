@@ -9,7 +9,7 @@ Publisher: Anthony Expert, La Tour du Crieu, France, [contact@fishingmoments.eu]
 
 ## What stays on your device
 
-Your logbook (catches, photos, places, notes), your spots, your favorites and your settings stay on your device: we receive none of it. The logbook keeps its own copy of the photos you choose, inside the app, without their location; your original photos are neither changed nor sent. The weekly notification is calculated and scheduled on the device.
+Your logbook (catches, photos, places, notes), your spots, your favorites and your settings stay on your device: we receive none of it. The logbook keeps its own copy of the photos you choose, inside the app, without their location; your original photos are neither changed nor sent. Alerts are calculated and scheduled on the device.
 
 A copy only leaves if you share it yourself (a catch image, a PDF, a logbook backup), to the destination you choose, or if your device’s backup is on (Google or iCloud): it then goes to your own account, not to us. On iOS, the logbook’s photo copies are part of the iCloud backup; on Android, they do not go to the Google cloud and only move from one device to another during a transfer.
 

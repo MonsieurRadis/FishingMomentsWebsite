@@ -9,6 +9,17 @@
 </section>
 
 <div class="wrap">
+  {{- with site.GetPage "/help" }}
+  <nav class="aide-support glass glass--vif" aria-label="{{ i18n "helpSupportTitle" }}">
+    <div class="kicker">{{ i18n "helpSupportKicker" }}</div>
+    <h2 class="h3"><a href="{{ .RelPermalink }}">{{ i18n "helpSupportTitle" }} →</a></h2>
+    <div class="topics">
+      {{- range .Pages.ByWeight }}
+      <a class="chip glass glass--pill" href="{{ .RelPermalink }}">{{ .Params.court | default .Title }}</a>
+      {{- end }}
+    </div>
+  </nav>
+  {{- end }}
   <div class="faq">
     {{- range $g, $group := $d.groups }}
     <div class="group"><h2 class="kicker" style="margin:0">{{ $group.title }}</h2></div>

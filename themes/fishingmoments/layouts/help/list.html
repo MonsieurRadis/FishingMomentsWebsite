@@ -1,0 +1,32 @@
+{{ define "main" }}
+{{- /* Aide, page d'entrée : « Que fait Fishing Moments pour ma pêche ? », puis les 8 pages d'aide (content/help/, content/fr/help/).
+       Chaque page répond à une question de pêcheur ; textes relus contre l'app 4.0. */ -}}
+<section class="hero hero--page">
+  <div class="wrap hero__text center on-sky">
+    <div class="kicker">{{ i18n "helpKicker" }}</div>
+    <h1 class="display">{{ .Title }}</h1>
+    <p class="lead" style="margin-inline:auto">{{ .Params.gain }}</p>
+    <p class="aide-acces">{{ partial "aide/acces.html" . }}</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="aide">
+    <article class="reading glass glass--vif aide__texte">{{ .Content }}</article>
+    {{- with .Params.capture }}
+    <aside class="aide__media"><div class="phone">{{ partial "cap.html" (dict "page" $ "name" . "alt" $.Params.captureAlt "eager" true "dims" true) }}</div></aside>
+    {{- end }}
+  </div>
+
+  <section class="section">
+    <div class="section__head">
+      <div class="kicker">{{ i18n "helpListKicker" }}</div>
+      <h2 class="h2">{{ i18n "helpListTitle" }} <em>{{ i18n "helpListTitleEm" }}</em></h2>
+    </div>
+    {{ partial "aide/cartes.html" (dict "pages" .Pages.ByWeight) }}
+    <p class="fine center aide-note">{{ i18n "helpMore" }} <a href="{{ relLangURL "support/" }}">Support</a></p>
+  </section>
+</div>
+
+{{ partial "cta.html" (dict "text" (i18n "appCtaText")) }}
+{{ end }}

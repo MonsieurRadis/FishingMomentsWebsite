@@ -74,7 +74,7 @@
         <div class="kicker"><span class="dot"></span>{{ i18n "notifKicker" }}</div>
         <h3 class="h3">{{ i18n "notifTitle" }}</h3>
         <p>{{ i18n "notifText" }}</p>
-        <div class="crop" style="--ar: 1 / .9; --y: -5%">{{ partial "cap.html" (dict "page" . "name" "android-{l}-notification-active") }}</div>
+        <div class="crop" style="--ar: 1 / .9; --y: 0%">{{ partial "cap.html" (dict "page" . "name" "iphone-{l}-premium-alertes-02") }}</div>
       </article>
     </div>
   </section>
@@ -101,7 +101,7 @@
       <article class="plan glass">
         <span class="chip glass glass--pill">{{ i18n "free" }}</span>
         <h3>{{ i18n "freeTitle" }}</h3>
-        <ul>{{ range seq 6 }}<li>{{ i18n (printf "free%d" .) }}</li>{{ end }}</ul>
+        <ul>{{ range seq 5 }}<li>{{ i18n (printf "free%d" .) }}</li>{{ end }}</ul>
       </article>
       <article class="plan plan--premium glass">
         <span class="badge-gold">Premium</span>

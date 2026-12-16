@@ -1,0 +1,13 @@
+{{- /* Les pages d'aide en cartes (page d'entrée et bas de chaque page). sauf : la page à ne pas répéter. */ -}}
+{{- $sauf := .sauf -}}
+<div class="aide-cartes">
+  {{- range .pages }}
+  {{- if ne . $sauf }}
+  <a class="aide-carte glass" href="{{ .RelPermalink }}">
+    <span class="aide-carte__acces">{{ partial "aide/acces.html" . }}</span>
+    <span class="aide-carte__q">{{ .Title }}</span>
+    <span class="aide-carte__gain">{{ .Params.carte }}</span>
+  </a>
+  {{- end }}
+  {{- end }}
+</div>

@@ -2,14 +2,21 @@
        name : nom de la capture ; {l} devient la langue de la page, {m} le moment du visiteur.
        map : (facultatif) une capture par moment, ex. dict "jour" "iphone-{l}-score-jour-etang".
        Une capture qui dépend du moment reçoit sa source de site.js ; sans JavaScript, celle de la journée.
-       eager : true pour l'image du haut de page. */ -}}
+       eager : true pour l'image du haut de page.
+       dims : true pour poser width et height (lus sur le fichier de static/images/app-40/) ; seulement dans un .phone,
+       dont le CSS fixe la taille de l'image. */ -}}
 {{- $l := .page.Language.Lang -}}
+{{- $w := 0 }}{{ $h := 0 -}}
+{{- if .dims -}}
+  {{- $f := printf "static/images/app-40/%s.webp" (replace (replace .name "{l}" $l) "{m}" "jour") -}}
+  {{- if fileExists $f }}{{ with images.Config $f }}{{ $w = .Width }}{{ $h = .Height }}{{ end }}{{ end -}}
+{{- end -}}
 {{- $map := .map | default dict -}}
 {{- $alt := .alt | default "" -}}
 {{- if or (strings.Contains .name "{m}") (gt (len $map) 0) -}}
-<img alt="{{ $alt }}" decoding="async"{{ if .eager }} fetchpriority="high"{{ else }} loading="lazy"{{ end }}
+<img alt="{{ $alt }}"{{ with $w }} width="{{ . }}" height="{{ $h }}"{{ end }} decoding="async"{{ if .eager }} fetchpriority="high"{{ else }} loading="lazy"{{ end }}
 {{- range site.Data.scene.moments }} data-cap-{{ . }}="{{ partial "cap-url.html" (dict "name" (index $map . | default $.name) "l" $l "m" .) }}"{{ end }}>
 <noscript><img src="{{ partial "cap-url.html" (dict "name" (index $map "jour" | default .name) "l" $l "m" "jour") }}" alt="{{ $alt }}"></noscript>
 {{- else -}}
-<img src="{{ partial "cap-url.html" (dict "name" .name "l" $l "m" "jour") }}" alt="{{ $alt }}" decoding="async"{{ if .eager }} fetchpriority="high"{{ else }} loading="lazy"{{ end }}>
+<img src="{{ partial "cap-url.html" (dict "name" .name "l" $l "m" "jour") }}" alt="{{ $alt }}"{{ with $w }} width="{{ . }}" height="{{ $h }}"{{ end }} decoding="async"{{ if .eager }} fetchpriority="high"{{ else }} loading="lazy"{{ end }}>
 {{- end -}}

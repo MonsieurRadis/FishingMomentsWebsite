@@ -1,0 +1,137 @@
+/* Page de Noël (content/fr/noel-2026/, gabarits layouts/noel/). Chargé par noel/baseof.html seulement, après site.css.
+   Écran d'arrivée d'une pub : promesse, code, offre, conditions et boutons tiennent dans 375 × 667 sans défiler.
+   Les hauteurs suivent celle de l'écran (svh) pour remplir aussi 390 × 844 sans rien pousser dehors.
+   Neige : flocons ronds et nets (ni flou ni halo), sous le contenu ; la carte du code et les boutons sont opaques,
+   aucun flocon ne passe devant. Sans mouvement (prefers-reduced-motion), la neige reste fixe. */
+
+.scene--noel { --sky-h: max(480px, 72svh); background: #0e2348; }
+
+/* ================= Fond : le visuel de la pub ================= */
+/* En haut de la page, à la largeur de l'écran (900 px au plus) : le ciel nu sous le titre, la branche, la guirlande et
+   les leurres autour de la carte du code ; le bas se fond dans le bleu de la nuit. */
+.noel-fond { position: absolute; top: 0; left: 50%; z-index: -2; width: min(100%, 900px); transform: translateX(-50%); pointer-events: none; }
+/* image sans filtre (choix d'Anthony, 15/12) ; le texte posé dessus a une lueur sombre et une ombre large vers le bas */
+.noel-fond img { display: block; width: 100%; height: auto; }
+.noel-fond::after { content: ""; position: absolute; inset: auto 0 0; height: 30%; background: linear-gradient(180deg, rgb(14 35 72 / 0), #0e2348); }
+@media (min-width: 901px) {
+  .noel-fond { -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent); }
+}
+.noel-body { min-width: 320px; }
+
+/* ================= Neige ================= */
+.snow { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.snow i {
+  position: absolute; top: -8px; left: var(--x); width: var(--s); height: var(--s);
+  border-radius: 50%; background: #fff; opacity: var(--o);
+  animation: noel-neige var(--d) linear var(--t) infinite;
+  will-change: transform;
+}
+@keyframes noel-neige {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(var(--dx), calc(100vh + 20px), 0); }
+}
+
+/* ================= En-tête : le nom ================= */
+.noel-top { position: relative; height: 44px; }
+
+.noel-brand {
+  position: absolute; left: 50%; bottom: 4px; transform: translateX(-50%);
+  display: flex; align-items: center; gap: 8px; white-space: nowrap;
+}
+.noel-brand img { width: 26px; height: 26px; }
+.noel-brand span { font-family: var(--serif); font-size: 21px; line-height: 1; text-shadow: 0 1px 2px var(--sky-shadow), 0 2px 10px var(--sky-shadow-soft); }
+
+/* ================= Premier écran ================= */
+.noel {
+  min-height: calc(100svh - 44px);
+  display: flex; flex-direction: column; padding: clamp(6px, 1.4svh, 18px) 0 clamp(12px, 2svh, 24px);
+}
+.noel__col { width: min(440px, 100% - 28px); margin-inline: auto; }
+.noel > .noel__col { flex: 1; display: flex; flex-direction: column; justify-content: flex-start; gap: clamp(10px, 1.9svh, 22px); }
+/* la place qui reste va entre le titre et la carte : on y voit la branche et les leurres du visuel */
+.noel__carte { margin-top: auto; }
+
+.noel__tete { text-align: center; margin-bottom: max(0px, calc(32px - clamp(10px, 1.9svh, 22px))); } /* le nœud dépasse de la carte : jamais sur le titre */
+.noel__kicker {
+  margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--gold-light);
+}
+.noel__promesse {
+  margin: 4px 0 0; font-family: var(--serif); font-weight: 400; letter-spacing: -.005em;
+  font-size: clamp(27px, 4.4svh, 38px); line-height: 1.04; text-wrap: balance;
+}
+
+/* la carte du code : opaque (la neige reste dessous), filet d'or, nœud rouge */
+.noel__carte {
+  position: relative; text-align: center;
+  padding: 44px 16px clamp(12px, 1.8svh, 18px);
+  border-radius: 22px;
+  background: linear-gradient(180deg, #0d3a48 0%, #072530 62%, #051c24 100%);
+  box-shadow: 0 0 0 1px rgb(233 198 106 / .62), inset 0 1px 0 rgb(255 241 191 / .3), 0 18px 40px rgb(0 10 18 / .42);
+}
+.noel__carte, html[data-moment] .noel__carte {
+  background: linear-gradient(180deg, #10293f 0%, #0a1b2c 62%, #07131f 100%);
+}
+/* le nœud de satin, posé sur le bord de la carte ; ses pans tombent au-dessus du cadre du code, sans toucher « Avec le code » */
+.noel__noeud { position: absolute; top: -29px; left: 50%; transform: translateX(-50%); width: 96px; height: auto; filter: drop-shadow(0 4px 5px rgb(0 8 20 / .5)); pointer-events: none; }
+
+/* « Avec le code » posé sur le bord du cadre pointillé, comme une étiquette */
+.noel__cadre { position: relative; display: inline-block; }
+.noel__label {
+  position: absolute; top: 0; left: 50%; z-index: 1; transform: translate(-50%, -50%); margin: 0; padding: 0 9px; white-space: nowrap;
+  background: #0f2740; font-size: 12.5px; font-weight: 650; letter-spacing: .14em; text-transform: uppercase; color: var(--text-2);
+}
+.noel__code {
+  display: inline-block; margin: 0; padding: .06em .3em .06em .44em;
+  border: 2px dashed rgb(233 198 106 / .6); border-radius: 16px;
+  font-family: var(--sans); font-weight: 820; font-size: clamp(54px, min(9.6svh, 19.5vw), 92px); line-height: 1; letter-spacing: .14em;
+  color: var(--gold-bright);
+  background: linear-gradient(180deg, #fff7dc 8%, #f5d77f 42%, #e9c66a 62%, #c8963a 100%);
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  -webkit-user-select: all; user-select: all;
+}
+.noel__prix { margin: clamp(8px, 1.4svh, 14px) 0 0; line-height: 1.1; }
+.noel__prix strong { display: inline-block; font-family: var(--serif); font-weight: 400; font-size: clamp(36px, 5.6svh, 46px); color: var(--gold-light); vertical-align: -2px; }
+.noel__prix span { font-size: 15px; color: var(--text); }
+.noel__prix sup { font-size: 12px; }
+.noel__mentions {
+  margin: clamp(8px, 1.3svh, 12px) 0 0; padding-top: clamp(8px, 1.3svh, 12px); border-top: 1px solid rgb(255 255 255 / .12);
+  font-size: 12.5px; line-height: 1.42; color: rgb(224 240 247 / .84); text-wrap: pretty;
+}
+.noel__mentions strong { color: #fff; font-weight: 700; }
+
+/* les deux badges officiels des magasins : jamais retouchés, même hauteur (48 px, au-dessus des 40 px minimum d'Apple),
+   au moins un quart de la hauteur entre eux et autour. */
+.noel__boutons { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 14px; padding: 2px 0; }
+.noel__badge { display: block; border-radius: 9px; }
+.noel__badge img { display: block; height: 48px; width: auto; }
+.noel__badge:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+.noel__etapes {
+  margin: calc(-1 * clamp(2px, .8svh, 10px)) 0 0; padding: 8px 14px; list-style: none;
+  border-radius: 16px; background: rgb(var(--queue)); box-shadow: 0 0 0 1px rgb(255 255 255 / .1);
+  font-size: 12.5px; line-height: 1.4; color: var(--text);
+}
+.noel__etapes li + li { margin-top: 3px; }
+.noel__etapes b { color: var(--gold-light); font-weight: 700; }
+
+/* ================= Sous la ligne de flottaison ================= */
+.noel-plus { padding: 34px 0 56px; }
+.noel-plus__titre { margin: 0; text-align: center; font-family: var(--serif); font-weight: 400; font-size: 32px; line-height: 1.05; }
+.noel-plus__liste { margin: 18px 0 0; padding: 0; list-style: none; }
+.noel-plus__liste li { position: relative; padding: 12px 0 12px 22px; border-top: 1px solid rgb(255 255 255 / .12); font-size: 15.5px; line-height: 1.45; color: var(--text-2); }
+.noel-plus__liste li b { color: var(--text); font-weight: 650; }
+.noel-plus__liste li::before { content: ""; position: absolute; left: 2px; top: 20px; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
+.noel-plus__libre { margin: 14px 0 0; font-size: 14px; color: var(--text-3); text-align: center; }
+
+/* ================= Sans mouvement : neige fixe ================= */
+@media (prefers-reduced-motion: reduce) {
+  .snow i { animation-play-state: paused; }
+}
+
+/* ================= Texte sur l'image : lueur sombre et ombre large vers le bas ================= */
+.noel-brand span, .noel__kicker, .noel__promesse {
+  text-shadow: 0 0 3px rgb(2 8 22 / .9), 0 2px 6px rgb(2 8 22 / .8), 0 8px 28px rgb(2 8 22 / .9), 0 14px 48px rgb(2 8 22 / .7);
+}
+.noel-brand img { filter: drop-shadow(0 2px 6px rgb(2 8 22 / .85)); }
+
+.noel-plus__essai { margin: 16px 0 0; padding: 12px 14px; border-radius: 14px; background: rgb(255 255 255 / .06); box-shadow: 0 0 0 1px rgb(233 198 106 / .35); font-size: 14.5px; line-height: 1.45; color: var(--text); }

@@ -9,7 +9,7 @@ description: "Politique de confidentialité de l’application et du site Fishin
 
 ## Ce qui reste sur votre appareil
 
-Votre carnet (prises, photos, lieux, notes), vos spots, vos favoris et vos réglages restent sur votre appareil : nous n’en recevons rien. Le carnet garde sa propre copie des photos que vous choisissez, dans l’app, sans leur position ; vos photos d’origine ne sont ni modifiées ni envoyées. La notification de la semaine est calculée et programmée sur l’appareil.
+Votre carnet (prises, photos, lieux, notes), vos spots, vos favoris et vos réglages restent sur votre appareil : nous n’en recevons rien. Le carnet garde sa propre copie des photos que vous choisissez, dans l’app, sans leur position ; vos photos d’origine ne sont ni modifiées ni envoyées. Les alertes sont calculées et programmées sur l’appareil.
 
 Une copie ne sort que si vous la partagez vous-même (image d’une prise, PDF, sauvegarde du carnet), vers la destination que vous choisissez, ou si la sauvegarde de votre appareil est activée (Google ou iCloud) : elle va alors dans votre propre compte, pas chez nous. Sur iOS, les copies des photos du carnet font partie de la sauvegarde iCloud ; sur Android, elles ne vont pas dans le nuage Google et passent seulement d’un appareil à l’autre lors d’un transfert.
 

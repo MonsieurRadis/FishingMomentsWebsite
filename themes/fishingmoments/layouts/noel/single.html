@@ -1,0 +1,53 @@
+{{- /* Page de Noël, code NOEL (pub Facebook, France). Tout l'essentiel tient dans un écran de téléphone (375 × 667) :
+       la promesse, le code, l'offre et ses conditions, les deux badges. Ce que Premium débloque vient dessous.
+       Parcours (docs/PLAN-PAGE-NOEL.md, choix d'Anthony du 15/12) : la même page pour tous ; les badges ouvrent seulement
+       les fiches des magasins (on découvre l'appli avant de payer), et le code se tape dans l'appli : Réglages › Premium
+       › Code promo. Pas de lien d'achat direct (une première version avait un bouton d'échange du code chez Apple : retiré).
+       Pas de prix barré (prix de référence, Code de la consommation) : « au lieu de 14,99 € par an » en toutes lettres.
+       Faits : code NOEL (offres Apple et Google du 15/12/2026, fin le 4 janvier 2027 vers 9 h à Paris, donc
+       « jusqu'au 3 janvier inclus ») ; chemins et libellés de l'app 4.0 : onglet « Réglages », ligne « Premium »,
+       « Code promo », « Appliquer », « S’abonner » (src/data/i18n-refonte/premium.js) ; lien Apple au format de l'app
+       (resolveAppleOfferCodeRedemptionUrl, src/services/premium.js). */ -}}
+{{ define "main" }}
+{{- $fiche := site.Params.appStoreURL }}
+{{- $play := printf "%s&hl=fr&referrer=utm_source%%3Dmeta%%26utm_medium%%3Dpaid_social%%26utm_campaign%%3Dnoel-2026" site.Params.playStoreURL }}
+<section class="noel">
+  <div class="noel__col">
+    <div class="noel__tete on-sky">
+      <p class="noel__kicker">Offre de Noël · jusqu’au 3&nbsp;janvier</p>
+      <h1 class="noel__promesse">L’heure où aller pêcher ton poisson, sur 10&nbsp;jours.</h1>
+    </div>
+
+    <div class="noel__carte">
+      {{- /* Nœud de satin, image générée avec Codex (15/12/2026), détourée, fond transparent ; décoratif. */}}
+      <img class="noel__noeud" src="/images/noel/noeud-satin-220.webp" srcset="/images/noel/noeud-satin-220.webp 220w, /images/noel/noeud-satin-330.webp 330w" sizes="96px" width="96" height="64" alt="" fetchpriority="high">
+      <div class="noel__cadre"><p class="noel__label">Avec le code</p><p class="noel__code">NOEL</p></div>
+      <p class="noel__prix"><strong>7,49&nbsp;€</strong> <span>la 1<sup>re</sup>&nbsp;année de Premium annuel, au lieu de 14,99&nbsp;€ par an</span></p>
+      <p class="noel__mentions">Puis 14,99&nbsp;€/an. Renouvellement automatique, désactivable à tout moment. Pour qui n’a jamais été abonné, même à l’essai. L’essai gratuit <strong>ou</strong> le code, pas les deux. Jusqu’au 3&nbsp;janvier 2027 inclus.</p>
+    </div>
+
+    <div class="noel__boutons">
+      <a class="noel__badge" href="{{ $fiche }}" rel="noopener"><img src="/images/badges/app-store-fr-2026.svg" alt="Télécharger dans l’App Store" width="164" height="52"></a>
+      <a class="noel__badge" href="{{ $play }}" rel="noopener"><img src="/images/badges/google-play-fr-2026.webp" alt="Disponible sur Google Play" width="175" height="52"></a>
+    </div>
+    <ul class="noel__etapes">
+      <li><b>Installe l’appli</b> (téléchargement gratuit), puis Réglages&nbsp;› Premium&nbsp;› Code promo et tape NOEL (sans tréma). Android&nbsp;: Appliquer, puis S’abonner.</li>
+      <li><b>Le code avant l’essai&nbsp;:</b> «&nbsp;Commencer l’essai&nbsp;» lance 14&nbsp;jours gratuits, sans NOEL.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="noel-plus">
+  <div class="noel__col">
+    <h2 class="noel-plus__titre">Ce que Premium t’ouvre</h2>
+    <ul class="noel-plus__liste">
+      <li><b>Les 10&nbsp;jours en entier, heure par heure</b>, pour choisir ton jour de pêche dans la semaine.</li>
+      <li><b>Le Radar sur 10&nbsp;jours</b>, pour savoir lequel de tes spots aller pêcher.</li>
+      <li><b>L’eau estimée sur 10&nbsp;jours</b>, la température de ton eau, jour après jour.</li>
+      <li><b>Des alertes pour tes poissons</b>, qui te disent quel jour y aller.</li>
+    </ul>
+    <p class="noel-plus__essai">Quand l’appli te montre Premium, «&nbsp;Commencer l’essai&nbsp;» lance 14&nbsp;jours gratuits, sans NOEL. Pour NOEL, touche «&nbsp;Code promo&nbsp;», juste dessous.</p>
+    <p class="noel-plus__libre">Aujourd’hui reste gratuit en entier, sans compte. Le code NOEL ne vaut que pour l’abonnement annuel.</p>
+  </div>
+</section>
+{{ end }}

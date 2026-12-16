@@ -1,0 +1,5 @@
+{{- /* Pastille « Gratuit », « Premium » ou « Gratuit et Premium » d'une page d'aide (params.acces : free, premium, both). */ -}}
+{{- $a := .Params.acces | default "free" -}}
+{{- if eq $a "premium" }}<span class="badge-gold">{{ i18n "helpPremium" }}</span>
+{{- else if eq $a "both" }}<span class="chip glass glass--pill">{{ i18n "helpFree" }}</span> <span class="badge-gold">{{ i18n "helpPremium" }}</span>
+{{- else }}<span class="chip glass glass--pill">{{ i18n "helpFree" }}</span>{{ end -}}

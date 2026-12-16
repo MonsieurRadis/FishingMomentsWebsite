@@ -1,0 +1,13 @@
+{{- /* Une capture de l'app dans le texte d'une page d'aide : {{< capture nom="iphone-{l}-tuto-…" alt="…" >}}.
+       Dans une étape (fin d'un élément de liste, après une ligne vide) : le téléphone à côté du texte sur ordinateur,
+       dessous sur téléphone. Seule dans une section : centrée. legende (facultatif) : texte sous le téléphone.
+       langues (facultatif) : ex. "fr" ; dans une autre langue, rien n'est affiché (capture qui n'existe qu'en français).
+       Une capture absente de static/images/app-40/ arrête la construction. */ -}}
+{{- $l := .Page.Language.Lang -}}
+{{- $langues := split (.Get "langues" | default $l) "," -}}
+{{- if in $langues $l -}}
+{{- $nom := .Get "nom" -}}
+{{- $f := printf "static/images/app-40/%s.webp" (replace $nom "{l}" $l) -}}
+{{- if not (fileExists $f) }}{{ errorf "capture : %s n'existe pas (%s)" $f .Position }}{{ end -}}
+<figure class="aide-fig"><div class="phone">{{ partial "cap.html" (dict "page" .Page "name" $nom "alt" (.Get "alt") "dims" true) }}</div>{{ with .Get "legende" }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
+{{- end -}}

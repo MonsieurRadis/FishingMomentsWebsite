@@ -1,0 +1,85 @@
+{{ define "main" }}
+{{- /* Premium, page à part (hors des tutos de l'Aide). De haut en bas : un grand bloc par atout (ce que le pêcheur y gagne,
+       ses captures, ce qu'il faut savoir), la comparaison avec le gratuit, le prix, puis (Markdown) l'essai, la
+       restauration et la résiliation. Données : paramètres de content/premium/_index.md (et content/fr/…).
+       atouts[].images : liste de { nom, alt, offre } ; 0, 1, 2 ou 3 captures par bloc. Sans capture, le bloc est centré.
+       offre (facultatif) : free ou premium, une pastille « Gratuit » ou « Premium » sur la capture, quand le bloc compare. */ -}}
+{{- $p := .Params -}}
+<section class="hero hero--page">
+  <div class="wrap hero__text center on-sky">
+    <div class="kicker">{{ $p.kicker }}</div>
+    <h1 class="display">{{ $p.titre }} <em>{{ $p.titreEm }}</em></h1>
+    <p class="lead" style="margin-inline:auto">{{ $p.lead }}</p>
+    {{ partial "stores.html" dict }}
+    {{- with $p.essai }}<p class="prem-essai">{{ . }}</p>{{ end }}
+  </div>
+</section>
+
+<div class="wrap">
+  {{- range $i, $a := $p.atouts }}
+  {{- $imgs := $a.images | default slice }}
+  <section class="feature prem-atout{{ if modBool $i 2 }}{{ else }} feature--flip{{ end }}{{ if not $imgs }} feature--seul{{ end }}">
+    <div class="feature__text glass">
+      <div class="kicker"><span class="dot dot--or"></span>{{ $a.kicker }}</div>
+      <h2 class="h2">{{ $a.titre }}{{ with $a.titreEm }} <em>{{ . }}</em>{{ end }}</h2>
+      <p class="prem-gain">{{ $a.texte }}</p>
+      {{- with $a.points }}
+      <ul class="ticks">{{ range . }}<li class="gold">{{ . }}</li>{{ end }}</ul>
+      {{- end }}
+      {{- with $a.franchise }}
+      <p class="prem-franchise"><b>{{ $p.aSavoir }}</b> {{ . }}</p>
+      {{- end }}
+      {{- with $a.lien }}<p><a class="link" href="{{ . }}">{{ $a.lienTexte }} →</a></p>{{ end }}
+    </div>
+    {{- with $imgs }}
+    <div class="feature__media prem-media prem-media--{{ len . }}">
+      {{- range . }}
+      <div class="phone">{{ partial "cap.html" (dict "page" $ "name" .nom "alt" .alt "dims" true) }}
+        {{- with .offre }}{{ if eq . "premium" }}<span class="prem-tag badge-gold">{{ i18n "helpPremium" }}</span>{{ else }}<span class="prem-tag chip glass glass--pill">{{ i18n "helpFree" }}</span>{{ end }}{{ end }}</div>
+      {{- end }}
+    </div>
+    {{- end }}
+  </section>
+  {{- end }}
+
+  <section class="section">
+    <div class="section__head"><h2 class="h2">{{ $p.tableau.titre }}</h2></div>
+    <div class="prem-tableau glass glass--vif">
+      <table>
+        <thead><tr><th></th><th>{{ $p.tableau.gratuit }}</th><th><span class="badge-gold">{{ $p.tableau.premium }}</span></th></tr></thead>
+        <tbody>
+          {{- range $p.tableau.lignes }}
+          <tr><th scope="row">{{ .k }}</th><td>{{ .g }}</td><td>{{ .p }}</td></tr>
+          {{- end }}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  {{- with $p.prix }}
+  <section class="section">
+    <div class="section__head"><h2 class="h2">{{ .titre }}</h2></div>
+    <div class="prem-offres">
+      {{- range .offres }}
+      <div class="prem-offre glass glass--vif">
+        <span class="prem-offre__nom">{{ .nom }}</span>
+        <span class="prem-offre__montant">{{ .montant }}</span>
+        <span class="prem-offre__par">{{ .par }}</span>
+        {{- with .soit }}<span class="prem-offre__soit">{{ . }}</span>{{ end }}
+      </div>
+      {{- end }}
+    </div>
+    <p class="prem-prix">{{ .texte }}</p>
+  </section>
+  {{- end }}
+
+  <section class="section">
+    <article class="reading glass glass--vif page-text">{{ .Content }}</article>
+  </section>
+  {{- with site.GetPage "/help" }}
+  <p class="fine center aide-note"><a href="{{ .RelPermalink }}">{{ .Title }}</a> · <a href="{{ relLangURL "support/" }}">Support</a></p>
+  {{- end }}
+</div>
+
+{{ partial "cta.html" (dict "text" (i18n "appCtaText")) }}
+{{ end }}

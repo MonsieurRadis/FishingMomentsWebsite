@@ -2,8 +2,8 @@
 <footer class="foot">
   <div class="wrap">
     <div><img class="logo" src="/images/branding/full-logo.svg" alt="Fishing Moments" width="96"><p style="margin:14px 0 0">{{ i18n "tagline" }}</p></div>
-    <div><h4>{{ i18n "footApp" }}</h4><a href="{{ relLangURL "app/" }}">{{ i18n "navApp" }}</a><a href="{{ site.Params.appStoreURL }}" rel="noopener">App Store</a><a href="{{ site.Params.playStoreURL }}" rel="noopener">Google Play</a></div>
-    <div><h4>{{ i18n "footLearn" }}</h4>{{ with site.GetPage "/how-it-works" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ with site.GetPage "/species" }}<a href="{{ .RelPermalink }}">{{ i18n "navSpecies" }}</a>{{ end }}<a href="{{ relLangURL "support/" }}">Support</a></div>
+    <div><h4>{{ i18n "footApp" }}</h4><a href="{{ relLangURL "app/" }}">{{ i18n "navApp" }}</a>{{ with site.GetPage "/premium" }}<a href="{{ .RelPermalink }}">Premium</a>{{ end }}<a href="{{ site.Params.appStoreURL }}" rel="noopener">App Store</a><a href="{{ site.Params.playStoreURL }}" rel="noopener">Google Play</a></div>
+    <div><h4>{{ i18n "footLearn" }}</h4>{{ with site.GetPage "/how-it-works" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ with site.GetPage "/species" }}<a href="{{ .RelPermalink }}">{{ i18n "navSpecies" }}</a>{{ end }}{{ with site.GetPage "/help" }}<a href="{{ .RelPermalink }}">{{ i18n "helpFoot" }}</a>{{ end }}<a href="{{ relLangURL "support/" }}">Support</a></div>
     <div><h4>{{ i18n "footLegal" }}</h4><a href="{{ relLangURL "privacy/" }}">{{ i18n "privacy" }}</a><a href="{{ relLangURL "terms/" }}">{{ i18n "terms" }}</a>{{ with $legal }}<a href="{{ .RelPermalink }}">{{ i18n "legalNotice" }}</a>{{ end }}<a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></div>
     <div class="legal"><span>© {{ now.Year }} Fishing Moments</span><span class="foot__lang">{{ partial "lang-names.html" . }}</span></div>
   </div>
