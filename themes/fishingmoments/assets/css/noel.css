@@ -1,5 +1,6 @@
 /* Page de Noël (content/fr/noel-2026/, gabarits layouts/noel/). Chargé par noel/baseof.html seulement, après site.css.
-   Écran d'arrivée d'une pub : promesse, code, offre, conditions et boutons tiennent dans 375 × 667 sans défiler.
+   Écran d'arrivée d'une pub : promesse, code, offre, boutons et conditions tiennent dans 375 × 667 sans défiler ;
+   les boutons restent visibles en entier dans le navigateur de Facebook, plus court (375 × 560).
    Les hauteurs suivent celle de l'écran (svh) pour remplir aussi 390 × 844 sans rien pousser dehors.
    Neige : flocons ronds et nets (ni flou ni halo), sous le contenu ; la carte du code et les boutons sont opaques,
    aucun flocon ne passe devant. Sans mouvement (prefers-reduced-motion), la neige reste fixe. */
@@ -94,17 +95,40 @@
 .noel__prix span { font-size: 15px; color: var(--text); }
 .noel__prix sup { font-size: 12px; }
 .noel__mentions {
-  margin: clamp(8px, 1.3svh, 12px) 0 0; padding-top: clamp(8px, 1.3svh, 12px); border-top: 1px solid rgb(255 255 255 / .12);
-  font-size: 12.5px; line-height: 1.42; color: rgb(224 240 247 / .84); text-wrap: pretty;
+  margin: 0; padding: 8px 14px; border-radius: 16px; background: rgb(var(--queue)); box-shadow: 0 0 0 1px rgb(255 255 255 / .1);
+  text-align: center; font-size: 12.5px; line-height: 1.4; color: rgb(236 245 250 / .92); text-wrap: pretty;
 }
+.noel__mentions sup { font-size: 9px; line-height: 0; }
 .noel__mentions strong { color: #fff; font-weight: 700; }
 
-/* les deux badges officiels des magasins : jamais retouchés, même hauteur (48 px, au-dessus des 40 px minimum d'Apple),
-   au moins un quart de la hauteur entre eux et autour. */
-.noel__boutons { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 14px; padding: 2px 0; }
-.noel__badge { display: block; border-radius: 9px; }
-.noel__badge img { display: block; height: 48px; width: auto; }
-.noel__badge:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+/* Les deux boutons : le badge officiel du magasin, intact et immobile, sur un socle rouge en relief (la tranche sombre fait
+   l'épaisseur). Chacun à son tour, le socle gonfle derrière le badge, une lumière le traverse et un halo doré s'en échappe.
+   Marge autour du badge : un quart de sa hauteur (règle d'Apple), 40 px de haut au moins. */
+.noel__boutons { --cycle: 3s; --badge: clamp(40px, 12vw, 48px); display: flex; justify-content: center; gap: 10px; margin: 2px -8px 9px; }
+.noel__bouton { position: relative; display: block; padding: 12px; border-radius: 18px; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+.noel__bouton img { position: relative; display: block; height: var(--badge); width: auto; }
+.noel__socle {
+  position: absolute; inset: 0; overflow: hidden; border-radius: 18px;
+  background: linear-gradient(180deg, #f24446 0%, #d3202a 50%, #b8141e 100%);
+  box-shadow: inset 0 2px 0 rgb(255 205 190 / .8), 0 7px 0 #6d0a10, 0 7px 0 1px rgb(255 220 150 / .55), 0 0 0 1px rgb(255 220 150 / .55), 0 16px 22px rgb(0 6 16 / .6);
+  animation: noel-socle var(--cycle) ease-in-out infinite;
+}
+.noel__socle::after {
+  content: ""; position: absolute; inset: 0 auto 0 0; width: 40%;
+  background: linear-gradient(100deg, transparent, rgb(255 240 205 / .9), transparent);
+  transform: translateX(-130%) skewX(-16deg); animation: noel-eclat var(--cycle) ease-in-out infinite;
+}
+/* le halo : un anneau doré qui s'élargit et s'efface */
+.noel__bouton::before {
+  content: ""; position: absolute; inset: 0 0 -7px; border-radius: 20px; box-shadow: 0 0 0 3px #ffe29a; opacity: 0;
+  animation: noel-halo var(--cycle) ease-out infinite;
+}
+.noel__bouton:nth-child(2)::before, .noel__bouton:nth-child(2) .noel__socle, .noel__bouton:nth-child(2) .noel__socle::after { animation-delay: calc(var(--cycle) / 2); }
+.noel__bouton:active .noel__socle { animation: none; filter: brightness(.82); }
+.noel__bouton:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+@keyframes noel-socle { 0%, 36%, 100% { transform: none; } 11% { transform: scale(1.05, 1.1); } 21% { transform: scale(.99, .98); } 28% { transform: scale(1.015, 1.03); } }
+@keyframes noel-halo { 0%, 8% { transform: none; opacity: 0; } 12% { opacity: .95; } 42%, 100% { transform: scale(1.1, 1.24); opacity: 0; } }
+@keyframes noel-eclat { 0%, 8% { transform: translateX(-130%) skewX(-16deg); } 40%, 100% { transform: translateX(360%) skewX(-16deg); } }
 
 .noel__etapes {
   margin: calc(-1 * clamp(2px, .8svh, 10px)) 0 0; padding: 8px 14px; list-style: none;
@@ -123,9 +147,10 @@
 .noel-plus__liste li::before { content: ""; position: absolute; left: 2px; top: 20px; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
 .noel-plus__libre { margin: 14px 0 0; font-size: 14px; color: var(--text-3); text-align: center; }
 
-/* ================= Sans mouvement : neige fixe ================= */
+/* ================= Sans mouvement : neige et boutons fixes ================= */
 @media (prefers-reduced-motion: reduce) {
   .snow i { animation-play-state: paused; }
+  .noel__socle, .noel__socle::after, .noel__bouton::before { animation: none; }
 }
 
 /* ================= Texte sur l'image : lueur sombre et ombre large vers le bas ================= */

@@ -1,5 +1,5 @@
 {{- /* Page de Noël, code NOEL (pub Facebook, France). Tout l'essentiel tient dans un écran de téléphone (375 × 667) :
-       la promesse, le code, l'offre et ses conditions, les deux badges. Ce que Premium débloque vient dessous.
+       la promesse, le code, l'offre, les deux boutons, puis les conditions. Ce que Premium débloque vient dessous.
        Parcours (docs/PLAN-PAGE-NOEL.md, choix d'Anthony du 15/12) : la même page pour tous ; les badges ouvrent seulement
        les fiches des magasins (on découvre l'appli avant de payer), et le code se tape dans l'appli : Réglages › Premium
        › Code promo. Pas de lien d'achat direct (une première version avait un bouton d'échange du code chez Apple : retiré).
@@ -23,13 +23,15 @@
       <img class="noel__noeud" src="/images/noel/noeud-satin-220.webp" srcset="/images/noel/noeud-satin-220.webp 220w, /images/noel/noeud-satin-330.webp 330w" sizes="96px" width="96" height="64" alt="" fetchpriority="high">
       <div class="noel__cadre"><p class="noel__label">Avec le code</p><p class="noel__code">NOEL</p></div>
       <p class="noel__prix"><strong>7,49&nbsp;€</strong> <span>la 1<sup>re</sup>&nbsp;année de Premium annuel, au lieu de 14,99&nbsp;€ par an</span></p>
-      <p class="noel__mentions">Puis 14,99&nbsp;€/an. Renouvellement automatique, désactivable à tout moment. Pour qui n’a jamais été abonné, même à l’essai. L’essai gratuit <strong>ou</strong> le code, pas les deux. Jusqu’au 3&nbsp;janvier 2027 inclus.</p>
     </div>
 
+    {{- /* Les badges officiels, intacts et immobiles (Apple interdit de les retoucher, de les incliner ou de les animer,
+           Google de les retoucher), posés chacun sur un socle rouge en relief : seul le socle bouge (Anthony, 18/12). */}}
     <div class="noel__boutons">
-      <a class="noel__badge" href="{{ $fiche }}" rel="noopener"><img src="/images/badges/app-store-fr-2026.svg" alt="Télécharger dans l’App Store" width="164" height="52"></a>
-      <a class="noel__badge" href="{{ $play }}" rel="noopener"><img src="/images/badges/google-play-fr-2026.webp" alt="Disponible sur Google Play" width="175" height="52"></a>
+      <a class="noel__bouton" href="{{ $fiche }}" rel="noopener"><span class="noel__socle" aria-hidden="true"></span><img src="/images/badges/app-store-fr-2026.svg" alt="Télécharger dans l’App Store" width="164" height="52"></a>
+      <a class="noel__bouton" href="{{ $play }}" rel="noopener"><span class="noel__socle" aria-hidden="true"></span><img src="/images/badges/google-play-fr-2026.webp" alt="Disponible sur Google Play" width="175" height="52"></a>
     </div>
+    <p class="noel__mentions">7,49&nbsp;€ la 1<sup>re</sup>&nbsp;année, puis 14,99&nbsp;€/an. Renouvellement automatique, désactivable à tout moment. Pour qui n’a jamais été abonné, même à l’essai. L’essai gratuit <strong>ou</strong> le code, pas les deux. Jusqu’au 3&nbsp;janvier 2027 inclus.</p>
     <ul class="noel__etapes">
       <li><b>Installe l’appli</b> (téléchargement gratuit), puis Réglages&nbsp;› Premium&nbsp;› Code promo et tape NOEL (sans tréma). Android&nbsp;: Appliquer, puis S’abonner.</li>
       <li><b>Le code avant l’essai&nbsp;:</b> «&nbsp;Commencer l’essai&nbsp;» lance 14&nbsp;jours gratuits, sans NOEL.</li>
